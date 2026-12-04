@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rw-content-format-classifier"
+version = "0.1.0"
+description = "Predict the ReliefWeb content format of a report with a file from its preview image, title and page count (title-image-fusion model)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "model2vec>=0.10",
+  "Pillow>=10.4",
+  "python-dotenv>=1.0",
+  "scikit-learn>=1.5",
+  "timm>=1.0",
+  "torch>=2.4",
+  "torchvision>=0.19",
+  "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+export = ["onnx>=1.16", "onnxruntime>=1.19", "onnxscript>=0.2"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+rwcf-fetch-catalog = "rw_content_format_classifier.catalog:main"
+rwcf-fetch-previews = "rw_content_format_classifier.previews:main"
+rwcf-build-corpus = "rw_content_format_classifier.corpus:main"
+rwcf-build-dataset = "rw_content_format_classifier.data:main"
+rwcf-extract-features = "rw_content_format_classifier.features:main"
+rwcf-prior = "rw_content_format_classifier.prior:main"
+rwcf-train = "rw_content_format_classifier.train:main"
+rwcf-export = "rw_content_format_classifier.export:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "experiments/tests"]
+pythonpath = ["src", "experiments"]

@@ -1,0 +1,292 @@
+{
+  "protocol": "val decides (seeds 0-2); test reported once after the decision",
+  "arms": {
+    "A_v1_baseline": "none",
+    "B_source_table_decay": "13 features",
+    "C_source_id_onehot": "758 features",
+    "D_source_table_no_decay": "13 features"
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "runs": {},
+  "val": {
+    "A_v1_baseline": {
+      "logloss": 0.7682,
+      "accuracy": 0.7233,
+      "macro_f1": 0.6397,
+      "per_seed": [
+        {
+          "logloss": 0.7657,
+          "accuracy": 0.7335,
+          "macro_f1": 0.6578
+        },
+        {
+          "logloss": 0.7793,
+          "accuracy": 0.7115,
+          "macro_f1": 0.6261
+        },
+        {
+          "logloss": 0.7595,
+          "accuracy": 0.7248,
+          "macro_f1": 0.6352
+        }
+      ]
+    },
+    "B_source_table_decay": {
+      "logloss": 0.736,
+      "accuracy": 0.7274,
+      "macro_f1": 0.6353,
+      "per_seed": [
+        {
+          "logloss": 0.7278,
+          "accuracy": 0.7297,
+          "macro_f1": 0.6479
+        },
+        {
+          "logloss": 0.7517,
+          "accuracy": 0.7207,
+          "macro_f1": 0.6215
+        },
+        {
+          "logloss": 0.7284,
+          "accuracy": 0.7317,
+          "macro_f1": 0.6364
+        }
+      ]
+    },
+    "C_source_id_onehot": {
+      "logloss": 0.7894,
+      "accuracy": 0.7295,
+      "macro_f1": 0.6436,
+      "per_seed": [
+        {
+          "logloss": 0.783,
+          "accuracy": 0.7337,
+          "macro_f1": 0.6507
+        },
+        {
+          "logloss": 0.8009,
+          "accuracy": 0.7213,
+          "macro_f1": 0.6363
+        },
+        {
+          "logloss": 0.7843,
+          "accuracy": 0.7334,
+          "macro_f1": 0.6438
+        }
+      ]
+    },
+    "D_source_table_no_decay": {
+      "logloss": 0.742,
+      "accuracy": 0.725,
+      "macro_f1": 0.6411,
+      "per_seed": [
+        {
+          "logloss": 0.7332,
+          "accuracy": 0.7323,
+          "macro_f1": 0.6544
+        },
+        {
+          "logloss": 0.757,
+          "accuracy": 0.7138,
+          "macro_f1": 0.6328
+        },
+        {
+          "logloss": 0.7357,
+          "accuracy": 0.7288,
+          "macro_f1": 0.6362
+        }
+      ]
+    }
+  },
+  "val_paired_vs_A": {
+    "B_source_table_decay": {
+      "logloss": {
+        "mean": -0.0322,
+        "per_seed": [
+          -0.0379,
+          -0.0276,
+          -0.0311
+        ]
+      },
+      "accuracy": {
+        "mean": 0.0041,
+        "per_seed": [
+          -0.0038,
+          0.0092,
+          0.0069
+        ]
+      },
+      "macro_f1": {
+        "mean": -0.0044,
+        "per_seed": [
+          -0.0099,
+          -0.0046,
+          0.0012
+        ]
+      }
+    },
+    "C_source_id_onehot": {
+      "logloss": {
+        "mean": 0.0212,
+        "per_seed": [
+          0.0173,
+          0.0216,
+          0.0248
+        ]
+      },
+      "accuracy": {
+        "mean": 0.0062,
+        "per_seed": [
+          0.0002,
+          0.0098,
+          0.0086
+        ]
+      },
+      "macro_f1": {
+        "mean": 0.0039,
+        "per_seed": [
+          -0.0071,
+          0.0102,
+          0.0086
+        ]
+      }
+    },
+    "D_source_table_no_decay": {
+      "logloss": {
+        "mean": -0.0262,
+        "per_seed": [
+          -0.0325,
+          -0.0223,
+          -0.0238
+        ]
+      },
+      "accuracy": {
+        "mean": 0.0017,
+        "per_seed": [
+          -0.0012,
+          0.0023,
+          0.004
+        ]
+      },
+      "macro_f1": {
+        "mean": 0.0014,
+        "per_seed": [
+          -0.0034,
+          0.0067,
+          0.001
+        ]
+      }
+    }
+  },
+  "chosen_on_val": "B_source_table_decay",
+  "test": {
+    "A_v1_baseline": {
+      "logloss": 0.7963,
+      "accuracy": 0.724,
+      "macro_f1": 0.6247,
+      "per_seed": [
+        {
+          "logloss": 0.7916,
+          "accuracy": 0.7344,
+          "macro_f1": 0.6397
+        },
+        {
+          "logloss": 0.7911,
+          "accuracy": 0.7215,
+          "macro_f1": 0.6145
+        },
+        {
+          "logloss": 0.8061,
+          "accuracy": 0.7162,
+          "macro_f1": 0.6198
+        }
+      ]
+    },
+    "B_source_table_decay": {
+      "logloss": 0.8195,
+      "accuracy": 0.7201,
+      "macro_f1": 0.6253,
+      "per_seed": [
+        {
+          "logloss": 0.809,
+          "accuracy": 0.7225,
+          "macro_f1": 0.6332
+        },
+        {
+          "logloss": 0.8127,
+          "accuracy": 0.7222,
+          "macro_f1": 0.6218
+        },
+        {
+          "logloss": 0.8368,
+          "accuracy": 0.7156,
+          "macro_f1": 0.621
+        }
+      ]
+    },
+    "C_source_id_onehot": {
+      "logloss": 0.8635,
+      "accuracy": 0.7222,
+      "macro_f1": 0.6415,
+      "per_seed": [
+        {
+          "logloss": 0.8301,
+          "accuracy": 0.7253,
+          "macro_f1": 0.6489
+        },
+        {
+          "logloss": 0.8447,
+          "accuracy": 0.7195,
+          "macro_f1": 0.6365
+        },
+        {
+          "logloss": 0.9157,
+          "accuracy": 0.7219,
+          "macro_f1": 0.6392
+        }
+      ]
+    },
+    "D_source_table_no_decay": {
+      "logloss": 0.8109,
+      "accuracy": 0.7234,
+      "macro_f1": 0.6324,
+      "per_seed": [
+        {
+          "logloss": 0.7992,
+          "accuracy": 0.7265,
+          "macro_f1": 0.6457
+        },
+        {
+          "logloss": 0.8045,
+          "accuracy": 0.7247,
+          "macro_f1": 0.6253
+        },
+        {
+          "logloss": 0.829,
+          "accuracy": 0.7191,
+          "macro_f1": 0.6261
+        }
+      ]
+    }
+  },
+  "test_paired_seed0_chosen_minus_A": {
+    "accuracy": {
+      "diff": -0.0119,
+      "ci95": [
+        -0.023,
+        -0.002
+      ]
+    },
+    "macro_f1": {
+      "diff": -0.0065,
+      "ci95": [
+        -0.0376,
+        0.0253
+      ]
+    }
+  }
+}

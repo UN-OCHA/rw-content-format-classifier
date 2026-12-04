@@ -1,0 +1,50 @@
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg
+
+# Local model/checkpoint binaries (the inference bundle is re-allowed below)
+*.pt
+*.pth
+*.onnx
+*.onnx.data
+
+# Data (generated locally; keep empty dir via .gitkeep)
+data/*
+!data/.gitkeep
+
+# Artifacts: ignore by default; allow metrics and the inference bundle
+artifacts/*
+!artifacts/.gitkeep
+!artifacts/metrics/
+!artifacts/metrics/**
+!artifacts/infer/
+artifacts/infer/*
+!artifacts/infer/title-image-fusion/
+!artifacts/infer/title-image-fusion/**
+
+# Working notes / review pages / personal review picks
+notes/
+review/
+reviews/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp

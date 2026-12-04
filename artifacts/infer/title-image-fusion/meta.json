@@ -1,0 +1,121 @@
+{
+  "name": "title-image-fusion",
+  "version": "1.0.0",
+  "class_names": [
+    "News and Press Release",
+    "Situation Report",
+    "Map",
+    "Infographic",
+    "Analysis",
+    "Other",
+    "Assessment",
+    "Manual and Guideline",
+    "Appeal",
+    "UN Document",
+    "Evaluation and Lessons Learned"
+  ],
+  "concat_order": [
+    "title",
+    "pages",
+    "image_pca"
+  ],
+  "title_encoder": {
+    "id": "minishlab/blink-multilingual-64M-int8",
+    "revision": "be9afd08023ccaee679d5a8039c05dc16e3c6d38",
+    "max_length": null,
+    "dim": 256
+  },
+  "pages": {
+    "bin_edges": [
+      1,
+      2,
+      3,
+      5,
+      10,
+      20,
+      50
+    ],
+    "bin_names": [
+      "p1",
+      "p2",
+      "p3_4",
+      "p5_9",
+      "p10_19",
+      "p20_49",
+      "p50plus"
+    ],
+    "layout": [
+      "missing",
+      "p1",
+      "p2",
+      "p3_4",
+      "p5_9",
+      "p10_19",
+      "p20_49",
+      "p50plus",
+      "log_pages_z"
+    ],
+    "log_pages_mean": 1.9260920102046477,
+    "log_pages_std": 1.2382279788286394,
+    "note": "pagecount null -> missing; any number goes through the bins (below 2 -> first bin)"
+  },
+  "image": {
+    "backbone": "mobilenetv4_conv_small.e2400_r224_in1k",
+    "file": "backbone.onnx",
+    "input_name": "input",
+    "output_name": "features",
+    "size": 224,
+    "letterbox_fill": [
+      255,
+      255,
+      255
+    ],
+    "resample": "bilinear",
+    "normalize": "imagenet",
+    "feature_dim": 1280,
+    "pca_dim": 64
+  },
+  "head": {
+    "file": "head.npz",
+    "formula": "pca=(f-pca_mean)@pca_components.T; x=(concat[title,pages,pca]-scaler_mean)/scaler_scale; p=softmax(x@coef.T+intercept); p*=prior_ratio; p/=sum(p)"
+  },
+  "training": {
+    "split": "train",
+    "sampling": "balanced",
+    "seed": 0,
+    "per_class_cap": 3000,
+    "train_cutoff": "2026-04-01",
+    "prior_window": [
+      "2025-11-01",
+      "2026-11-01"
+    ],
+    "trained_at": "2026-12-01",
+    "git_sha": null,
+    "git_dirty": true,
+    "libraries": {
+      "torch": "2.15.0",
+      "timm": "1.0.31",
+      "scikit-learn": "1.9.1",
+      "model2vec": "0.10.0",
+      "numpy": "2.5.5",
+      "onnx": "1.23.2"
+    }
+  },
+  "metrics_file": "artifacts/metrics/title-image-fusion-1.0.0_metrics.json",
+  "metrics_summary": {
+    "val_weighted_accuracy": 0.7328,
+    "val_weighted_macro_f1": 0.6592,
+    "test_weighted_accuracy": 0.7352,
+    "test_weighted_macro_f1": 0.6473
+  },
+  "parity": {
+    "head_max_abs_diff": 4.37309367645744e-06,
+    "end_to_end": {
+      "rows": 300,
+      "max_abs_diff": 4.311160224479416e-06,
+      "label_agreement": 1.0
+    },
+    "head_tolerance": 0.0001,
+    "end_to_end_tolerance": 0.0001
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "split": "val",
+  "n": 1855,
+  "seed": 0,
+  "full_agreement_with_editor": 0.752,
+  "largest_margin_contributor": {
+    "title": {
+      "n": 817,
+      "share": 0.4404
+    },
+    "pages": {
+      "n": 296,
+      "share": 0.1596
+    },
+    "aspect": {
+      "n": 67,
+      "share": 0.0361
+    },
+    "image": {
+      "n": 675,
+      "share": 0.3639
+    }
+  },
+  "leave_one_out": {
+    "no_title": {
+      "changed_format": 0.296,
+      "n_changed": 549,
+      "agreement_with_editor": 0.6437
+    },
+    "no_pages": {
+      "changed_format": 0.0873,
+      "n_changed": 162,
+      "agreement_with_editor": 0.7385
+    },
+    "no_aspect": {
+      "changed_format": 0.0253,
+      "n_changed": 47,
+      "agreement_with_editor": 0.7515
+    },
+    "no_image": {
+      "changed_format": 0.1833,
+      "n_changed": 340,
+      "agreement_with_editor": 0.7046
+    }
+  },
+  "image_says_map_by_pages": [
+    {
+      "pages": "1",
+      "n": 123,
+      "model_says_map": 0.3821,
+      "editor_says_map": 0.4309
+    },
+    {
+      "pages": "2",
+      "n": 18,
+      "model_says_map": 0.7222,
+      "editor_says_map": 0.7222
+    },
+    {
+      "pages": "3-4",
+      "n": 34,
+      "model_says_map": 0.0,
+      "editor_says_map": 0.0
+    },
+    {
+      "pages": "5-9",
+      "n": 14,
+      "model_says_map": 0.0,
+      "editor_says_map": 0.0
+    },
+    {
+      "pages": "10-19",
+      "n": 26,
+      "model_says_map": 0.0,
+      "editor_says_map": 0.0
+    },
+    {
+      "pages": "20-49",
+      "n": 30,
+      "model_says_map": 0.0,
+      "editor_says_map": 0.0333
+    },
+    {
+      "pages": "50+",
+      "n": 15,
+      "model_says_map": 0.0,
+      "editor_says_map": 0.0
+    }
+  ],
+  "n_image_says_map": 260,
+  "orientation": {
+    "landscape": {
+      "n": 572,
+      "editor": {
+        "Map": 0.0437,
+        "Infographic": 0.7343,
+        "News and Press Release": 0.0
+      },
+      "model": {
+        "Map": 0.0385,
+        "Infographic": 0.7168,
+        "News and Press Release": 0.0
+      },
+      "mean_aspect_contribution": {
+        "Map": 1.08,
+        "Infographic": 0.809,
+        "News and Press Release": -0.293
+      }
+    },
+    "portrait": {
+      "n": 1282,
+      "editor": {
+        "Map": 0.0351,
+        "Infographic": 0.2886,
+        "News and Press Release": 0.0889
+      },
+      "model": {
+        "Map": 0.032,
+        "Infographic": 0.2644,
+        "News and Press Release": 0.1076
+      },
+      "mean_aspect_contribution": {
+        "Map": -0.262,
+        "Infographic": -0.196,
+        "News and Press Release": 0.071
+      }
+    }
+  }
+}

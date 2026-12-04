@@ -1,0 +1,59 @@
+{
+  "rows": 21527,
+  "by_origin": {
+    "api": 11835,
+    "corpus": 9692
+  },
+  "date_range": [
+    "2016-01-01 16:48:15+00:00",
+    "2026-11-12 23:34:10+00:00"
+  ],
+  "by_format_and_origin": {
+    "News and Press Release": {
+      "corpus": 9439,
+      "api": 6650
+    },
+    "Situation Report": {
+      "api": 1395,
+      "corpus": 85
+    },
+    "Infographic": {
+      "api": 2
+    },
+    "Analysis": {
+      "api": 2756,
+      "corpus": 134
+    },
+    "Other": {
+      "api": 643,
+      "corpus": 9
+    },
+    "Assessment": {
+      "api": 67,
+      "corpus": 4
+    },
+    "Manual and Guideline": {
+      "api": 132,
+      "corpus": 8
+    },
+    "Appeal": {
+      "api": 9,
+      "corpus": 1
+    },
+    "UN Document": {
+      "api": 23,
+      "corpus": 1
+    },
+    "Evaluation and Lessons Learned": {
+      "api": 158,
+      "corpus": 11
+    }
+  },
+  "snapshot_rows": 4757,
+  "empty_body_share": 0.0007,
+  "body_words": {
+    "median": 507.0,
+    "p90": 1338.4000000000015,
+    "p99": 4150.0
+  }
+}

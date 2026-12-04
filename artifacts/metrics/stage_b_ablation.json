@@ -1,0 +1,5752 @@
+{
+  "class_names": [
+    "News and Press Release",
+    "Situation Report",
+    "Map",
+    "Infographic",
+    "Analysis",
+    "Other",
+    "Assessment",
+    "Manual and Guideline",
+    "Appeal",
+    "UN Document",
+    "Evaluation and Lessons Learned"
+  ],
+  "rows": {
+    "train": 52341,
+    "val": 1918,
+    "test": 2828
+  },
+  "sample_weight": "classified reports 1.0, others 0.4",
+  "results": [
+    {
+      "variant": "B2_production_title_model",
+      "features": {
+        "note": "potion title + side features, MLP; an earlier title-only model trained outside this repo"
+      },
+      "val": {
+        "n": 1918,
+        "accuracy": 0.8848,
+        "macro_f1": 0.8051,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.763,
+            "recall": 0.878,
+            "f1": 0.816,
+            "support": 147
+          },
+          "Situation Report": {
+            "precision": 0.871,
+            "recall": 0.903,
+            "f1": 0.887,
+            "support": 412
+          },
+          "Map": {
+            "precision": 0.879,
+            "recall": 0.729,
+            "f1": 0.797,
+            "support": 70
+          },
+          "Infographic": {
+            "precision": 0.95,
+            "recall": 0.954,
+            "f1": 0.952,
+            "support": 790
+          },
+          "Analysis": {
+            "precision": 0.824,
+            "recall": 0.792,
+            "f1": 0.808,
+            "support": 207
+          },
+          "Other": {
+            "precision": 0.908,
+            "recall": 0.775,
+            "f1": 0.836,
+            "support": 89
+          },
+          "Assessment": {
+            "precision": 0.862,
+            "recall": 0.785,
+            "f1": 0.822,
+            "support": 135
+          },
+          "Manual and Guideline": {
+            "precision": 0.721,
+            "recall": 0.838,
+            "f1": 0.775,
+            "support": 37
+          },
+          "Appeal": {
+            "precision": 1.0,
+            "recall": 0.4,
+            "f1": 0.571,
+            "support": 10
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.889,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.619,
+            "recall": 0.812,
+            "f1": 0.703,
+            "support": 16
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.879,
+            "recall": 0.729,
+            "f1": 0.797
+          },
+          "Infographic": {
+            "precision": 0.95,
+            "recall": 0.954,
+            "f1": 0.952
+          },
+          "Other": {
+            "precision": 0.972,
+            "recall": 0.979,
+            "f1": 0.976
+          }
+        }
+      },
+      "test": {
+        "n": 2828,
+        "accuracy": 0.8886,
+        "macro_f1": 0.7889,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.777,
+            "recall": 0.874,
+            "f1": 0.823,
+            "support": 199
+          },
+          "Situation Report": {
+            "precision": 0.903,
+            "recall": 0.918,
+            "f1": 0.91,
+            "support": 659
+          },
+          "Map": {
+            "precision": 0.856,
+            "recall": 0.886,
+            "f1": 0.871,
+            "support": 114
+          },
+          "Infographic": {
+            "precision": 0.97,
+            "recall": 0.923,
+            "f1": 0.946,
+            "support": 1188
+          },
+          "Analysis": {
+            "precision": 0.818,
+            "recall": 0.745,
+            "f1": 0.78,
+            "support": 259
+          },
+          "Other": {
+            "precision": 0.909,
+            "recall": 0.833,
+            "f1": 0.87,
+            "support": 132
+          },
+          "Assessment": {
+            "precision": 0.749,
+            "recall": 0.867,
+            "f1": 0.804,
+            "support": 158
+          },
+          "Manual and Guideline": {
+            "precision": 0.653,
+            "recall": 0.904,
+            "f1": 0.759,
+            "support": 73
+          },
+          "Appeal": {
+            "precision": 0.667,
+            "recall": 0.667,
+            "f1": 0.667,
+            "support": 12
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 0.4,
+            "f1": 0.571,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.667,
+            "recall": 0.69,
+            "f1": 0.678,
+            "support": 29
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.856,
+            "recall": 0.886,
+            "f1": 0.871
+          },
+          "Infographic": {
+            "precision": 0.97,
+            "recall": 0.923,
+            "f1": 0.946
+          },
+          "Other": {
+            "precision": 0.953,
+            "recall": 0.986,
+            "f1": 0.969
+          }
+        }
+      },
+      "test_clean": {
+        "n": 276,
+        "accuracy": 0.8116,
+        "macro_f1": 0.6519,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.667,
+            "recall": 0.667,
+            "f1": 0.667,
+            "support": 21
+          },
+          "Situation Report": {
+            "precision": 0.87,
+            "recall": 0.845,
+            "f1": 0.857,
+            "support": 71
+          },
+          "Map": {
+            "precision": 0.714,
+            "recall": 0.714,
+            "f1": 0.714,
+            "support": 7
+          },
+          "Infographic": {
+            "precision": 0.929,
+            "recall": 0.881,
+            "f1": 0.904,
+            "support": 118
+          },
+          "Analysis": {
+            "precision": 0.529,
+            "recall": 0.429,
+            "f1": 0.474,
+            "support": 21
+          },
+          "Other": {
+            "precision": 0.875,
+            "recall": 0.778,
+            "f1": 0.824,
+            "support": 9
+          },
+          "Assessment": {
+            "precision": 0.6,
+            "recall": 0.882,
+            "f1": 0.714,
+            "support": 17
+          },
+          "Manual and Guideline": {
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1": 0.75,
+            "support": 6
+          },
+          "Appeal": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.667,
+            "support": 2
+          },
+          "UN Document": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.5,
+            "recall": 0.75,
+            "f1": 0.6,
+            "support": 4
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.714,
+            "recall": 0.714,
+            "f1": 0.714
+          },
+          "Infographic": {
+            "precision": 0.929,
+            "recall": 0.881,
+            "f1": 0.904
+          },
+          "Other": {
+            "precision": 0.924,
+            "recall": 0.96,
+            "f1": 0.942
+          }
+        }
+      },
+      "contamination": {
+        "note": "The earlier title model was trained on most val and test rows (its random 80% train split). Only test_clean is free of training overlap.",
+        "test_rows_in_its_train_split": 2260
+      }
+    },
+    {
+      "variant": "L1_title_only",
+      "features": {
+        "title": "blink",
+        "side": [],
+        "image_pca": 0,
+        "eval_title": "blink",
+        "model": "logreg",
+        "dims": 256
+      },
+      "val": {
+        "n": 1918,
+        "accuracy": 0.6799,
+        "macro_f1": 0.5278,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.5,
+            "recall": 0.415,
+            "f1": 0.454,
+            "support": 147
+          },
+          "Situation Report": {
+            "precision": 0.74,
+            "recall": 0.65,
+            "f1": 0.693,
+            "support": 412
+          },
+          "Map": {
+            "precision": 0.331,
+            "recall": 0.586,
+            "f1": 0.423,
+            "support": 70
+          },
+          "Infographic": {
+            "precision": 0.798,
+            "recall": 0.872,
+            "f1": 0.834,
+            "support": 790
+          },
+          "Analysis": {
+            "precision": 0.664,
+            "recall": 0.459,
+            "f1": 0.543,
+            "support": 207
+          },
+          "Other": {
+            "precision": 0.6,
+            "recall": 0.775,
+            "f1": 0.676,
+            "support": 89
+          },
+          "Assessment": {
+            "precision": 0.525,
+            "recall": 0.311,
+            "f1": 0.391,
+            "support": 135
+          },
+          "Manual and Guideline": {
+            "precision": 0.553,
+            "recall": 0.568,
+            "f1": 0.56,
+            "support": 37
+          },
+          "Appeal": {
+            "precision": 0.233,
+            "recall": 1.0,
+            "f1": 0.377,
+            "support": 10
+          },
+          "UN Document": {
+            "precision": 0.6,
+            "recall": 0.6,
+            "f1": 0.6,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.217,
+            "recall": 0.312,
+            "f1": 0.256,
+            "support": 16
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.331,
+            "recall": 0.586,
+            "f1": 0.423
+          },
+          "Infographic": {
+            "precision": 0.798,
+            "recall": 0.872,
+            "f1": 0.834
+          },
+          "Other": {
+            "precision": 0.927,
+            "recall": 0.816,
+            "f1": 0.868
+          }
+        }
+      },
+      "test": {
+        "n": 2828,
+        "accuracy": 0.6365,
+        "macro_f1": 0.4815,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.536,
+            "recall": 0.407,
+            "f1": 0.463,
+            "support": 199
+          },
+          "Situation Report": {
+            "precision": 0.754,
+            "recall": 0.604,
+            "f1": 0.671,
+            "support": 659
+          },
+          "Map": {
+            "precision": 0.283,
+            "recall": 0.596,
+            "f1": 0.384,
+            "support": 114
+          },
+          "Infographic": {
+            "precision": 0.761,
+            "recall": 0.779,
+            "f1": 0.77,
+            "support": 1188
+          },
+          "Analysis": {
+            "precision": 0.578,
+            "recall": 0.429,
+            "f1": 0.492,
+            "support": 259
+          },
+          "Other": {
+            "precision": 0.538,
+            "recall": 0.697,
+            "f1": 0.607,
+            "support": 132
+          },
+          "Assessment": {
+            "precision": 0.437,
+            "recall": 0.329,
+            "f1": 0.375,
+            "support": 158
+          },
+          "Manual and Guideline": {
+            "precision": 0.472,
+            "recall": 0.699,
+            "f1": 0.564,
+            "support": 73
+          },
+          "Appeal": {
+            "precision": 0.158,
+            "recall": 0.75,
+            "f1": 0.261,
+            "support": 12
+          },
+          "UN Document": {
+            "precision": 0.4,
+            "recall": 0.4,
+            "f1": 0.4,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.262,
+            "recall": 0.379,
+            "f1": 0.31,
+            "support": 29
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.283,
+            "recall": 0.596,
+            "f1": 0.384
+          },
+          "Infographic": {
+            "precision": 0.761,
+            "recall": 0.779,
+            "f1": 0.77
+          },
+          "Other": {
+            "precision": 0.865,
+            "recall": 0.779,
+            "f1": 0.82
+          }
+        }
+      },
+      "test_ci": {
+        "accuracy_95ci": [
+          0.6179,
+          0.6529
+        ],
+        "macro_f1_95ci": [
+          0.4289,
+          0.5197
+        ],
+        "per_class_f1_95ci": {
+          "News and Press Release": [
+            0.4081,
+            0.5319
+          ],
+          "Situation Report": [
+            0.6389,
+            0.703
+          ],
+          "Map": [
+            0.3291,
+            0.4449
+          ],
+          "Infographic": [
+            0.7502,
+            0.7894
+          ],
+          "Analysis": [
+            0.4264,
+            0.5451
+          ],
+          "Other": [
+            0.5458,
+            0.6761
+          ],
+          "Assessment": [
+            0.2935,
+            0.4472
+          ],
+          "Manual and Guideline": [
+            0.4688,
+            0.6383
+          ],
+          "Appeal": [
+            0.1249,
+            0.3941
+          ],
+          "UN Document": [
+            0.0,
+            0.7143
+          ],
+          "Evaluation and Lessons Learned": [
+            0.1652,
+            0.4476
+          ]
+        }
+      },
+      "test_clean": {
+        "n": 276,
+        "accuracy": 0.6522,
+        "macro_f1": 0.4696,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.286,
+            "recall": 0.19,
+            "f1": 0.229,
+            "support": 21
+          },
+          "Situation Report": {
+            "precision": 0.734,
+            "recall": 0.662,
+            "f1": 0.696,
+            "support": 71
+          },
+          "Map": {
+            "precision": 0.25,
+            "recall": 0.571,
+            "f1": 0.348,
+            "support": 7
+          },
+          "Infographic": {
+            "precision": 0.823,
+            "recall": 0.788,
+            "f1": 0.805,
+            "support": 118
+          },
+          "Analysis": {
+            "precision": 0.5,
+            "recall": 0.333,
+            "f1": 0.4,
+            "support": 21
+          },
+          "Other": {
+            "precision": 0.467,
+            "recall": 0.778,
+            "f1": 0.583,
+            "support": 9
+          },
+          "Assessment": {
+            "precision": 0.533,
+            "recall": 0.471,
+            "f1": 0.5,
+            "support": 17
+          },
+          "Manual and Guideline": {
+            "precision": 0.5,
+            "recall": 0.667,
+            "f1": 0.571,
+            "support": 6
+          },
+          "Appeal": {
+            "precision": 0.333,
+            "recall": 1.0,
+            "f1": 0.5,
+            "support": 2
+          },
+          "UN Document": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.364,
+            "recall": 1.0,
+            "f1": 0.533,
+            "support": 4
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.25,
+            "recall": 0.571,
+            "f1": 0.348
+          },
+          "Infographic": {
+            "precision": 0.823,
+            "recall": 0.788,
+            "f1": 0.805
+          },
+          "Other": {
+            "precision": 0.878,
+            "recall": 0.854,
+            "f1": 0.866
+          }
+        }
+      }
+    },
+    {
+      "variant": "L2_title_file",
+      "features": {
+        "title": "blink",
+        "side": [
+          "file"
+        ],
+        "image_pca": 0,
+        "eval_title": "blink",
+        "model": "logreg",
+        "dims": 267
+      },
+      "val": {
+        "n": 1918,
+        "accuracy": 0.7341,
+        "macro_f1": 0.5822,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.536,
+            "recall": 0.66,
+            "f1": 0.591,
+            "support": 147
+          },
+          "Situation Report": {
+            "precision": 0.767,
+            "recall": 0.694,
+            "f1": 0.729,
+            "support": 412
+          },
+          "Map": {
+            "precision": 0.57,
+            "recall": 0.643,
+            "f1": 0.604,
+            "support": 70
+          },
+          "Infographic": {
+            "precision": 0.858,
+            "recall": 0.886,
+            "f1": 0.872,
+            "support": 790
+          },
+          "Analysis": {
+            "precision": 0.68,
+            "recall": 0.556,
+            "f1": 0.612,
+            "support": 207
+          },
+          "Other": {
+            "precision": 0.673,
+            "recall": 0.809,
+            "f1": 0.735,
+            "support": 89
+          },
+          "Assessment": {
+            "precision": 0.523,
+            "recall": 0.415,
+            "f1": 0.463,
+            "support": 135
+          },
+          "Manual and Guideline": {
+            "precision": 0.6,
+            "recall": 0.568,
+            "f1": 0.583,
+            "support": 37
+          },
+          "Appeal": {
+            "precision": 0.292,
+            "recall": 0.7,
+            "f1": 0.412,
+            "support": 10
+          },
+          "UN Document": {
+            "precision": 0.375,
+            "recall": 0.6,
+            "f1": 0.462,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.316,
+            "recall": 0.375,
+            "f1": 0.343,
+            "support": 16
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.57,
+            "recall": 0.643,
+            "f1": 0.604
+          },
+          "Infographic": {
+            "precision": 0.858,
+            "recall": 0.886,
+            "f1": 0.872
+          },
+          "Other": {
+            "precision": 0.937,
+            "recall": 0.906,
+            "f1": 0.922
+          }
+        }
+      },
+      "test": {
+        "n": 2828,
+        "accuracy": 0.6871,
+        "macro_f1": 0.5354,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.567,
+            "recall": 0.593,
+            "f1": 0.58,
+            "support": 199
+          },
+          "Situation Report": {
+            "precision": 0.75,
+            "recall": 0.648,
+            "f1": 0.695,
+            "support": 659
+          },
+          "Map": {
+            "precision": 0.403,
+            "recall": 0.64,
+            "f1": 0.495,
+            "support": 114
+          },
+          "Infographic": {
+            "precision": 0.837,
+            "recall": 0.801,
+            "f1": 0.819,
+            "support": 1188
+          },
+          "Analysis": {
+            "precision": 0.548,
+            "recall": 0.525,
+            "f1": 0.536,
+            "support": 259
+          },
+          "Other": {
+            "precision": 0.54,
+            "recall": 0.72,
+            "f1": 0.617,
+            "support": 132
+          },
+          "Assessment": {
+            "precision": 0.507,
+            "recall": 0.443,
+            "f1": 0.473,
+            "support": 158
+          },
+          "Manual and Guideline": {
+            "precision": 0.527,
+            "recall": 0.671,
+            "f1": 0.59,
+            "support": 73
+          },
+          "Appeal": {
+            "precision": 0.3,
+            "recall": 0.75,
+            "f1": 0.429,
+            "support": 12
+          },
+          "UN Document": {
+            "precision": 0.25,
+            "recall": 0.4,
+            "f1": 0.308,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.3,
+            "recall": 0.414,
+            "f1": 0.348,
+            "support": 29
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.403,
+            "recall": 0.64,
+            "f1": 0.495
+          },
+          "Infographic": {
+            "precision": 0.837,
+            "recall": 0.801,
+            "f1": 0.819
+          },
+          "Other": {
+            "precision": 0.899,
+            "recall": 0.889,
+            "f1": 0.894
+          }
+        }
+      },
+      "test_ci": {
+        "accuracy_95ci": [
+          0.6681,
+          0.704
+        ],
+        "macro_f1_95ci": [
+          0.4915,
+          0.5712
+        ],
+        "per_class_f1_95ci": {
+          "News and Press Release": [
+            0.5175,
+            0.6361
+          ],
+          "Situation Report": [
+            0.6623,
+            0.7243
+          ],
+          "Map": [
+            0.4298,
+            0.5592
+          ],
+          "Infographic": [
+            0.8009,
+            0.8363
+          ],
+          "Analysis": [
+            0.4829,
+            0.5871
+          ],
+          "Other": [
+            0.5507,
+            0.6746
+          ],
+          "Assessment": [
+            0.3985,
+            0.5394
+          ],
+          "Manual and Guideline": [
+            0.495,
+            0.6708
+          ],
+          "Appeal": [
+            0.2221,
+            0.5789
+          ],
+          "UN Document": [
+            0.0,
+            0.6204
+          ],
+          "Evaluation and Lessons Learned": [
+            0.206,
+            0.4931
+          ]
+        }
+      },
+      "test_clean": {
+        "n": 276,
+        "accuracy": 0.6775,
+        "macro_f1": 0.5466,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.526,
+            "recall": 0.476,
+            "f1": 0.5,
+            "support": 21
+          },
+          "Situation Report": {
+            "precision": 0.691,
+            "recall": 0.662,
+            "f1": 0.676,
+            "support": 71
+          },
+          "Map": {
+            "precision": 0.25,
+            "recall": 0.429,
+            "f1": 0.316,
+            "support": 7
+          },
+          "Infographic": {
+            "precision": 0.862,
+            "recall": 0.797,
+            "f1": 0.828,
+            "support": 118
+          },
+          "Analysis": {
+            "precision": 0.471,
+            "recall": 0.381,
+            "f1": 0.421,
+            "support": 21
+          },
+          "Other": {
+            "precision": 0.5,
+            "recall": 0.778,
+            "f1": 0.609,
+            "support": 9
+          },
+          "Assessment": {
+            "precision": 0.438,
+            "recall": 0.412,
+            "f1": 0.424,
+            "support": 17
+          },
+          "Manual and Guideline": {
+            "precision": 0.556,
+            "recall": 0.833,
+            "f1": 0.667,
+            "support": 6
+          },
+          "Appeal": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "UN Document": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.4,
+            "recall": 1.0,
+            "f1": 0.571,
+            "support": 4
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.25,
+            "recall": 0.429,
+            "f1": 0.316
+          },
+          "Infographic": {
+            "precision": 0.862,
+            "recall": 0.797,
+            "f1": 0.828
+          },
+          "Other": {
+            "precision": 0.897,
+            "recall": 0.921,
+            "f1": 0.908
+          }
+        }
+      }
+    },
+    {
+      "variant": "L3_title_file_source",
+      "features": {
+        "title": "blink",
+        "side": [
+          "file",
+          "source"
+        ],
+        "image_pca": 0,
+        "eval_title": "blink",
+        "model": "logreg",
+        "dims": 1029
+      },
+      "val": {
+        "n": 1918,
+        "accuracy": 0.7414,
+        "macro_f1": 0.6151,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.577,
+            "recall": 0.612,
+            "f1": 0.594,
+            "support": 147
+          },
+          "Situation Report": {
+            "precision": 0.769,
+            "recall": 0.704,
+            "f1": 0.735,
+            "support": 412
+          },
+          "Map": {
+            "precision": 0.648,
+            "recall": 0.657,
+            "f1": 0.652,
+            "support": 70
+          },
+          "Infographic": {
+            "precision": 0.859,
+            "recall": 0.904,
+            "f1": 0.881,
+            "support": 790
+          },
+          "Analysis": {
+            "precision": 0.676,
+            "recall": 0.556,
+            "f1": 0.61,
+            "support": 207
+          },
+          "Other": {
+            "precision": 0.6,
+            "recall": 0.809,
+            "f1": 0.689,
+            "support": 89
+          },
+          "Assessment": {
+            "precision": 0.554,
+            "recall": 0.415,
+            "f1": 0.475,
+            "support": 135
+          },
+          "Manual and Guideline": {
+            "precision": 0.575,
+            "recall": 0.622,
+            "f1": 0.597,
+            "support": 37
+          },
+          "Appeal": {
+            "precision": 0.208,
+            "recall": 0.5,
+            "f1": 0.294,
+            "support": 10
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.889,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.292,
+            "recall": 0.438,
+            "f1": 0.35,
+            "support": 16
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.648,
+            "recall": 0.657,
+            "f1": 0.652
+          },
+          "Infographic": {
+            "precision": 0.859,
+            "recall": 0.904,
+            "f1": 0.881
+          },
+          "Other": {
+            "precision": 0.944,
+            "recall": 0.906,
+            "f1": 0.925
+          }
+        }
+      },
+      "test": {
+        "n": 2828,
+        "accuracy": 0.7097,
+        "macro_f1": 0.5887,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.656,
+            "recall": 0.613,
+            "f1": 0.634,
+            "support": 199
+          },
+          "Situation Report": {
+            "precision": 0.735,
+            "recall": 0.654,
+            "f1": 0.692,
+            "support": 659
+          },
+          "Map": {
+            "precision": 0.447,
+            "recall": 0.623,
+            "f1": 0.52,
+            "support": 114
+          },
+          "Infographic": {
+            "precision": 0.844,
+            "recall": 0.818,
+            "f1": 0.831,
+            "support": 1188
+          },
+          "Analysis": {
+            "precision": 0.595,
+            "recall": 0.606,
+            "f1": 0.6,
+            "support": 259
+          },
+          "Other": {
+            "precision": 0.567,
+            "recall": 0.765,
+            "f1": 0.652,
+            "support": 132
+          },
+          "Assessment": {
+            "precision": 0.571,
+            "recall": 0.506,
+            "f1": 0.537,
+            "support": 158
+          },
+          "Manual and Guideline": {
+            "precision": 0.554,
+            "recall": 0.63,
+            "f1": 0.59,
+            "support": 73
+          },
+          "Appeal": {
+            "precision": 0.265,
+            "recall": 0.75,
+            "f1": 0.391,
+            "support": 12
+          },
+          "UN Document": {
+            "precision": 0.6,
+            "recall": 0.6,
+            "f1": 0.6,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.366,
+            "recall": 0.517,
+            "f1": 0.429,
+            "support": 29
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.447,
+            "recall": 0.623,
+            "f1": 0.52
+          },
+          "Infographic": {
+            "precision": 0.844,
+            "recall": 0.818,
+            "f1": 0.831
+          },
+          "Other": {
+            "precision": 0.902,
+            "recall": 0.897,
+            "f1": 0.9
+          }
+        }
+      },
+      "test_ci": {
+        "accuracy_95ci": [
+          0.6897,
+          0.7265
+        ],
+        "macro_f1_95ci": [
+          0.5365,
+          0.6254
+        ],
+        "per_class_f1_95ci": {
+          "News and Press Release": [
+            0.5817,
+            0.6842
+          ],
+          "Situation Report": [
+            0.6578,
+            0.722
+          ],
+          "Map": [
+            0.4519,
+            0.5853
+          ],
+          "Infographic": [
+            0.8123,
+            0.8466
+          ],
+          "Analysis": [
+            0.5537,
+            0.648
+          ],
+          "Other": [
+            0.591,
+            0.7094
+          ],
+          "Assessment": [
+            0.4598,
+            0.6001
+          ],
+          "Manual and Guideline": [
+            0.4885,
+            0.6772
+          ],
+          "Appeal": [
+            0.1877,
+            0.542
+          ],
+          "UN Document": [
+            0.0,
+            0.9231
+          ],
+          "Evaluation and Lessons Learned": [
+            0.2695,
+            0.5735
+          ]
+        }
+      },
+      "test_clean": {
+        "n": 276,
+        "accuracy": 0.6993,
+        "macro_f1": 0.5684,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.556,
+            "recall": 0.476,
+            "f1": 0.513,
+            "support": 21
+          },
+          "Situation Report": {
+            "precision": 0.681,
+            "recall": 0.69,
+            "f1": 0.685,
+            "support": 71
+          },
+          "Map": {
+            "precision": 0.364,
+            "recall": 0.571,
+            "f1": 0.444,
+            "support": 7
+          },
+          "Infographic": {
+            "precision": 0.872,
+            "recall": 0.805,
+            "f1": 0.837,
+            "support": 118
+          },
+          "Analysis": {
+            "precision": 0.571,
+            "recall": 0.571,
+            "f1": 0.571,
+            "support": 21
+          },
+          "Other": {
+            "precision": 0.636,
+            "recall": 0.778,
+            "f1": 0.7,
+            "support": 9
+          },
+          "Assessment": {
+            "precision": 0.438,
+            "recall": 0.412,
+            "f1": 0.424,
+            "support": 17
+          },
+          "Manual and Guideline": {
+            "precision": 0.429,
+            "recall": 0.5,
+            "f1": 0.462,
+            "support": 6
+          },
+          "Appeal": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "UN Document": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.444,
+            "recall": 1.0,
+            "f1": 0.615,
+            "support": 4
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.364,
+            "recall": 0.571,
+            "f1": 0.444
+          },
+          "Infographic": {
+            "precision": 0.872,
+            "recall": 0.805,
+            "f1": 0.837
+          },
+          "Other": {
+            "precision": 0.885,
+            "recall": 0.914,
+            "f1": 0.899
+          }
+        }
+      }
+    },
+    {
+      "variant": "L4_title_side",
+      "features": {
+        "title": "blink",
+        "side": [
+          "file",
+          "aspect",
+          "source"
+        ],
+        "image_pca": 0,
+        "eval_title": "blink",
+        "model": "logreg",
+        "dims": 1030
+      },
+      "val": {
+        "n": 1918,
+        "accuracy": 0.7466,
+        "macro_f1": 0.6147,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.582,
+            "recall": 0.605,
+            "f1": 0.593,
+            "support": 147
+          },
+          "Situation Report": {
+            "precision": 0.788,
+            "recall": 0.721,
+            "f1": 0.753,
+            "support": 412
+          },
+          "Map": {
+            "precision": 0.681,
+            "recall": 0.671,
+            "f1": 0.676,
+            "support": 70
+          },
+          "Infographic": {
+            "precision": 0.852,
+            "recall": 0.905,
+            "f1": 0.878,
+            "support": 790
+          },
+          "Analysis": {
+            "precision": 0.69,
+            "recall": 0.57,
+            "f1": 0.624,
+            "support": 207
+          },
+          "Other": {
+            "precision": 0.605,
+            "recall": 0.809,
+            "f1": 0.692,
+            "support": 89
+          },
+          "Assessment": {
+            "precision": 0.589,
+            "recall": 0.415,
+            "f1": 0.487,
+            "support": 135
+          },
+          "Manual and Guideline": {
+            "precision": 0.575,
+            "recall": 0.622,
+            "f1": 0.597,
+            "support": 37
+          },
+          "Appeal": {
+            "precision": 0.2,
+            "recall": 0.5,
+            "f1": 0.286,
+            "support": 10
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.889,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.231,
+            "recall": 0.375,
+            "f1": 0.286,
+            "support": 16
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.681,
+            "recall": 0.671,
+            "f1": 0.676
+          },
+          "Infographic": {
+            "precision": 0.852,
+            "recall": 0.905,
+            "f1": 0.878
+          },
+          "Other": {
+            "precision": 0.944,
+            "recall": 0.901,
+            "f1": 0.922
+          }
+        }
+      },
+      "test": {
+        "n": 2828,
+        "accuracy": 0.7107,
+        "macro_f1": 0.5949,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.656,
+            "recall": 0.603,
+            "f1": 0.628,
+            "support": 199
+          },
+          "Situation Report": {
+            "precision": 0.74,
+            "recall": 0.662,
+            "f1": 0.699,
+            "support": 659
+          },
+          "Map": {
+            "precision": 0.439,
+            "recall": 0.596,
+            "f1": 0.506,
+            "support": 114
+          },
+          "Infographic": {
+            "precision": 0.839,
+            "recall": 0.818,
+            "f1": 0.829,
+            "support": 1188
+          },
+          "Analysis": {
+            "precision": 0.604,
+            "recall": 0.618,
+            "f1": 0.611,
+            "support": 259
+          },
+          "Other": {
+            "precision": 0.572,
+            "recall": 0.75,
+            "f1": 0.649,
+            "support": 132
+          },
+          "Assessment": {
+            "precision": 0.562,
+            "recall": 0.513,
+            "f1": 0.536,
+            "support": 158
+          },
+          "Manual and Guideline": {
+            "precision": 0.565,
+            "recall": 0.658,
+            "f1": 0.608,
+            "support": 73
+          },
+          "Appeal": {
+            "precision": 0.273,
+            "recall": 0.75,
+            "f1": 0.4,
+            "support": 12
+          },
+          "UN Document": {
+            "precision": 0.75,
+            "recall": 0.6,
+            "f1": 0.667,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.359,
+            "recall": 0.483,
+            "f1": 0.412,
+            "support": 29
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.439,
+            "recall": 0.596,
+            "f1": 0.506
+          },
+          "Infographic": {
+            "precision": 0.839,
+            "recall": 0.818,
+            "f1": 0.829
+          },
+          "Other": {
+            "precision": 0.902,
+            "recall": 0.896,
+            "f1": 0.899
+          }
+        }
+      },
+      "test_ci": {
+        "accuracy_95ci": [
+          0.6909,
+          0.7283
+        ],
+        "macro_f1_95ci": [
+          0.5356,
+          0.6313
+        ],
+        "per_class_f1_95ci": {
+          "News and Press Release": [
+            0.5781,
+            0.6827
+          ],
+          "Situation Report": [
+            0.6661,
+            0.7246
+          ],
+          "Map": [
+            0.432,
+            0.574
+          ],
+          "Infographic": [
+            0.8104,
+            0.8453
+          ],
+          "Analysis": [
+            0.563,
+            0.6568
+          ],
+          "Other": [
+            0.5827,
+            0.707
+          ],
+          "Assessment": [
+            0.4615,
+            0.5959
+          ],
+          "Manual and Guideline": [
+            0.5181,
+            0.6935
+          ],
+          "Appeal": [
+            0.1979,
+            0.55
+          ],
+          "UN Document": [
+            0.0,
+            1.0
+          ],
+          "Evaluation and Lessons Learned": [
+            0.2436,
+            0.5482
+          ]
+        }
+      },
+      "test_clean": {
+        "n": 276,
+        "accuracy": 0.7029,
+        "macro_f1": 0.5817,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.588,
+            "recall": 0.476,
+            "f1": 0.526,
+            "support": 21
+          },
+          "Situation Report": {
+            "precision": 0.685,
+            "recall": 0.704,
+            "f1": 0.694,
+            "support": 71
+          },
+          "Map": {
+            "precision": 0.364,
+            "recall": 0.571,
+            "f1": 0.444,
+            "support": 7
+          },
+          "Infographic": {
+            "precision": 0.877,
+            "recall": 0.788,
+            "f1": 0.83,
+            "support": 118
+          },
+          "Analysis": {
+            "precision": 0.591,
+            "recall": 0.619,
+            "f1": 0.605,
+            "support": 21
+          },
+          "Other": {
+            "precision": 0.636,
+            "recall": 0.778,
+            "f1": 0.7,
+            "support": 9
+          },
+          "Assessment": {
+            "precision": 0.412,
+            "recall": 0.412,
+            "f1": 0.412,
+            "support": 17
+          },
+          "Manual and Guideline": {
+            "precision": 0.5,
+            "recall": 0.667,
+            "f1": 0.571,
+            "support": 6
+          },
+          "Appeal": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "UN Document": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.444,
+            "recall": 1.0,
+            "f1": 0.615,
+            "support": 4
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.364,
+            "recall": 0.571,
+            "f1": 0.444
+          },
+          "Infographic": {
+            "precision": 0.877,
+            "recall": 0.788,
+            "f1": 0.83
+          },
+          "Other": {
+            "precision": 0.874,
+            "recall": 0.921,
+            "f1": 0.897
+          }
+        }
+      }
+    },
+    {
+      "variant": "L5_title_side_img32",
+      "features": {
+        "title": "blink",
+        "side": [
+          "file",
+          "aspect",
+          "source"
+        ],
+        "image_pca": 32,
+        "eval_title": "blink",
+        "model": "logreg",
+        "dims": 1062
+      },
+      "val": {
+        "n": 1918,
+        "accuracy": 0.7753,
+        "macro_f1": 0.6564,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.61,
+            "recall": 0.639,
+            "f1": 0.625,
+            "support": 147
+          },
+          "Situation Report": {
+            "precision": 0.764,
+            "recall": 0.745,
+            "f1": 0.754,
+            "support": 412
+          },
+          "Map": {
+            "precision": 0.913,
+            "recall": 0.9,
+            "f1": 0.906,
+            "support": 70
+          },
+          "Infographic": {
+            "precision": 0.92,
+            "recall": 0.918,
+            "f1": 0.919,
+            "support": 790
+          },
+          "Analysis": {
+            "precision": 0.672,
+            "recall": 0.614,
+            "f1": 0.641,
+            "support": 207
+          },
+          "Other": {
+            "precision": 0.629,
+            "recall": 0.82,
+            "f1": 0.712,
+            "support": 89
+          },
+          "Assessment": {
+            "precision": 0.532,
+            "recall": 0.43,
+            "f1": 0.475,
+            "support": 135
+          },
+          "Manual and Guideline": {
+            "precision": 0.615,
+            "recall": 0.649,
+            "f1": 0.632,
+            "support": 37
+          },
+          "Appeal": {
+            "precision": 0.286,
+            "recall": 0.6,
+            "f1": 0.387,
+            "support": 10
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.889,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.222,
+            "recall": 0.375,
+            "f1": 0.279,
+            "support": 16
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.913,
+            "recall": 0.9,
+            "f1": 0.906
+          },
+          "Infographic": {
+            "precision": 0.92,
+            "recall": 0.918,
+            "f1": 0.919
+          },
+          "Other": {
+            "precision": 0.943,
+            "recall": 0.945,
+            "f1": 0.944
+          }
+        }
+      },
+      "test": {
+        "n": 2828,
+        "accuracy": 0.7571,
+        "macro_f1": 0.6536,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.668,
+            "recall": 0.628,
+            "f1": 0.648,
+            "support": 199
+          },
+          "Situation Report": {
+            "precision": 0.759,
+            "recall": 0.721,
+            "f1": 0.739,
+            "support": 659
+          },
+          "Map": {
+            "precision": 0.701,
+            "recall": 0.886,
+            "f1": 0.783,
+            "support": 114
+          },
+          "Infographic": {
+            "precision": 0.902,
+            "recall": 0.849,
+            "f1": 0.875,
+            "support": 1188
+          },
+          "Analysis": {
+            "precision": 0.612,
+            "recall": 0.633,
+            "f1": 0.622,
+            "support": 259
+          },
+          "Other": {
+            "precision": 0.612,
+            "recall": 0.788,
+            "f1": 0.689,
+            "support": 132
+          },
+          "Assessment": {
+            "precision": 0.578,
+            "recall": 0.563,
+            "f1": 0.571,
+            "support": 158
+          },
+          "Manual and Guideline": {
+            "precision": 0.563,
+            "recall": 0.671,
+            "f1": 0.613,
+            "support": 73
+          },
+          "Appeal": {
+            "precision": 0.258,
+            "recall": 0.667,
+            "f1": 0.372,
+            "support": 12
+          },
+          "UN Document": {
+            "precision": 0.833,
+            "recall": 1.0,
+            "f1": 0.909,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.333,
+            "recall": 0.414,
+            "f1": 0.369,
+            "support": 29
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.701,
+            "recall": 0.886,
+            "f1": 0.783
+          },
+          "Infographic": {
+            "precision": 0.902,
+            "recall": 0.849,
+            "f1": 0.875
+          },
+          "Other": {
+            "precision": 0.912,
+            "recall": 0.935,
+            "f1": 0.923
+          }
+        }
+      },
+      "test_ci": {
+        "accuracy_95ci": [
+          0.741,
+          0.7718
+        ],
+        "macro_f1_95ci": [
+          0.6134,
+          0.6816
+        ],
+        "per_class_f1_95ci": {
+          "News and Press Release": [
+            0.6014,
+            0.7028
+          ],
+          "Situation Report": [
+            0.7118,
+            0.7647
+          ],
+          "Map": [
+            0.7234,
+            0.8296
+          ],
+          "Infographic": [
+            0.8604,
+            0.8891
+          ],
+          "Analysis": [
+            0.5763,
+            0.6704
+          ],
+          "Other": [
+            0.6258,
+            0.7428
+          ],
+          "Assessment": [
+            0.4991,
+            0.6282
+          ],
+          "Manual and Guideline": [
+            0.512,
+            0.6959
+          ],
+          "Appeal": [
+            0.1558,
+            0.5362
+          ],
+          "UN Document": [
+            0.6167,
+            1.0
+          ],
+          "Evaluation and Lessons Learned": [
+            0.1979,
+            0.5069
+          ]
+        }
+      },
+      "test_clean": {
+        "n": 276,
+        "accuracy": 0.7536,
+        "macro_f1": 0.6169,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.684,
+            "recall": 0.619,
+            "f1": 0.65,
+            "support": 21
+          },
+          "Situation Report": {
+            "precision": 0.732,
+            "recall": 0.732,
+            "f1": 0.732,
+            "support": 71
+          },
+          "Map": {
+            "precision": 0.667,
+            "recall": 0.571,
+            "f1": 0.615,
+            "support": 7
+          },
+          "Infographic": {
+            "precision": 0.879,
+            "recall": 0.864,
+            "f1": 0.872,
+            "support": 118
+          },
+          "Analysis": {
+            "precision": 0.571,
+            "recall": 0.571,
+            "f1": 0.571,
+            "support": 21
+          },
+          "Other": {
+            "precision": 0.778,
+            "recall": 0.778,
+            "f1": 0.778,
+            "support": 9
+          },
+          "Assessment": {
+            "precision": 0.5,
+            "recall": 0.471,
+            "f1": 0.485,
+            "support": 17
+          },
+          "Manual and Guideline": {
+            "precision": 0.571,
+            "recall": 0.667,
+            "f1": 0.615,
+            "support": 6
+          },
+          "Appeal": {
+            "precision": 0.667,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 2
+          },
+          "UN Document": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.667,
+            "support": 4
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.667,
+            "recall": 0.571,
+            "f1": 0.615
+          },
+          "Infographic": {
+            "precision": 0.879,
+            "recall": 0.864,
+            "f1": 0.872
+          },
+          "Other": {
+            "precision": 0.909,
+            "recall": 0.927,
+            "f1": 0.918
+          }
+        }
+      }
+    },
+    {
+      "variant": "L6_title_side_img64",
+      "features": {
+        "title": "blink",
+        "side": [
+          "file",
+          "aspect",
+          "source"
+        ],
+        "image_pca": 64,
+        "eval_title": "blink",
+        "model": "logreg",
+        "dims": 1094
+      },
+      "val": {
+        "n": 1918,
+        "accuracy": 0.7842,
+        "macro_f1": 0.6671,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.641,
+            "recall": 0.667,
+            "f1": 0.653,
+            "support": 147
+          },
+          "Situation Report": {
+            "precision": 0.773,
+            "recall": 0.762,
+            "f1": 0.768,
+            "support": 412
+          },
+          "Map": {
+            "precision": 0.889,
+            "recall": 0.914,
+            "f1": 0.901,
+            "support": 70
+          },
+          "Infographic": {
+            "precision": 0.926,
+            "recall": 0.916,
+            "f1": 0.921,
+            "support": 790
+          },
+          "Analysis": {
+            "precision": 0.681,
+            "recall": 0.618,
+            "f1": 0.648,
+            "support": 207
+          },
+          "Other": {
+            "precision": 0.632,
+            "recall": 0.809,
+            "f1": 0.709,
+            "support": 89
+          },
+          "Assessment": {
+            "precision": 0.559,
+            "recall": 0.459,
+            "f1": 0.504,
+            "support": 135
+          },
+          "Manual and Guideline": {
+            "precision": 0.619,
+            "recall": 0.703,
+            "f1": 0.658,
+            "support": 37
+          },
+          "Appeal": {
+            "precision": 0.3,
+            "recall": 0.6,
+            "f1": 0.4,
+            "support": 10
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.889,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.231,
+            "recall": 0.375,
+            "f1": 0.286,
+            "support": 16
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.889,
+            "recall": 0.914,
+            "f1": 0.901
+          },
+          "Infographic": {
+            "precision": 0.926,
+            "recall": 0.916,
+            "f1": 0.921
+          },
+          "Other": {
+            "precision": 0.944,
+            "recall": 0.949,
+            "f1": 0.946
+          }
+        }
+      },
+      "test": {
+        "n": 2828,
+        "accuracy": 0.7592,
+        "macro_f1": 0.6687,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.709,
+            "recall": 0.648,
+            "f1": 0.677,
+            "support": 199
+          },
+          "Situation Report": {
+            "precision": 0.76,
+            "recall": 0.724,
+            "f1": 0.741,
+            "support": 659
+          },
+          "Map": {
+            "precision": 0.694,
+            "recall": 0.895,
+            "f1": 0.782,
+            "support": 114
+          },
+          "Infographic": {
+            "precision": 0.903,
+            "recall": 0.849,
+            "f1": 0.875,
+            "support": 1188
+          },
+          "Analysis": {
+            "precision": 0.602,
+            "recall": 0.618,
+            "f1": 0.61,
+            "support": 259
+          },
+          "Other": {
+            "precision": 0.65,
+            "recall": 0.803,
+            "f1": 0.719,
+            "support": 132
+          },
+          "Assessment": {
+            "precision": 0.537,
+            "recall": 0.551,
+            "f1": 0.544,
+            "support": 158
+          },
+          "Manual and Guideline": {
+            "precision": 0.565,
+            "recall": 0.712,
+            "f1": 0.63,
+            "support": 73
+          },
+          "Appeal": {
+            "precision": 0.321,
+            "recall": 0.75,
+            "f1": 0.45,
+            "support": 12
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.289,
+            "recall": 0.379,
+            "f1": 0.328,
+            "support": 29
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.694,
+            "recall": 0.895,
+            "f1": 0.782
+          },
+          "Infographic": {
+            "precision": 0.903,
+            "recall": 0.849,
+            "f1": 0.875
+          },
+          "Other": {
+            "precision": 0.914,
+            "recall": 0.937,
+            "f1": 0.926
+          }
+        }
+      },
+      "test_ci": {
+        "accuracy_95ci": [
+          0.7431,
+          0.7737
+        ],
+        "macro_f1_95ci": [
+          0.6357,
+          0.6928
+        ],
+        "per_class_f1_95ci": {
+          "News and Press Release": [
+            0.6272,
+            0.7257
+          ],
+          "Situation Report": [
+            0.7138,
+            0.7647
+          ],
+          "Map": [
+            0.7227,
+            0.8334
+          ],
+          "Infographic": [
+            0.8601,
+            0.891
+          ],
+          "Analysis": [
+            0.5627,
+            0.6503
+          ],
+          "Other": [
+            0.6573,
+            0.7748
+          ],
+          "Assessment": [
+            0.4729,
+            0.606
+          ],
+          "Manual and Guideline": [
+            0.5357,
+            0.7113
+          ],
+          "Appeal": [
+            0.2113,
+            0.6302
+          ],
+          "UN Document": [
+            1.0,
+            1.0
+          ],
+          "Evaluation and Lessons Learned": [
+            0.1574,
+            0.4682
+          ]
+        }
+      },
+      "test_clean": {
+        "n": 276,
+        "accuracy": 0.7645,
+        "macro_f1": 0.6437,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.833,
+            "recall": 0.714,
+            "f1": 0.769,
+            "support": 21
+          },
+          "Situation Report": {
+            "precision": 0.732,
+            "recall": 0.732,
+            "f1": 0.732,
+            "support": 71
+          },
+          "Map": {
+            "precision": 0.625,
+            "recall": 0.714,
+            "f1": 0.667,
+            "support": 7
+          },
+          "Infographic": {
+            "precision": 0.879,
+            "recall": 0.864,
+            "f1": 0.872,
+            "support": 118
+          },
+          "Analysis": {
+            "precision": 0.55,
+            "recall": 0.524,
+            "f1": 0.537,
+            "support": 21
+          },
+          "Other": {
+            "precision": 0.778,
+            "recall": 0.778,
+            "f1": 0.778,
+            "support": 9
+          },
+          "Assessment": {
+            "precision": 0.5,
+            "recall": 0.471,
+            "f1": 0.485,
+            "support": 17
+          },
+          "Manual and Guideline": {
+            "precision": 0.625,
+            "recall": 0.833,
+            "f1": 0.714,
+            "support": 6
+          },
+          "Appeal": {
+            "precision": 0.667,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 2
+          },
+          "UN Document": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.571,
+            "recall": 1.0,
+            "f1": 0.727,
+            "support": 4
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.625,
+            "recall": 0.714,
+            "f1": 0.667
+          },
+          "Infographic": {
+            "precision": 0.879,
+            "recall": 0.864,
+            "f1": 0.872
+          },
+          "Other": {
+            "precision": 0.914,
+            "recall": 0.921,
+            "f1": 0.917
+          }
+        }
+      }
+    },
+    {
+      "variant": "A_potion",
+      "features": {
+        "title": "potion",
+        "side": [
+          "file",
+          "aspect",
+          "source"
+        ],
+        "image_pca": 64,
+        "eval_title": "potion",
+        "model": "logreg",
+        "dims": 1094
+      },
+      "val": {
+        "n": 1918,
+        "accuracy": 0.7868,
+        "macro_f1": 0.6796,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.645,
+            "recall": 0.741,
+            "f1": 0.69,
+            "support": 147
+          },
+          "Situation Report": {
+            "precision": 0.813,
+            "recall": 0.716,
+            "f1": 0.761,
+            "support": 412
+          },
+          "Map": {
+            "precision": 0.873,
+            "recall": 0.886,
+            "f1": 0.879,
+            "support": 70
+          },
+          "Infographic": {
+            "precision": 0.918,
+            "recall": 0.91,
+            "f1": 0.914,
+            "support": 790
+          },
+          "Analysis": {
+            "precision": 0.738,
+            "recall": 0.599,
+            "f1": 0.661,
+            "support": 207
+          },
+          "Other": {
+            "precision": 0.716,
+            "recall": 0.82,
+            "f1": 0.764,
+            "support": 89
+          },
+          "Assessment": {
+            "precision": 0.535,
+            "recall": 0.615,
+            "f1": 0.572,
+            "support": 135
+          },
+          "Manual and Guideline": {
+            "precision": 0.481,
+            "recall": 0.676,
+            "f1": 0.562,
+            "support": 37
+          },
+          "Appeal": {
+            "precision": 0.296,
+            "recall": 0.8,
+            "f1": 0.432,
+            "support": 10
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.889,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.292,
+            "recall": 0.438,
+            "f1": 0.35,
+            "support": 16
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.873,
+            "recall": 0.886,
+            "f1": 0.879
+          },
+          "Infographic": {
+            "precision": 0.918,
+            "recall": 0.91,
+            "f1": 0.914
+          },
+          "Other": {
+            "precision": 0.94,
+            "recall": 0.945,
+            "f1": 0.943
+          }
+        }
+      },
+      "test": {
+        "n": 2828,
+        "accuracy": 0.7581,
+        "macro_f1": 0.6464,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.662,
+            "recall": 0.648,
+            "f1": 0.655,
+            "support": 199
+          },
+          "Situation Report": {
+            "precision": 0.795,
+            "recall": 0.741,
+            "f1": 0.767,
+            "support": 659
+          },
+          "Map": {
+            "precision": 0.679,
+            "recall": 0.833,
+            "f1": 0.748,
+            "support": 114
+          },
+          "Infographic": {
+            "precision": 0.9,
+            "recall": 0.845,
+            "f1": 0.872,
+            "support": 1188
+          },
+          "Analysis": {
+            "precision": 0.645,
+            "recall": 0.602,
+            "f1": 0.623,
+            "support": 259
+          },
+          "Other": {
+            "precision": 0.632,
+            "recall": 0.78,
+            "f1": 0.698,
+            "support": 132
+          },
+          "Assessment": {
+            "precision": 0.508,
+            "recall": 0.595,
+            "f1": 0.548,
+            "support": 158
+          },
+          "Manual and Guideline": {
+            "precision": 0.549,
+            "recall": 0.685,
+            "f1": 0.61,
+            "support": 73
+          },
+          "Appeal": {
+            "precision": 0.231,
+            "recall": 0.75,
+            "f1": 0.353,
+            "support": 12
+          },
+          "UN Document": {
+            "precision": 0.833,
+            "recall": 1.0,
+            "f1": 0.909,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.289,
+            "recall": 0.379,
+            "f1": 0.328,
+            "support": 29
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.679,
+            "recall": 0.833,
+            "f1": 0.748
+          },
+          "Infographic": {
+            "precision": 0.9,
+            "recall": 0.845,
+            "f1": 0.872
+          },
+          "Other": {
+            "precision": 0.911,
+            "recall": 0.939,
+            "f1": 0.925
+          }
+        }
+      },
+      "test_ci": {
+        "accuracy_95ci": [
+          0.7413,
+          0.7728
+        ],
+        "macro_f1_95ci": [
+          0.6082,
+          0.6689
+        ],
+        "per_class_f1_95ci": {
+          "News and Press Release": [
+            0.5986,
+            0.7062
+          ],
+          "Situation Report": [
+            0.7398,
+            0.7908
+          ],
+          "Map": [
+            0.6879,
+            0.7984
+          ],
+          "Infographic": [
+            0.8561,
+            0.8864
+          ],
+          "Analysis": [
+            0.5711,
+            0.671
+          ],
+          "Other": [
+            0.633,
+            0.7564
+          ],
+          "Assessment": [
+            0.4812,
+            0.6084
+          ],
+          "Manual and Guideline": [
+            0.5176,
+            0.6866
+          ],
+          "Appeal": [
+            0.1764,
+            0.4912
+          ],
+          "UN Document": [
+            0.6167,
+            1.0
+          ],
+          "Evaluation and Lessons Learned": [
+            0.1875,
+            0.4691
+          ]
+        }
+      },
+      "test_clean": {
+        "n": 276,
+        "accuracy": 0.7717,
+        "macro_f1": 0.6298,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.778,
+            "recall": 0.667,
+            "f1": 0.718,
+            "support": 21
+          },
+          "Situation Report": {
+            "precision": 0.8,
+            "recall": 0.789,
+            "f1": 0.794,
+            "support": 71
+          },
+          "Map": {
+            "precision": 0.5,
+            "recall": 0.429,
+            "f1": 0.462,
+            "support": 7
+          },
+          "Infographic": {
+            "precision": 0.892,
+            "recall": 0.839,
+            "f1": 0.865,
+            "support": 118
+          },
+          "Analysis": {
+            "precision": 0.611,
+            "recall": 0.524,
+            "f1": 0.564,
+            "support": 21
+          },
+          "Other": {
+            "precision": 0.7,
+            "recall": 0.778,
+            "f1": 0.737,
+            "support": 9
+          },
+          "Assessment": {
+            "precision": 0.48,
+            "recall": 0.706,
+            "f1": 0.571,
+            "support": 17
+          },
+          "Manual and Guideline": {
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1": 0.75,
+            "support": 6
+          },
+          "Appeal": {
+            "precision": 0.667,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 2
+          },
+          "UN Document": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.6,
+            "recall": 0.75,
+            "f1": 0.667,
+            "support": 4
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.5,
+            "recall": 0.429,
+            "f1": 0.462
+          },
+          "Infographic": {
+            "precision": 0.892,
+            "recall": 0.839,
+            "f1": 0.865
+          },
+          "Other": {
+            "precision": 0.899,
+            "recall": 0.947,
+            "f1": 0.923
+          }
+        }
+      }
+    },
+    {
+      "variant": "A_no_corrupt",
+      "features": {
+        "title": "blink_noc",
+        "side": [
+          "file",
+          "aspect",
+          "source"
+        ],
+        "image_pca": 64,
+        "eval_title": "blink_noc",
+        "model": "logreg",
+        "dims": 1094
+      },
+      "val": {
+        "n": 1918,
+        "accuracy": 0.7888,
+        "macro_f1": 0.6788,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.65,
+            "recall": 0.694,
+            "f1": 0.671,
+            "support": 147
+          },
+          "Situation Report": {
+            "precision": 0.763,
+            "recall": 0.76,
+            "f1": 0.762,
+            "support": 412
+          },
+          "Map": {
+            "precision": 0.877,
+            "recall": 0.914,
+            "f1": 0.895,
+            "support": 70
+          },
+          "Infographic": {
+            "precision": 0.931,
+            "recall": 0.915,
+            "f1": 0.923,
+            "support": 790
+          },
+          "Analysis": {
+            "precision": 0.694,
+            "recall": 0.657,
+            "f1": 0.675,
+            "support": 207
+          },
+          "Other": {
+            "precision": 0.664,
+            "recall": 0.82,
+            "f1": 0.734,
+            "support": 89
+          },
+          "Assessment": {
+            "precision": 0.545,
+            "recall": 0.444,
+            "f1": 0.49,
+            "support": 135
+          },
+          "Manual and Guideline": {
+            "precision": 0.65,
+            "recall": 0.703,
+            "f1": 0.675,
+            "support": 37
+          },
+          "Appeal": {
+            "precision": 0.375,
+            "recall": 0.6,
+            "f1": 0.462,
+            "support": 10
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.889,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.24,
+            "recall": 0.375,
+            "f1": 0.293,
+            "support": 16
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.877,
+            "recall": 0.914,
+            "f1": 0.895
+          },
+          "Infographic": {
+            "precision": 0.931,
+            "recall": 0.915,
+            "f1": 0.923
+          },
+          "Other": {
+            "precision": 0.943,
+            "recall": 0.952,
+            "f1": 0.947
+          }
+        }
+      },
+      "test": {
+        "n": 2828,
+        "accuracy": 0.762,
+        "macro_f1": 0.6746,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.704,
+            "recall": 0.668,
+            "f1": 0.686,
+            "support": 199
+          },
+          "Situation Report": {
+            "precision": 0.762,
+            "recall": 0.728,
+            "f1": 0.745,
+            "support": 659
+          },
+          "Map": {
+            "precision": 0.705,
+            "recall": 0.904,
+            "f1": 0.792,
+            "support": 114
+          },
+          "Infographic": {
+            "precision": 0.907,
+            "recall": 0.85,
+            "f1": 0.877,
+            "support": 1188
+          },
+          "Analysis": {
+            "precision": 0.585,
+            "recall": 0.625,
+            "f1": 0.604,
+            "support": 259
+          },
+          "Other": {
+            "precision": 0.652,
+            "recall": 0.78,
+            "f1": 0.71,
+            "support": 132
+          },
+          "Assessment": {
+            "precision": 0.558,
+            "recall": 0.551,
+            "f1": 0.554,
+            "support": 158
+          },
+          "Manual and Guideline": {
+            "precision": 0.584,
+            "recall": 0.712,
+            "f1": 0.642,
+            "support": 73
+          },
+          "Appeal": {
+            "precision": 0.36,
+            "recall": 0.75,
+            "f1": 0.486,
+            "support": 12
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.282,
+            "recall": 0.379,
+            "f1": 0.324,
+            "support": 29
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.705,
+            "recall": 0.904,
+            "f1": 0.792
+          },
+          "Infographic": {
+            "precision": 0.907,
+            "recall": 0.85,
+            "f1": 0.877
+          },
+          "Other": {
+            "precision": 0.914,
+            "recall": 0.939,
+            "f1": 0.926
+          }
+        }
+      },
+      "test_ci": {
+        "accuracy_95ci": [
+          0.7457,
+          0.7774
+        ],
+        "macro_f1_95ci": [
+          0.6425,
+          0.698
+        ],
+        "per_class_f1_95ci": {
+          "News and Press Release": [
+            0.6406,
+            0.7314
+          ],
+          "Situation Report": [
+            0.7177,
+            0.7695
+          ],
+          "Map": [
+            0.7316,
+            0.8366
+          ],
+          "Infographic": [
+            0.8625,
+            0.8907
+          ],
+          "Analysis": [
+            0.5574,
+            0.6459
+          ],
+          "Other": [
+            0.651,
+            0.7666
+          ],
+          "Assessment": [
+            0.4877,
+            0.6167
+          ],
+          "Manual and Guideline": [
+            0.5466,
+            0.7305
+          ],
+          "Appeal": [
+            0.2538,
+            0.6452
+          ],
+          "UN Document": [
+            1.0,
+            1.0
+          ],
+          "Evaluation and Lessons Learned": [
+            0.1574,
+            0.4613
+          ]
+        }
+      },
+      "test_clean": {
+        "n": 276,
+        "accuracy": 0.7645,
+        "macro_f1": 0.6461,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.824,
+            "recall": 0.667,
+            "f1": 0.737,
+            "support": 21
+          },
+          "Situation Report": {
+            "precision": 0.732,
+            "recall": 0.732,
+            "f1": 0.732,
+            "support": 71
+          },
+          "Map": {
+            "precision": 0.714,
+            "recall": 0.714,
+            "f1": 0.714,
+            "support": 7
+          },
+          "Infographic": {
+            "precision": 0.887,
+            "recall": 0.864,
+            "f1": 0.876,
+            "support": 118
+          },
+          "Analysis": {
+            "precision": 0.545,
+            "recall": 0.571,
+            "f1": 0.558,
+            "support": 21
+          },
+          "Other": {
+            "precision": 0.778,
+            "recall": 0.778,
+            "f1": 0.778,
+            "support": 9
+          },
+          "Assessment": {
+            "precision": 0.471,
+            "recall": 0.471,
+            "f1": 0.471,
+            "support": 17
+          },
+          "Manual and Guideline": {
+            "precision": 0.625,
+            "recall": 0.833,
+            "f1": 0.714,
+            "support": 6
+          },
+          "Appeal": {
+            "precision": 0.667,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 2
+          },
+          "UN Document": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.571,
+            "recall": 1.0,
+            "f1": 0.727,
+            "support": 4
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.714,
+            "recall": 0.714,
+            "f1": 0.714
+          },
+          "Infographic": {
+            "precision": 0.887,
+            "recall": 0.864,
+            "f1": 0.876
+          },
+          "Other": {
+            "precision": 0.909,
+            "recall": 0.927,
+            "f1": 0.918
+          }
+        }
+      }
+    },
+    {
+      "variant": "A_final_eval",
+      "features": {
+        "title": "blink",
+        "side": [
+          "file",
+          "aspect",
+          "source"
+        ],
+        "image_pca": 64,
+        "eval_title": "blink_final",
+        "model": "logreg",
+        "dims": 1094
+      },
+      "val": {
+        "n": 1918,
+        "accuracy": 0.7904,
+        "macro_f1": 0.6763,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.71,
+            "recall": 0.633,
+            "f1": 0.669,
+            "support": 147
+          },
+          "Situation Report": {
+            "precision": 0.771,
+            "recall": 0.794,
+            "f1": 0.782,
+            "support": 412
+          },
+          "Map": {
+            "precision": 0.846,
+            "recall": 0.943,
+            "f1": 0.892,
+            "support": 70
+          },
+          "Infographic": {
+            "precision": 0.924,
+            "recall": 0.909,
+            "f1": 0.916,
+            "support": 790
+          },
+          "Analysis": {
+            "precision": 0.71,
+            "recall": 0.638,
+            "f1": 0.672,
+            "support": 207
+          },
+          "Other": {
+            "precision": 0.67,
+            "recall": 0.73,
+            "f1": 0.699,
+            "support": 89
+          },
+          "Assessment": {
+            "precision": 0.566,
+            "recall": 0.541,
+            "f1": 0.553,
+            "support": 135
+          },
+          "Manual and Guideline": {
+            "precision": 0.537,
+            "recall": 0.595,
+            "f1": 0.564,
+            "support": 37
+          },
+          "Appeal": {
+            "precision": 0.421,
+            "recall": 0.8,
+            "f1": 0.552,
+            "support": 10
+          },
+          "UN Document": {
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1": 0.8,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.258,
+            "recall": 0.5,
+            "f1": 0.34,
+            "support": 16
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.846,
+            "recall": 0.943,
+            "f1": 0.892
+          },
+          "Infographic": {
+            "precision": 0.924,
+            "recall": 0.909,
+            "f1": 0.916
+          },
+          "Other": {
+            "precision": 0.942,
+            "recall": 0.946,
+            "f1": 0.944
+          }
+        }
+      },
+      "test": {
+        "n": 2828,
+        "accuracy": 0.7627,
+        "macro_f1": 0.6875,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.761,
+            "recall": 0.608,
+            "f1": 0.676,
+            "support": 199
+          },
+          "Situation Report": {
+            "precision": 0.75,
+            "recall": 0.741,
+            "f1": 0.745,
+            "support": 659
+          },
+          "Map": {
+            "precision": 0.667,
+            "recall": 0.877,
+            "f1": 0.758,
+            "support": 114
+          },
+          "Infographic": {
+            "precision": 0.902,
+            "recall": 0.852,
+            "f1": 0.876,
+            "support": 1188
+          },
+          "Analysis": {
+            "precision": 0.615,
+            "recall": 0.649,
+            "f1": 0.632,
+            "support": 259
+          },
+          "Other": {
+            "precision": 0.628,
+            "recall": 0.689,
+            "f1": 0.657,
+            "support": 132
+          },
+          "Assessment": {
+            "precision": 0.563,
+            "recall": 0.595,
+            "f1": 0.578,
+            "support": 158
+          },
+          "Manual and Guideline": {
+            "precision": 0.582,
+            "recall": 0.726,
+            "f1": 0.646,
+            "support": 73
+          },
+          "Appeal": {
+            "precision": 0.435,
+            "recall": 0.833,
+            "f1": 0.571,
+            "support": 12
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.357,
+            "recall": 0.517,
+            "f1": 0.423,
+            "support": 29
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.667,
+            "recall": 0.877,
+            "f1": 0.758
+          },
+          "Infographic": {
+            "precision": 0.902,
+            "recall": 0.852,
+            "f1": 0.876
+          },
+          "Other": {
+            "precision": 0.918,
+            "recall": 0.936,
+            "f1": 0.927
+          }
+        }
+      },
+      "test_ci": {
+        "accuracy_95ci": [
+          0.7463,
+          0.7767
+        ],
+        "macro_f1_95ci": [
+          0.6538,
+          0.7099
+        ],
+        "per_class_f1_95ci": {
+          "News and Press Release": [
+            0.6233,
+            0.7297
+          ],
+          "Situation Report": [
+            0.717,
+            0.7668
+          ],
+          "Map": [
+            0.6958,
+            0.8096
+          ],
+          "Infographic": [
+            0.8607,
+            0.8912
+          ],
+          "Analysis": [
+            0.5842,
+            0.6752
+          ],
+          "Other": [
+            0.591,
+            0.719
+          ],
+          "Assessment": [
+            0.5147,
+            0.6415
+          ],
+          "Manual and Guideline": [
+            0.55,
+            0.7368
+          ],
+          "Appeal": [
+            0.3452,
+            0.7249
+          ],
+          "UN Document": [
+            1.0,
+            1.0
+          ],
+          "Evaluation and Lessons Learned": [
+            0.2567,
+            0.5547
+          ]
+        }
+      },
+      "test_clean": {
+        "n": 276,
+        "accuracy": 0.7717,
+        "macro_f1": 0.668,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.938,
+            "recall": 0.714,
+            "f1": 0.811,
+            "support": 21
+          },
+          "Situation Report": {
+            "precision": 0.716,
+            "recall": 0.746,
+            "f1": 0.731,
+            "support": 71
+          },
+          "Map": {
+            "precision": 0.571,
+            "recall": 0.571,
+            "f1": 0.571,
+            "support": 7
+          },
+          "Infographic": {
+            "precision": 0.887,
+            "recall": 0.864,
+            "f1": 0.876,
+            "support": 118
+          },
+          "Analysis": {
+            "precision": 0.6,
+            "recall": 0.571,
+            "f1": 0.585,
+            "support": 21
+          },
+          "Other": {
+            "precision": 0.778,
+            "recall": 0.778,
+            "f1": 0.778,
+            "support": 9
+          },
+          "Assessment": {
+            "precision": 0.474,
+            "recall": 0.529,
+            "f1": 0.5,
+            "support": 17
+          },
+          "Manual and Guideline": {
+            "precision": 0.714,
+            "recall": 0.833,
+            "f1": 0.769,
+            "support": 6
+          },
+          "Appeal": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "UN Document": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.571,
+            "recall": 1.0,
+            "f1": 0.727,
+            "support": 4
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.571,
+            "recall": 0.571,
+            "f1": 0.571
+          },
+          "Infographic": {
+            "precision": 0.887,
+            "recall": 0.864,
+            "f1": 0.876
+          },
+          "Other": {
+            "precision": 0.916,
+            "recall": 0.934,
+            "f1": 0.925
+          }
+        }
+      }
+    },
+    {
+      "variant": "A_image_only",
+      "features": {
+        "title": "none",
+        "side": [
+          "file",
+          "aspect",
+          "source"
+        ],
+        "image_pca": 64,
+        "eval_title": "none",
+        "model": "logreg",
+        "dims": 838
+      },
+      "val": {
+        "n": 1918,
+        "accuracy": 0.7013,
+        "macro_f1": 0.5681,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.655,
+            "recall": 0.388,
+            "f1": 0.487,
+            "support": 147
+          },
+          "Situation Report": {
+            "precision": 0.627,
+            "recall": 0.672,
+            "f1": 0.649,
+            "support": 412
+          },
+          "Map": {
+            "precision": 0.805,
+            "recall": 0.886,
+            "f1": 0.844,
+            "support": 70
+          },
+          "Infographic": {
+            "precision": 0.882,
+            "recall": 0.872,
+            "f1": 0.877,
+            "support": 790
+          },
+          "Analysis": {
+            "precision": 0.701,
+            "recall": 0.464,
+            "f1": 0.558,
+            "support": 207
+          },
+          "Other": {
+            "precision": 0.615,
+            "recall": 0.719,
+            "f1": 0.663,
+            "support": 89
+          },
+          "Assessment": {
+            "precision": 0.429,
+            "recall": 0.519,
+            "f1": 0.47,
+            "support": 135
+          },
+          "Manual and Guideline": {
+            "precision": 0.259,
+            "recall": 0.405,
+            "f1": 0.316,
+            "support": 37
+          },
+          "Appeal": {
+            "precision": 0.103,
+            "recall": 0.4,
+            "f1": 0.163,
+            "support": 10
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.889,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.269,
+            "recall": 0.438,
+            "f1": 0.333,
+            "support": 16
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.805,
+            "recall": 0.886,
+            "f1": 0.844
+          },
+          "Infographic": {
+            "precision": 0.882,
+            "recall": 0.872,
+            "f1": 0.877
+          },
+          "Other": {
+            "precision": 0.917,
+            "recall": 0.919,
+            "f1": 0.918
+          }
+        }
+      },
+      "test": {
+        "n": 2828,
+        "accuracy": 0.6715,
+        "macro_f1": 0.5227,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.581,
+            "recall": 0.362,
+            "f1": 0.446,
+            "support": 199
+          },
+          "Situation Report": {
+            "precision": 0.618,
+            "recall": 0.602,
+            "f1": 0.61,
+            "support": 659
+          },
+          "Map": {
+            "precision": 0.628,
+            "recall": 0.816,
+            "f1": 0.71,
+            "support": 114
+          },
+          "Infographic": {
+            "precision": 0.866,
+            "recall": 0.845,
+            "f1": 0.855,
+            "support": 1188
+          },
+          "Analysis": {
+            "precision": 0.534,
+            "recall": 0.456,
+            "f1": 0.492,
+            "support": 259
+          },
+          "Other": {
+            "precision": 0.558,
+            "recall": 0.652,
+            "f1": 0.601,
+            "support": 132
+          },
+          "Assessment": {
+            "precision": 0.444,
+            "recall": 0.576,
+            "f1": 0.501,
+            "support": 158
+          },
+          "Manual and Guideline": {
+            "precision": 0.265,
+            "recall": 0.301,
+            "f1": 0.282,
+            "support": 73
+          },
+          "Appeal": {
+            "precision": 0.041,
+            "recall": 0.167,
+            "f1": 0.066,
+            "support": 12
+          },
+          "UN Document": {
+            "precision": 0.833,
+            "recall": 1.0,
+            "f1": 0.909,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.25,
+            "recall": 0.31,
+            "f1": 0.277,
+            "support": 29
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.628,
+            "recall": 0.816,
+            "f1": 0.71
+          },
+          "Infographic": {
+            "precision": 0.866,
+            "recall": 0.845,
+            "f1": 0.855
+          },
+          "Other": {
+            "precision": 0.909,
+            "recall": 0.905,
+            "f1": 0.907
+          }
+        }
+      },
+      "test_ci": {
+        "accuracy_95ci": [
+          0.654,
+          0.6892
+        ],
+        "macro_f1_95ci": [
+          0.4904,
+          0.5484
+        ],
+        "per_class_f1_95ci": {
+          "News and Press Release": [
+            0.3783,
+            0.5169
+          ],
+          "Situation Report": [
+            0.5785,
+            0.6397
+          ],
+          "Map": [
+            0.644,
+            0.7674
+          ],
+          "Infographic": [
+            0.8374,
+            0.8701
+          ],
+          "Analysis": [
+            0.4351,
+            0.5451
+          ],
+          "Other": [
+            0.5293,
+            0.6667
+          ],
+          "Assessment": [
+            0.4478,
+            0.5759
+          ],
+          "Manual and Guideline": [
+            0.1968,
+            0.3685
+          ],
+          "Appeal": [
+            0.0,
+            0.1667
+          ],
+          "UN Document": [
+            0.5969,
+            1.0
+          ],
+          "Evaluation and Lessons Learned": [
+            0.1132,
+            0.4345
+          ]
+        }
+      },
+      "test_clean": {
+        "n": 276,
+        "accuracy": 0.6739,
+        "macro_f1": 0.4589,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.688,
+            "recall": 0.524,
+            "f1": 0.595,
+            "support": 21
+          },
+          "Situation Report": {
+            "precision": 0.652,
+            "recall": 0.606,
+            "f1": 0.628,
+            "support": 71
+          },
+          "Map": {
+            "precision": 0.571,
+            "recall": 0.571,
+            "f1": 0.571,
+            "support": 7
+          },
+          "Infographic": {
+            "precision": 0.842,
+            "recall": 0.814,
+            "f1": 0.828,
+            "support": 118
+          },
+          "Analysis": {
+            "precision": 0.476,
+            "recall": 0.476,
+            "f1": 0.476,
+            "support": 21
+          },
+          "Other": {
+            "precision": 0.538,
+            "recall": 0.778,
+            "f1": 0.636,
+            "support": 9
+          },
+          "Assessment": {
+            "precision": 0.458,
+            "recall": 0.647,
+            "f1": 0.537,
+            "support": 17
+          },
+          "Manual and Guideline": {
+            "precision": 0.333,
+            "recall": 0.333,
+            "f1": 0.333,
+            "support": 6
+          },
+          "Appeal": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2
+          },
+          "UN Document": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.4,
+            "recall": 0.5,
+            "f1": 0.444,
+            "support": 4
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.571,
+            "recall": 0.571,
+            "f1": 0.571
+          },
+          "Infographic": {
+            "precision": 0.842,
+            "recall": 0.814,
+            "f1": 0.828
+          },
+          "Other": {
+            "precision": 0.877,
+            "recall": 0.901,
+            "f1": 0.889
+          }
+        }
+      }
+    },
+    {
+      "variant": "G1_gbdt_upper_bound",
+      "features": {
+        "title": "blink",
+        "side": [
+          "file",
+          "aspect",
+          "source"
+        ],
+        "image_pca": 64,
+        "eval_title": "blink",
+        "model": "gbdt",
+        "dims": 1094
+      },
+      "val": {
+        "n": 1918,
+        "accuracy": 0.8087,
+        "macro_f1": 0.7069,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.68,
+            "recall": 0.68,
+            "f1": 0.68,
+            "support": 147
+          },
+          "Situation Report": {
+            "precision": 0.819,
+            "recall": 0.757,
+            "f1": 0.787,
+            "support": 412
+          },
+          "Map": {
+            "precision": 0.901,
+            "recall": 0.914,
+            "f1": 0.908,
+            "support": 70
+          },
+          "Infographic": {
+            "precision": 0.908,
+            "recall": 0.939,
+            "f1": 0.923,
+            "support": 790
+          },
+          "Analysis": {
+            "precision": 0.706,
+            "recall": 0.686,
+            "f1": 0.696,
+            "support": 207
+          },
+          "Other": {
+            "precision": 0.831,
+            "recall": 0.831,
+            "f1": 0.831,
+            "support": 89
+          },
+          "Assessment": {
+            "precision": 0.576,
+            "recall": 0.563,
+            "f1": 0.569,
+            "support": 135
+          },
+          "Manual and Guideline": {
+            "precision": 0.6,
+            "recall": 0.649,
+            "f1": 0.623,
+            "support": 37
+          },
+          "Appeal": {
+            "precision": 0.429,
+            "recall": 0.6,
+            "f1": 0.5,
+            "support": 10
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.889,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.318,
+            "recall": 0.438,
+            "f1": 0.368,
+            "support": 16
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.901,
+            "recall": 0.914,
+            "f1": 0.908
+          },
+          "Infographic": {
+            "precision": 0.908,
+            "recall": 0.939,
+            "f1": 0.923
+          },
+          "Other": {
+            "precision": 0.959,
+            "recall": 0.934,
+            "f1": 0.946
+          }
+        }
+      },
+      "test": {
+        "n": 2828,
+        "accuracy": 0.7811,
+        "macro_f1": 0.6977,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.738,
+            "recall": 0.638,
+            "f1": 0.685,
+            "support": 199
+          },
+          "Situation Report": {
+            "precision": 0.803,
+            "recall": 0.734,
+            "f1": 0.767,
+            "support": 659
+          },
+          "Map": {
+            "precision": 0.709,
+            "recall": 0.921,
+            "f1": 0.802,
+            "support": 114
+          },
+          "Infographic": {
+            "precision": 0.904,
+            "recall": 0.878,
+            "f1": 0.891,
+            "support": 1188
+          },
+          "Analysis": {
+            "precision": 0.606,
+            "recall": 0.66,
+            "f1": 0.632,
+            "support": 259
+          },
+          "Other": {
+            "precision": 0.777,
+            "recall": 0.765,
+            "f1": 0.771,
+            "support": 132
+          },
+          "Assessment": {
+            "precision": 0.573,
+            "recall": 0.646,
+            "f1": 0.607,
+            "support": 158
+          },
+          "Manual and Guideline": {
+            "precision": 0.553,
+            "recall": 0.644,
+            "f1": 0.595,
+            "support": 73
+          },
+          "Appeal": {
+            "precision": 0.429,
+            "recall": 0.75,
+            "f1": 0.545,
+            "support": 12
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.3,
+            "recall": 0.517,
+            "f1": 0.38,
+            "support": 29
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.709,
+            "recall": 0.921,
+            "f1": 0.802
+          },
+          "Infographic": {
+            "precision": 0.904,
+            "recall": 0.878,
+            "f1": 0.891
+          },
+          "Other": {
+            "precision": 0.93,
+            "recall": 0.93,
+            "f1": 0.93
+          }
+        }
+      },
+      "test_ci": {
+        "accuracy_95ci": [
+          0.7652,
+          0.7956
+        ],
+        "macro_f1_95ci": [
+          0.6637,
+          0.7255
+        ],
+        "per_class_f1_95ci": {
+          "News and Press Release": [
+            0.6307,
+            0.734
+          ],
+          "Situation Report": [
+            0.7428,
+            0.791
+          ],
+          "Map": [
+            0.7466,
+            0.8444
+          ],
+          "Infographic": [
+            0.877,
+            0.9031
+          ],
+          "Analysis": [
+            0.5845,
+            0.6793
+          ],
+          "Other": [
+            0.7171,
+            0.8191
+          ],
+          "Assessment": [
+            0.5461,
+            0.6685
+          ],
+          "Manual and Guideline": [
+            0.5031,
+            0.6809
+          ],
+          "Appeal": [
+            0.31,
+            0.7147
+          ],
+          "UN Document": [
+            1.0,
+            1.0
+          ],
+          "Evaluation and Lessons Learned": [
+            0.2142,
+            0.494
+          ]
+        }
+      },
+      "test_clean": {
+        "n": 276,
+        "accuracy": 0.7826,
+        "macro_f1": 0.6618,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.882,
+            "recall": 0.714,
+            "f1": 0.789,
+            "support": 21
+          },
+          "Situation Report": {
+            "precision": 0.785,
+            "recall": 0.718,
+            "f1": 0.75,
+            "support": 71
+          },
+          "Map": {
+            "precision": 0.875,
+            "recall": 1.0,
+            "f1": 0.933,
+            "support": 7
+          },
+          "Infographic": {
+            "precision": 0.889,
+            "recall": 0.881,
+            "f1": 0.885,
+            "support": 118
+          },
+          "Analysis": {
+            "precision": 0.571,
+            "recall": 0.571,
+            "f1": 0.571,
+            "support": 21
+          },
+          "Other": {
+            "precision": 0.875,
+            "recall": 0.778,
+            "f1": 0.824,
+            "support": 9
+          },
+          "Assessment": {
+            "precision": 0.5,
+            "recall": 0.588,
+            "f1": 0.541,
+            "support": 17
+          },
+          "Manual and Guideline": {
+            "precision": 0.571,
+            "recall": 0.667,
+            "f1": 0.615,
+            "support": 6
+          },
+          "Appeal": {
+            "precision": 0.667,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 2
+          },
+          "UN Document": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.4,
+            "recall": 1.0,
+            "f1": 0.571,
+            "support": 4
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.875,
+            "recall": 1.0,
+            "f1": 0.933
+          },
+          "Infographic": {
+            "precision": 0.889,
+            "recall": 0.881,
+            "f1": 0.885
+          },
+          "Other": {
+            "precision": 0.914,
+            "recall": 0.914,
+            "f1": 0.914
+          }
+        }
+      }
+    },
+    {
+      "variant": "M_potion_side_mlp",
+      "features": {
+        "title": "potion",
+        "side": [
+          "file",
+          "aspect",
+          "source"
+        ],
+        "image_pca": 0,
+        "eval_title": "potion",
+        "model": "mlp",
+        "dims": 1030
+      },
+      "val": {
+        "n": 1918,
+        "accuracy": 0.7607,
+        "macro_f1": 0.6319,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.671,
+            "recall": 0.68,
+            "f1": 0.676,
+            "support": 147
+          },
+          "Situation Report": {
+            "precision": 0.785,
+            "recall": 0.699,
+            "f1": 0.739,
+            "support": 412
+          },
+          "Map": {
+            "precision": 0.756,
+            "recall": 0.843,
+            "f1": 0.797,
+            "support": 70
+          },
+          "Infographic": {
+            "precision": 0.899,
+            "recall": 0.906,
+            "f1": 0.903,
+            "support": 790
+          },
+          "Analysis": {
+            "precision": 0.626,
+            "recall": 0.599,
+            "f1": 0.612,
+            "support": 207
+          },
+          "Other": {
+            "precision": 0.701,
+            "recall": 0.764,
+            "f1": 0.731,
+            "support": 89
+          },
+          "Assessment": {
+            "precision": 0.557,
+            "recall": 0.504,
+            "f1": 0.529,
+            "support": 135
+          },
+          "Manual and Guideline": {
+            "precision": 0.36,
+            "recall": 0.486,
+            "f1": 0.414,
+            "support": 37
+          },
+          "Appeal": {
+            "precision": 0.192,
+            "recall": 0.5,
+            "f1": 0.278,
+            "support": 10
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.889,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.29,
+            "recall": 0.562,
+            "f1": 0.383,
+            "support": 16
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.756,
+            "recall": 0.843,
+            "f1": 0.797
+          },
+          "Infographic": {
+            "precision": 0.899,
+            "recall": 0.906,
+            "f1": 0.903
+          },
+          "Other": {
+            "precision": 0.943,
+            "recall": 0.93,
+            "f1": 0.936
+          }
+        }
+      },
+      "test": {
+        "n": 2828,
+        "accuracy": 0.7267,
+        "macro_f1": 0.5861,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.612,
+            "recall": 0.633,
+            "f1": 0.622,
+            "support": 199
+          },
+          "Situation Report": {
+            "precision": 0.777,
+            "recall": 0.686,
+            "f1": 0.728,
+            "support": 659
+          },
+          "Map": {
+            "precision": 0.573,
+            "recall": 0.623,
+            "f1": 0.597,
+            "support": 114
+          },
+          "Infographic": {
+            "precision": 0.865,
+            "recall": 0.831,
+            "f1": 0.848,
+            "support": 1188
+          },
+          "Analysis": {
+            "precision": 0.561,
+            "recall": 0.618,
+            "f1": 0.588,
+            "support": 259
+          },
+          "Other": {
+            "precision": 0.658,
+            "recall": 0.773,
+            "f1": 0.711,
+            "support": 132
+          },
+          "Assessment": {
+            "precision": 0.552,
+            "recall": 0.57,
+            "f1": 0.561,
+            "support": 158
+          },
+          "Manual and Guideline": {
+            "precision": 0.488,
+            "recall": 0.575,
+            "f1": 0.528,
+            "support": 73
+          },
+          "Appeal": {
+            "precision": 0.29,
+            "recall": 0.75,
+            "f1": 0.419,
+            "support": 12
+          },
+          "UN Document": {
+            "precision": 0.667,
+            "recall": 0.4,
+            "f1": 0.5,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.269,
+            "recall": 0.483,
+            "f1": 0.346,
+            "support": 29
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.573,
+            "recall": 0.623,
+            "f1": 0.597
+          },
+          "Infographic": {
+            "precision": 0.865,
+            "recall": 0.831,
+            "f1": 0.848
+          },
+          "Other": {
+            "precision": 0.902,
+            "recall": 0.924,
+            "f1": 0.913
+          }
+        }
+      },
+      "test_ci": {
+        "accuracy_95ci": [
+          0.7072,
+          0.7424
+        ],
+        "macro_f1_95ci": [
+          0.5241,
+          0.6259
+        ],
+        "per_class_f1_95ci": {
+          "News and Press Release": [
+            0.5642,
+            0.6746
+          ],
+          "Situation Report": [
+            0.7007,
+            0.7539
+          ],
+          "Map": [
+            0.5099,
+            0.6655
+          ],
+          "Infographic": [
+            0.8311,
+            0.863
+          ],
+          "Analysis": [
+            0.5345,
+            0.6378
+          ],
+          "Other": [
+            0.6519,
+            0.7706
+          ],
+          "Assessment": [
+            0.4982,
+            0.618
+          ],
+          "Manual and Guideline": [
+            0.4248,
+            0.6126
+          ],
+          "Appeal": [
+            0.2152,
+            0.5622
+          ],
+          "UN Document": [
+            0.0,
+            0.8333
+          ],
+          "Evaluation and Lessons Learned": [
+            0.2115,
+            0.4736
+          ]
+        }
+      },
+      "test_clean": {
+        "n": 276,
+        "accuracy": 0.7391,
+        "macro_f1": 0.5707,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.824,
+            "recall": 0.667,
+            "f1": 0.737,
+            "support": 21
+          },
+          "Situation Report": {
+            "precision": 0.773,
+            "recall": 0.718,
+            "f1": 0.745,
+            "support": 71
+          },
+          "Map": {
+            "precision": 0.375,
+            "recall": 0.429,
+            "f1": 0.4,
+            "support": 7
+          },
+          "Infographic": {
+            "precision": 0.86,
+            "recall": 0.831,
+            "f1": 0.845,
+            "support": 118
+          },
+          "Analysis": {
+            "precision": 0.536,
+            "recall": 0.714,
+            "f1": 0.612,
+            "support": 21
+          },
+          "Other": {
+            "precision": 0.7,
+            "recall": 0.778,
+            "f1": 0.737,
+            "support": 9
+          },
+          "Assessment": {
+            "precision": 0.529,
+            "recall": 0.529,
+            "f1": 0.529,
+            "support": 17
+          },
+          "Manual and Guideline": {
+            "precision": 0.375,
+            "recall": 0.5,
+            "f1": 0.429,
+            "support": 6
+          },
+          "Appeal": {
+            "precision": 0.667,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 2
+          },
+          "UN Document": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.4,
+            "recall": 0.5,
+            "f1": 0.444,
+            "support": 4
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.375,
+            "recall": 0.429,
+            "f1": 0.4
+          },
+          "Infographic": {
+            "precision": 0.86,
+            "recall": 0.831,
+            "f1": 0.845
+          },
+          "Other": {
+            "precision": 0.896,
+            "recall": 0.914,
+            "f1": 0.905
+          }
+        }
+      }
+    },
+    {
+      "variant": "M_blink_side_mlp",
+      "features": {
+        "title": "blink",
+        "side": [
+          "file",
+          "aspect",
+          "source"
+        ],
+        "image_pca": 0,
+        "eval_title": "blink",
+        "model": "mlp",
+        "dims": 1030
+      },
+      "val": {
+        "n": 1918,
+        "accuracy": 0.7842,
+        "macro_f1": 0.6817,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.61,
+            "recall": 0.776,
+            "f1": 0.683,
+            "support": 147
+          },
+          "Situation Report": {
+            "precision": 0.795,
+            "recall": 0.723,
+            "f1": 0.757,
+            "support": 412
+          },
+          "Map": {
+            "precision": 0.833,
+            "recall": 0.857,
+            "f1": 0.845,
+            "support": 70
+          },
+          "Infographic": {
+            "precision": 0.911,
+            "recall": 0.916,
+            "f1": 0.914,
+            "support": 790
+          },
+          "Analysis": {
+            "precision": 0.681,
+            "recall": 0.599,
+            "f1": 0.638,
+            "support": 207
+          },
+          "Other": {
+            "precision": 0.807,
+            "recall": 0.798,
+            "f1": 0.802,
+            "support": 89
+          },
+          "Assessment": {
+            "precision": 0.57,
+            "recall": 0.511,
+            "f1": 0.539,
+            "support": 135
+          },
+          "Manual and Guideline": {
+            "precision": 0.51,
+            "recall": 0.676,
+            "f1": 0.581,
+            "support": 37
+          },
+          "Appeal": {
+            "precision": 0.385,
+            "recall": 0.5,
+            "f1": 0.435,
+            "support": 10
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.889,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.312,
+            "recall": 0.625,
+            "f1": 0.417,
+            "support": 16
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.833,
+            "recall": 0.857,
+            "f1": 0.845
+          },
+          "Infographic": {
+            "precision": 0.911,
+            "recall": 0.916,
+            "f1": 0.914
+          },
+          "Other": {
+            "precision": 0.946,
+            "recall": 0.94,
+            "f1": 0.943
+          }
+        }
+      },
+      "test": {
+        "n": 2828,
+        "accuracy": 0.7521,
+        "macro_f1": 0.571,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.601,
+            "recall": 0.719,
+            "f1": 0.654,
+            "support": 199
+          },
+          "Situation Report": {
+            "precision": 0.805,
+            "recall": 0.707,
+            "f1": 0.753,
+            "support": 659
+          },
+          "Map": {
+            "precision": 0.682,
+            "recall": 0.772,
+            "f1": 0.724,
+            "support": 114
+          },
+          "Infographic": {
+            "precision": 0.88,
+            "recall": 0.851,
+            "f1": 0.865,
+            "support": 1188
+          },
+          "Analysis": {
+            "precision": 0.605,
+            "recall": 0.598,
+            "f1": 0.602,
+            "support": 259
+          },
+          "Other": {
+            "precision": 0.701,
+            "recall": 0.712,
+            "f1": 0.707,
+            "support": 132
+          },
+          "Assessment": {
+            "precision": 0.588,
+            "recall": 0.595,
+            "f1": 0.591,
+            "support": 158
+          },
+          "Manual and Guideline": {
+            "precision": 0.547,
+            "recall": 0.712,
+            "f1": 0.619,
+            "support": 73
+          },
+          "Appeal": {
+            "precision": 0.296,
+            "recall": 0.667,
+            "f1": 0.41,
+            "support": 12
+          },
+          "UN Document": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.262,
+            "recall": 0.552,
+            "f1": 0.356,
+            "support": 29
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.682,
+            "recall": 0.772,
+            "f1": 0.724
+          },
+          "Infographic": {
+            "precision": 0.88,
+            "recall": 0.851,
+            "f1": 0.865
+          },
+          "Other": {
+            "precision": 0.909,
+            "recall": 0.923,
+            "f1": 0.916
+          }
+        }
+      },
+      "test_ci": {
+        "accuracy_95ci": [
+          0.7339,
+          0.77
+        ],
+        "macro_f1_95ci": [
+          0.5381,
+          0.598
+        ],
+        "per_class_f1_95ci": {
+          "News and Press Release": [
+            0.6039,
+            0.7103
+          ],
+          "Situation Report": [
+            0.723,
+            0.7777
+          ],
+          "Map": [
+            0.6652,
+            0.7824
+          ],
+          "Infographic": [
+            0.8502,
+            0.8799
+          ],
+          "Analysis": [
+            0.5456,
+            0.6504
+          ],
+          "Other": [
+            0.6432,
+            0.7661
+          ],
+          "Assessment": [
+            0.5288,
+            0.6586
+          ],
+          "Manual and Guideline": [
+            0.5235,
+            0.6976
+          ],
+          "Appeal": [
+            0.1935,
+            0.5831
+          ],
+          "UN Document": [
+            0.0,
+            0.0
+          ],
+          "Evaluation and Lessons Learned": [
+            0.1972,
+            0.4717
+          ]
+        }
+      },
+      "test_clean": {
+        "n": 276,
+        "accuracy": 0.75,
+        "macro_f1": 0.618,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.609,
+            "recall": 0.667,
+            "f1": 0.636,
+            "support": 21
+          },
+          "Situation Report": {
+            "precision": 0.781,
+            "recall": 0.704,
+            "f1": 0.741,
+            "support": 71
+          },
+          "Map": {
+            "precision": 0.625,
+            "recall": 0.714,
+            "f1": 0.667,
+            "support": 7
+          },
+          "Infographic": {
+            "precision": 0.884,
+            "recall": 0.839,
+            "f1": 0.861,
+            "support": 118
+          },
+          "Analysis": {
+            "precision": 0.583,
+            "recall": 0.667,
+            "f1": 0.622,
+            "support": 21
+          },
+          "Other": {
+            "precision": 0.875,
+            "recall": 0.778,
+            "f1": 0.824,
+            "support": 9
+          },
+          "Assessment": {
+            "precision": 0.45,
+            "recall": 0.529,
+            "f1": 0.486,
+            "support": 17
+          },
+          "Manual and Guideline": {
+            "precision": 0.6,
+            "recall": 0.5,
+            "f1": 0.545,
+            "support": 6
+          },
+          "Appeal": {
+            "precision": 0.667,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 2
+          },
+          "UN Document": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.444,
+            "recall": 1.0,
+            "f1": 0.615,
+            "support": 4
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.625,
+            "recall": 0.714,
+            "f1": 0.667
+          },
+          "Infographic": {
+            "precision": 0.884,
+            "recall": 0.839,
+            "f1": 0.861
+          },
+          "Other": {
+            "precision": 0.891,
+            "recall": 0.921,
+            "f1": 0.906
+          }
+        }
+      }
+    },
+    {
+      "variant": "M_blink_img64_mlp",
+      "features": {
+        "title": "blink",
+        "side": [
+          "file",
+          "aspect",
+          "source"
+        ],
+        "image_pca": 64,
+        "eval_title": "blink",
+        "model": "mlp",
+        "dims": 1094
+      },
+      "val": {
+        "n": 1918,
+        "accuracy": 0.7946,
+        "macro_f1": 0.6749,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.644,
+            "recall": 0.762,
+            "f1": 0.698,
+            "support": 147
+          },
+          "Situation Report": {
+            "precision": 0.808,
+            "recall": 0.774,
+            "f1": 0.791,
+            "support": 412
+          },
+          "Map": {
+            "precision": 0.818,
+            "recall": 0.9,
+            "f1": 0.857,
+            "support": 70
+          },
+          "Infographic": {
+            "precision": 0.946,
+            "recall": 0.906,
+            "f1": 0.926,
+            "support": 790
+          },
+          "Analysis": {
+            "precision": 0.712,
+            "recall": 0.633,
+            "f1": 0.67,
+            "support": 207
+          },
+          "Other": {
+            "precision": 0.742,
+            "recall": 0.809,
+            "f1": 0.774,
+            "support": 89
+          },
+          "Assessment": {
+            "precision": 0.547,
+            "recall": 0.519,
+            "f1": 0.532,
+            "support": 135
+          },
+          "Manual and Guideline": {
+            "precision": 0.541,
+            "recall": 0.541,
+            "f1": 0.541,
+            "support": 37
+          },
+          "Appeal": {
+            "precision": 0.242,
+            "recall": 0.8,
+            "f1": 0.372,
+            "support": 10
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.889,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.281,
+            "recall": 0.562,
+            "f1": 0.375,
+            "support": 16
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.818,
+            "recall": 0.9,
+            "f1": 0.857
+          },
+          "Infographic": {
+            "precision": 0.946,
+            "recall": 0.906,
+            "f1": 0.926
+          },
+          "Other": {
+            "precision": 0.942,
+            "recall": 0.965,
+            "f1": 0.953
+          }
+        }
+      },
+      "test": {
+        "n": 2828,
+        "accuracy": 0.7808,
+        "macro_f1": 0.6844,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.67,
+            "recall": 0.714,
+            "f1": 0.691,
+            "support": 199
+          },
+          "Situation Report": {
+            "precision": 0.816,
+            "recall": 0.768,
+            "f1": 0.791,
+            "support": 659
+          },
+          "Map": {
+            "precision": 0.672,
+            "recall": 0.807,
+            "f1": 0.733,
+            "support": 114
+          },
+          "Infographic": {
+            "precision": 0.932,
+            "recall": 0.844,
+            "f1": 0.886,
+            "support": 1188
+          },
+          "Analysis": {
+            "precision": 0.64,
+            "recall": 0.672,
+            "f1": 0.655,
+            "support": 259
+          },
+          "Other": {
+            "precision": 0.686,
+            "recall": 0.795,
+            "f1": 0.737,
+            "support": 132
+          },
+          "Assessment": {
+            "precision": 0.549,
+            "recall": 0.677,
+            "f1": 0.606,
+            "support": 158
+          },
+          "Manual and Guideline": {
+            "precision": 0.616,
+            "recall": 0.726,
+            "f1": 0.667,
+            "support": 73
+          },
+          "Appeal": {
+            "precision": 0.29,
+            "recall": 0.75,
+            "f1": 0.419,
+            "support": 12
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.293,
+            "recall": 0.414,
+            "f1": 0.343,
+            "support": 29
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.672,
+            "recall": 0.807,
+            "f1": 0.733
+          },
+          "Infographic": {
+            "precision": 0.932,
+            "recall": 0.844,
+            "f1": 0.886
+          },
+          "Other": {
+            "precision": 0.91,
+            "recall": 0.963,
+            "f1": 0.935
+          }
+        }
+      },
+      "test_ci": {
+        "accuracy_95ci": [
+          0.7645,
+          0.7938
+        ],
+        "macro_f1_95ci": [
+          0.6488,
+          0.7053
+        ],
+        "per_class_f1_95ci": {
+          "News and Press Release": [
+            0.6403,
+            0.7383
+          ],
+          "Situation Report": [
+            0.7649,
+            0.8108
+          ],
+          "Map": [
+            0.6652,
+            0.7901
+          ],
+          "Infographic": [
+            0.8717,
+            0.8991
+          ],
+          "Analysis": [
+            0.606,
+            0.6989
+          ],
+          "Other": [
+            0.6712,
+            0.7866
+          ],
+          "Assessment": [
+            0.5473,
+            0.6658
+          ],
+          "Manual and Guideline": [
+            0.5834,
+            0.737
+          ],
+          "Appeal": [
+            0.1919,
+            0.602
+          ],
+          "UN Document": [
+            1.0,
+            1.0
+          ],
+          "Evaluation and Lessons Learned": [
+            0.1695,
+            0.4742
+          ]
+        }
+      },
+      "test_clean": {
+        "n": 276,
+        "accuracy": 0.7935,
+        "macro_f1": 0.671,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.773,
+            "recall": 0.81,
+            "f1": 0.791,
+            "support": 21
+          },
+          "Situation Report": {
+            "precision": 0.821,
+            "recall": 0.775,
+            "f1": 0.797,
+            "support": 71
+          },
+          "Map": {
+            "precision": 0.857,
+            "recall": 0.857,
+            "f1": 0.857,
+            "support": 7
+          },
+          "Infographic": {
+            "precision": 0.918,
+            "recall": 0.856,
+            "f1": 0.886,
+            "support": 118
+          },
+          "Analysis": {
+            "precision": 0.619,
+            "recall": 0.619,
+            "f1": 0.619,
+            "support": 21
+          },
+          "Other": {
+            "precision": 0.7,
+            "recall": 0.778,
+            "f1": 0.737,
+            "support": 9
+          },
+          "Assessment": {
+            "precision": 0.435,
+            "recall": 0.588,
+            "f1": 0.5,
+            "support": 17
+          },
+          "Manual and Guideline": {
+            "precision": 0.667,
+            "recall": 0.667,
+            "f1": 0.667,
+            "support": 6
+          },
+          "Appeal": {
+            "precision": 0.667,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 2
+          },
+          "UN Document": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.571,
+            "recall": 1.0,
+            "f1": 0.727,
+            "support": 4
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.857,
+            "recall": 0.857,
+            "f1": 0.857
+          },
+          "Infographic": {
+            "precision": 0.918,
+            "recall": 0.856,
+            "f1": 0.886
+          },
+          "Other": {
+            "precision": 0.899,
+            "recall": 0.947,
+            "f1": 0.923
+          }
+        }
+      }
+    },
+    {
+      "variant": "M_blink_img64_mlp_no_corrupt",
+      "features": {
+        "title": "blink_noc",
+        "side": [
+          "file",
+          "aspect",
+          "source"
+        ],
+        "image_pca": 64,
+        "eval_title": "blink_noc",
+        "model": "mlp",
+        "dims": 1094
+      },
+      "val": {
+        "n": 1918,
+        "accuracy": 0.7857,
+        "macro_f1": 0.6641,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.64,
+            "recall": 0.776,
+            "f1": 0.702,
+            "support": 147
+          },
+          "Situation Report": {
+            "precision": 0.787,
+            "recall": 0.735,
+            "f1": 0.76,
+            "support": 412
+          },
+          "Map": {
+            "precision": 0.922,
+            "recall": 0.843,
+            "f1": 0.881,
+            "support": 70
+          },
+          "Infographic": {
+            "precision": 0.91,
+            "recall": 0.92,
+            "f1": 0.915,
+            "support": 790
+          },
+          "Analysis": {
+            "precision": 0.693,
+            "recall": 0.633,
+            "f1": 0.662,
+            "support": 207
+          },
+          "Other": {
+            "precision": 0.72,
+            "recall": 0.809,
+            "f1": 0.762,
+            "support": 89
+          },
+          "Assessment": {
+            "precision": 0.521,
+            "recall": 0.459,
+            "f1": 0.488,
+            "support": 135
+          },
+          "Manual and Guideline": {
+            "precision": 0.533,
+            "recall": 0.649,
+            "f1": 0.585,
+            "support": 37
+          },
+          "Appeal": {
+            "precision": 0.357,
+            "recall": 0.5,
+            "f1": 0.417,
+            "support": 10
+          },
+          "UN Document": {
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1": 0.8,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.3,
+            "recall": 0.375,
+            "f1": 0.333,
+            "support": 16
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.922,
+            "recall": 0.843,
+            "f1": 0.881
+          },
+          "Infographic": {
+            "precision": 0.91,
+            "recall": 0.92,
+            "f1": 0.915
+          },
+          "Other": {
+            "precision": 0.945,
+            "recall": 0.942,
+            "f1": 0.944
+          }
+        }
+      },
+      "test": {
+        "n": 2828,
+        "accuracy": 0.7748,
+        "macro_f1": 0.6821,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.682,
+            "recall": 0.658,
+            "f1": 0.67,
+            "support": 199
+          },
+          "Situation Report": {
+            "precision": 0.797,
+            "recall": 0.762,
+            "f1": 0.779,
+            "support": 659
+          },
+          "Map": {
+            "precision": 0.659,
+            "recall": 0.798,
+            "f1": 0.722,
+            "support": 114
+          },
+          "Infographic": {
+            "precision": 0.892,
+            "recall": 0.859,
+            "f1": 0.875,
+            "support": 1188
+          },
+          "Analysis": {
+            "precision": 0.675,
+            "recall": 0.664,
+            "f1": 0.669,
+            "support": 259
+          },
+          "Other": {
+            "precision": 0.633,
+            "recall": 0.758,
+            "f1": 0.69,
+            "support": 132
+          },
+          "Assessment": {
+            "precision": 0.611,
+            "recall": 0.608,
+            "f1": 0.61,
+            "support": 158
+          },
+          "Manual and Guideline": {
+            "precision": 0.579,
+            "recall": 0.753,
+            "f1": 0.655,
+            "support": 73
+          },
+          "Appeal": {
+            "precision": 0.438,
+            "recall": 0.583,
+            "f1": 0.5,
+            "support": 12
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.297,
+            "recall": 0.379,
+            "f1": 0.333,
+            "support": 29
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.659,
+            "recall": 0.798,
+            "f1": 0.722
+          },
+          "Infographic": {
+            "precision": 0.892,
+            "recall": 0.859,
+            "f1": 0.875
+          },
+          "Other": {
+            "precision": 0.92,
+            "recall": 0.931,
+            "f1": 0.925
+          }
+        }
+      },
+      "test_ci": {
+        "accuracy_95ci": [
+          0.7587,
+          0.7896
+        ],
+        "macro_f1_95ci": [
+          0.6376,
+          0.7088
+        ],
+        "per_class_f1_95ci": {
+          "News and Press Release": [
+            0.6209,
+            0.7195
+          ],
+          "Situation Report": [
+            0.7522,
+            0.8017
+          ],
+          "Map": [
+            0.6504,
+            0.7717
+          ],
+          "Infographic": [
+            0.8604,
+            0.8875
+          ],
+          "Analysis": [
+            0.6265,
+            0.7107
+          ],
+          "Other": [
+            0.624,
+            0.7487
+          ],
+          "Assessment": [
+            0.5394,
+            0.6732
+          ],
+          "Manual and Guideline": [
+            0.5583,
+            0.7263
+          ],
+          "Appeal": [
+            0.2354,
+            0.7031
+          ],
+          "UN Document": [
+            1.0,
+            1.0
+          ],
+          "Evaluation and Lessons Learned": [
+            0.1512,
+            0.4671
+          ]
+        }
+      },
+      "test_clean": {
+        "n": 276,
+        "accuracy": 0.7935,
+        "macro_f1": 0.6828,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.778,
+            "recall": 0.667,
+            "f1": 0.718,
+            "support": 21
+          },
+          "Situation Report": {
+            "precision": 0.848,
+            "recall": 0.789,
+            "f1": 0.818,
+            "support": 71
+          },
+          "Map": {
+            "precision": 0.556,
+            "recall": 0.714,
+            "f1": 0.625,
+            "support": 7
+          },
+          "Infographic": {
+            "precision": 0.873,
+            "recall": 0.873,
+            "f1": 0.873,
+            "support": 118
+          },
+          "Analysis": {
+            "precision": 0.609,
+            "recall": 0.667,
+            "f1": 0.636,
+            "support": 21
+          },
+          "Other": {
+            "precision": 0.667,
+            "recall": 0.667,
+            "f1": 0.667,
+            "support": 9
+          },
+          "Assessment": {
+            "precision": 0.556,
+            "recall": 0.588,
+            "f1": 0.571,
+            "support": 17
+          },
+          "Manual and Guideline": {
+            "precision": 0.625,
+            "recall": 0.833,
+            "f1": 0.714,
+            "support": 6
+          },
+          "Appeal": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          "UN Document": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1": 0.889,
+            "support": 4
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.556,
+            "recall": 0.714,
+            "f1": 0.625
+          },
+          "Infographic": {
+            "precision": 0.873,
+            "recall": 0.873,
+            "f1": 0.873
+          },
+          "Other": {
+            "precision": 0.926,
+            "recall": 0.914,
+            "f1": 0.92
+          }
+        }
+      }
+    },
+    {
+      "variant": "M_potion_img64_mlp",
+      "features": {
+        "title": "potion",
+        "side": [
+          "file",
+          "aspect",
+          "source"
+        ],
+        "image_pca": 64,
+        "eval_title": "potion",
+        "model": "mlp",
+        "dims": 1094
+      },
+      "val": {
+        "n": 1918,
+        "accuracy": 0.793,
+        "macro_f1": 0.676,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.654,
+            "recall": 0.694,
+            "f1": 0.673,
+            "support": 147
+          },
+          "Situation Report": {
+            "precision": 0.856,
+            "recall": 0.767,
+            "f1": 0.809,
+            "support": 412
+          },
+          "Map": {
+            "precision": 0.787,
+            "recall": 0.9,
+            "f1": 0.84,
+            "support": 70
+          },
+          "Infographic": {
+            "precision": 0.931,
+            "recall": 0.916,
+            "f1": 0.923,
+            "support": 790
+          },
+          "Analysis": {
+            "precision": 0.701,
+            "recall": 0.556,
+            "f1": 0.62,
+            "support": 207
+          },
+          "Other": {
+            "precision": 0.796,
+            "recall": 0.831,
+            "f1": 0.813,
+            "support": 89
+          },
+          "Assessment": {
+            "precision": 0.522,
+            "recall": 0.607,
+            "f1": 0.562,
+            "support": 135
+          },
+          "Manual and Guideline": {
+            "precision": 0.444,
+            "recall": 0.649,
+            "f1": 0.527,
+            "support": 37
+          },
+          "Appeal": {
+            "precision": 0.296,
+            "recall": 0.8,
+            "f1": 0.432,
+            "support": 10
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.889,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.25,
+            "recall": 0.562,
+            "f1": 0.346,
+            "support": 16
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.787,
+            "recall": 0.9,
+            "f1": 0.84
+          },
+          "Infographic": {
+            "precision": 0.931,
+            "recall": 0.916,
+            "f1": 0.923
+          },
+          "Other": {
+            "precision": 0.95,
+            "recall": 0.952,
+            "f1": 0.951
+          }
+        }
+      },
+      "test": {
+        "n": 2828,
+        "accuracy": 0.7588,
+        "macro_f1": 0.6751,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.632,
+            "recall": 0.638,
+            "f1": 0.635,
+            "support": 199
+          },
+          "Situation Report": {
+            "precision": 0.784,
+            "recall": 0.721,
+            "f1": 0.751,
+            "support": 659
+          },
+          "Map": {
+            "precision": 0.63,
+            "recall": 0.895,
+            "f1": 0.739,
+            "support": 114
+          },
+          "Infographic": {
+            "precision": 0.907,
+            "recall": 0.841,
+            "f1": 0.872,
+            "support": 1188
+          },
+          "Analysis": {
+            "precision": 0.653,
+            "recall": 0.595,
+            "f1": 0.622,
+            "support": 259
+          },
+          "Other": {
+            "precision": 0.722,
+            "recall": 0.788,
+            "f1": 0.754,
+            "support": 132
+          },
+          "Assessment": {
+            "precision": 0.547,
+            "recall": 0.665,
+            "f1": 0.6,
+            "support": 158
+          },
+          "Manual and Guideline": {
+            "precision": 0.495,
+            "recall": 0.671,
+            "f1": 0.57,
+            "support": 73
+          },
+          "Appeal": {
+            "precision": 0.345,
+            "recall": 0.833,
+            "f1": 0.488,
+            "support": 12
+          },
+          "UN Document": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 5
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.308,
+            "recall": 0.552,
+            "f1": 0.395,
+            "support": 29
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.63,
+            "recall": 0.895,
+            "f1": 0.739
+          },
+          "Infographic": {
+            "precision": 0.907,
+            "recall": 0.841,
+            "f1": 0.872
+          },
+          "Other": {
+            "precision": 0.914,
+            "recall": 0.937,
+            "f1": 0.926
+          }
+        }
+      },
+      "test_ci": {
+        "accuracy_95ci": [
+          0.7415,
+          0.7741
+        ],
+        "macro_f1_95ci": [
+          0.6432,
+          0.7015
+        ],
+        "per_class_f1_95ci": {
+          "News and Press Release": [
+            0.5876,
+            0.685
+          ],
+          "Situation Report": [
+            0.7258,
+            0.7785
+          ],
+          "Map": [
+            0.6689,
+            0.7893
+          ],
+          "Infographic": [
+            0.8568,
+            0.8873
+          ],
+          "Analysis": [
+            0.5653,
+            0.6699
+          ],
+          "Other": [
+            0.6921,
+            0.8065
+          ],
+          "Assessment": [
+            0.5416,
+            0.6614
+          ],
+          "Manual and Guideline": [
+            0.4696,
+            0.6492
+          ],
+          "Appeal": [
+            0.2562,
+            0.6428
+          ],
+          "UN Document": [
+            1.0,
+            1.0
+          ],
+          "Evaluation and Lessons Learned": [
+            0.2578,
+            0.5318
+          ]
+        }
+      },
+      "test_clean": {
+        "n": 276,
+        "accuracy": 0.7899,
+        "macro_f1": 0.6354,
+        "per_class": {
+          "News and Press Release": {
+            "precision": 0.75,
+            "recall": 0.714,
+            "f1": 0.732,
+            "support": 21
+          },
+          "Situation Report": {
+            "precision": 0.844,
+            "recall": 0.761,
+            "f1": 0.8,
+            "support": 71
+          },
+          "Map": {
+            "precision": 0.7,
+            "recall": 1.0,
+            "f1": 0.824,
+            "support": 7
+          },
+          "Infographic": {
+            "precision": 0.912,
+            "recall": 0.873,
+            "f1": 0.892,
+            "support": 118
+          },
+          "Analysis": {
+            "precision": 0.571,
+            "recall": 0.571,
+            "f1": 0.571,
+            "support": 21
+          },
+          "Other": {
+            "precision": 0.778,
+            "recall": 0.778,
+            "f1": 0.778,
+            "support": 9
+          },
+          "Assessment": {
+            "precision": 0.571,
+            "recall": 0.706,
+            "f1": 0.632,
+            "support": 17
+          },
+          "Manual and Guideline": {
+            "precision": 0.429,
+            "recall": 0.5,
+            "f1": 0.462,
+            "support": 6
+          },
+          "Appeal": {
+            "precision": 0.667,
+            "recall": 1.0,
+            "f1": 0.8,
+            "support": 2
+          },
+          "UN Document": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "Evaluation and Lessons Learned": {
+            "precision": 0.375,
+            "recall": 0.75,
+            "f1": 0.5,
+            "support": 4
+          }
+        },
+        "three_class": {
+          "Map": {
+            "precision": 0.7,
+            "recall": 1.0,
+            "f1": 0.824
+          },
+          "Infographic": {
+            "precision": 0.912,
+            "recall": 0.873,
+            "f1": 0.892
+          },
+          "Other": {
+            "precision": 0.922,
+            "recall": 0.934,
+            "f1": 0.928
+          }
+        }
+      }
+    }
+  ]
+}

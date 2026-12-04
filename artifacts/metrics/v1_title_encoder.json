@@ -1,0 +1,126 @@
+{
+  "recipe": "v1 (balanced, prior correction, PCA 64 image, pages, no aspect); only the title encoder differs",
+  "encoders": {
+    "blink": "minishlab/blink",
+    "potion": "minishlab/potion"
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "blink_reproduces_saved_v1_val": false,
+  "summary": {
+    "blink": {
+      "title_dim": 256,
+      "val_weighted_accuracy": 0.7217,
+      "val_weighted_macro_f1": 0.6381,
+      "test_weighted_accuracy": 0.7266,
+      "test_weighted_macro_f1": 0.6336,
+      "per_seed_val_acc": [
+        0.7328,
+        0.7096,
+        0.7226
+      ],
+      "per_seed_test_acc": [
+        0.7352,
+        0.724,
+        0.7205
+      ]
+    },
+    "potion": {
+      "title_dim": 256,
+      "val_weighted_accuracy": 0.7117,
+      "val_weighted_macro_f1": 0.6118,
+      "test_weighted_accuracy": 0.7067,
+      "test_weighted_macro_f1": 0.577,
+      "per_seed_val_acc": [
+        0.7169,
+        0.708,
+        0.7103
+      ],
+      "per_seed_test_acc": [
+        0.711,
+        0.7068,
+        0.7022
+      ]
+    }
+  },
+  "potion_minus_blink": {
+    "val": {
+      "per_seed": [
+        {
+          "seed": 0,
+          "diff": -0.016,
+          "ci95": [
+            -0.0345,
+            0.0027
+          ]
+        },
+        {
+          "seed": 1,
+          "diff": -0.0016,
+          "ci95": [
+            -0.0211,
+            0.0179
+          ]
+        },
+        {
+          "seed": 2,
+          "diff": -0.0123,
+          "ci95": [
+            -0.0317,
+            0.0064
+          ]
+        }
+      ],
+      "mean_diff": -0.01
+    },
+    "test": {
+      "per_seed": [
+        {
+          "seed": 0,
+          "diff": -0.0242,
+          "ci95": [
+            -0.0398,
+            -0.0085
+          ]
+        },
+        {
+          "seed": 1,
+          "diff": -0.0172,
+          "ci95": [
+            -0.0327,
+            -0.0013
+          ]
+        },
+        {
+          "seed": 2,
+          "diff": -0.0183,
+          "ci95": [
+            -0.0338,
+            -0.0026
+          ]
+        }
+      ],
+      "mean_diff": -0.0199
+    }
+  },
+  "prediction_changes": {
+    "changed_val_predictions": 509,
+    "val_rows": 1855
+  },
+  "class_names": [
+    "News and Press Release",
+    "Situation Report",
+    "Map",
+    "Infographic",
+    "Analysis",
+    "Other",
+    "Assessment",
+    "Manual and Guideline",
+    "Appeal",
+    "UN Document",
+    "Evaluation and Lessons Learned"
+  ]
+}

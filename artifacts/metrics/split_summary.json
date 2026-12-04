@@ -1,0 +1,75 @@
+{
+  "rows_total": 58352,
+  "splits": {
+    "train": 52341,
+    "val": 1918,
+    "test": 2828,
+    "excluded": 1265
+  },
+  "train_cutoff": "2026-04-01",
+  "test_start": "2026-07-01",
+  "image_source_by_split": {
+    "train": {
+      "pdf_render": 26843,
+      "api_catalog": 17136,
+      "api_classified": 8362
+    },
+    "val": {
+      "api_classified": 1918
+    },
+    "test": {
+      "api_classified": 2828
+    },
+    "excluded": {
+      "pdf_render": 811,
+      "api_catalog": 454
+    }
+  },
+  "classes_by_split": {
+    "train": {
+      "News and Press Release": 2416,
+      "Situation Report": 5140,
+      "Map": 8964,
+      "Infographic": 11358,
+      "Analysis": 4483,
+      "Other": 3581,
+      "Assessment": 3771,
+      "Manual and Guideline": 3544,
+      "Appeal": 2970,
+      "UN Document": 2941,
+      "Evaluation and Lessons Learned": 3173
+    },
+    "val": {
+      "News and Press Release": 147,
+      "Situation Report": 412,
+      "Map": 70,
+      "Infographic": 790,
+      "Analysis": 207,
+      "Other": 89,
+      "Assessment": 135,
+      "Manual and Guideline": 37,
+      "Appeal": 10,
+      "UN Document": 5,
+      "Evaluation and Lessons Learned": 16
+    },
+    "test": {
+      "News and Press Release": 199,
+      "Situation Report": 659,
+      "Map": 114,
+      "Infographic": 1188,
+      "Analysis": 259,
+      "Other": 132,
+      "Assessment": 158,
+      "Manual and Guideline": 73,
+      "Appeal": 12,
+      "UN Document": 5,
+      "Evaluation and Lessons Learned": 29
+    }
+  },
+  "title_is_pre_edit_share_by_split": {
+    "train": 0.1598,
+    "val": 1.0,
+    "test": 1.0
+  },
+  "problems": []
+}

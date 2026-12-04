@@ -1,0 +1,188 @@
+{
+  "pixel_comparison": {
+    "pairs": 2079,
+    "same_size_pairs": 1697,
+    "width_700_both": true,
+    "height_diff_counts": {
+      "0": 1697,
+      "-1": 354,
+      "1": 14,
+      "-2": 13,
+      "-703": 1
+    },
+    "height_within_2px_share": 0.9995,
+    "mode_pairs": {
+      "P->P": 1638,
+      "P->RGB": 2,
+      "RGBA->P": 7,
+      "RGBA->RGB": 432
+    },
+    "median_mae_same_size": 0.0363,
+    "p90_mae_same_size": 2.9454,
+    "median_identical_pixels": 0.9736,
+    "pairs_over_95pct_identical": 0.5309,
+    "pairs_mae_over_1_share": 0.198,
+    "pairs_mae_over_1_by_format": {
+      "Analysis": {
+        "share": 0.1288,
+        "pairs": 132
+      },
+      "Appeal": {
+        "share": 0.2155,
+        "pairs": 116
+      },
+      "Assessment": {
+        "share": 0.123,
+        "pairs": 187
+      },
+      "Evaluation and Lessons Learned": {
+        "share": 0.25,
+        "pairs": 192
+      },
+      "Infographic": {
+        "share": 0.2181,
+        "pairs": 408
+      },
+      "Manual and Guideline": {
+        "share": 0.1951,
+        "pairs": 164
+      },
+      "Map": {
+        "share": 0.4194,
+        "pairs": 155
+      },
+      "News and Press Release": {
+        "share": 0.4,
+        "pairs": 20
+      },
+      "Other": {
+        "share": 0.1082,
+        "pairs": 194
+      },
+      "Situation Report": {
+        "share": 0.0303,
+        "pairs": 99
+      },
+      "UN Document": {
+        "share": 0.1667,
+        "pairs": 30
+      }
+    }
+  },
+  "page_rotation_cases": [
+    {
+      "report_id": 3655947,
+      "preview_page": 1.0,
+      "preview_rotation": -90.0,
+      "mae": 2.1341237807,
+      "identical_pixels": 0.6127447023,
+      "height_diff": 0,
+      "api_h": 991,
+      "render_h": 991
+    },
+    {
+      "report_id": 3842191,
+      "preview_page": 2.0,
+      "preview_rotation": 0.0,
+      "mae": 4.0239372438,
+      "identical_pixels": 0.6913513087,
+      "height_diff": 0,
+      "api_h": 906,
+      "render_h": 906
+    },
+    {
+      "report_id": 3879998,
+      "preview_page": 3.0,
+      "preview_rotation": 0.0,
+      "mae": null,
+      "identical_pixels": null,
+      "height_diff": -1,
+      "api_h": 989,
+      "render_h": 990
+    },
+    {
+      "report_id": 4175034,
+      "preview_page": 2.0,
+      "preview_rotation": 0.0,
+      "mae": 0.0,
+      "identical_pixels": 1.0,
+      "height_diff": 0,
+      "api_h": 906,
+      "render_h": 906
+    },
+    {
+      "report_id": 4199865,
+      "preview_page": 2.0,
+      "preview_rotation": 0.0,
+      "mae": 0.0,
+      "identical_pixels": 1.0,
+      "height_diff": 0,
+      "api_h": 875,
+      "render_h": 875
+    }
+  ],
+  "raw_png_mode": {
+    "sample_size": 4500,
+    "mode_share_by_source": {
+      "api_catalog": {
+        "P": 0.822,
+        "RGB": 0.0,
+        "RGBA": 0.178
+      },
+      "api_classified": {
+        "P": 0.884,
+        "RGB": 0.0,
+        "RGBA": 0.116
+      },
+      "pdf_render": {
+        "P": 0.8413,
+        "RGB": 0.1587,
+        "RGBA": 0.0
+      }
+    },
+    "rule_rgb_means_render": {
+      "precision": 1.0,
+      "recall": 0.1587
+    }
+  },
+  "source_probe": {
+    "n_images": 4158,
+    "n_reports": 2079,
+    "folds": 5,
+    "accuracy_mean": 0.501,
+    "accuracy_per_fold": [
+      0.5024,
+      0.5072,
+      0.4988,
+      0.5,
+      0.4964
+    ],
+    "auc_mean": 0.4989
+  },
+  "colour_probe": {
+    "n_images": 4158,
+    "n_reports": 2079,
+    "folds": 5,
+    "accuracy_mean": 0.5034,
+    "accuracy_per_fold": [
+      0.4988,
+      0.5036,
+      0.5024,
+      0.5036,
+      0.5084
+    ],
+    "auc_mean": 0.5053
+  },
+  "verdict": {
+    "source_probes_at_chance": true,
+    "visibly_different_pairs_share": 0.198,
+    "map_visibly_different_share": 0.4194,
+    "status": "needs_decision",
+    "thresholds": {
+      "probe_accuracy": 0.6,
+      "pixel_mae": 1.0,
+      "visibly_different_share_max": 0.1
+    },
+    "note": "Source probes are at chance, so no source shortcut is detectable in aggregate. Visible renderer differences (mainly colour on Maps) are class-dependent, so the renderer or the training mix needs a decision. Thresholds were set after the first full run: treat them as a reporting convention, not a pre-registered test."
+  }
+}

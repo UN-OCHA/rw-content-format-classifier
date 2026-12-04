@@ -1,0 +1,321 @@
+{
+  "eval_rows": 4503,
+  "eval_rule": "val + test rows with a file and thumbnail, minus reports in the visual model's manifest",
+  "excluded_visual_manifest_rows": 84,
+  "prior_source": "artifacts/metrics/format_prior_recent.json",
+  "production_train_share_effective": {
+    "News and Press Release": 0.0458,
+    "Situation Report": 0.1238,
+    "Map": 0.1482,
+    "Infographic": 0.2538,
+    "Analysis": 0.0813,
+    "Other": 0.0696,
+    "Assessment": 0.0719,
+    "Manual and Guideline": 0.06,
+    "Appeal": 0.0477,
+    "UN Document": 0.0459,
+    "Evaluation and Lessons Learned": 0.052
+  },
+  "eleven_class": {
+    "simple_v1": {
+      "n": 4503,
+      "weighted_accuracy": 0.7349,
+      "weighted_macro_f1": 0.6658,
+      "weighted_recall": {
+        "News and Press Release": 0.624,
+        "Situation Report": 0.779,
+        "Map": 0.834,
+        "Infographic": 0.843,
+        "Analysis": 0.663,
+        "Other": 0.772,
+        "Assessment": 0.41,
+        "Manual and Guideline": 0.59,
+        "Appeal": 0.25,
+        "UN Document": 1.0,
+        "Evaluation and Lessons Learned": 0.233
+      }
+    },
+    "text_simple_v1": {
+      "n": 4503,
+      "weighted_accuracy": 0.6531,
+      "weighted_macro_f1": 0.5842,
+      "weighted_recall": {
+        "News and Press Release": 0.561,
+        "Situation Report": 0.734,
+        "Map": 0.257,
+        "Infographic": 0.796,
+        "Analysis": 0.672,
+        "Other": 0.623,
+        "Assessment": 0.368,
+        "Manual and Guideline": 0.543,
+        "Appeal": 0.3,
+        "UN Document": 1.0,
+        "Evaluation and Lessons Learned": 0.186
+      }
+    },
+    "production_style": {
+      "n": 4503,
+      "weighted_accuracy": 0.7211,
+      "weighted_macro_f1": 0.6602,
+      "weighted_recall": {
+        "News and Press Release": 0.697,
+        "Situation Report": 0.698,
+        "Map": 0.874,
+        "Infographic": 0.861,
+        "Analysis": 0.51,
+        "Other": 0.763,
+        "Assessment": 0.528,
+        "Manual and Guideline": 0.648,
+        "Appeal": 0.6,
+        "UN Document": 1.0,
+        "Evaluation and Lessons Learned": 0.419
+      }
+    },
+    "production_style_corrected": {
+      "n": 4503,
+      "weighted_accuracy": 0.7223,
+      "weighted_macro_f1": 0.653,
+      "weighted_recall": {
+        "News and Press Release": 0.731,
+        "Situation Report": 0.727,
+        "Map": 0.806,
+        "Infographic": 0.856,
+        "Analysis": 0.568,
+        "Other": 0.749,
+        "Assessment": 0.469,
+        "Manual and Guideline": 0.581,
+        "Appeal": 0.4,
+        "UN Document": 1.0,
+        "Evaluation and Lessons Learned": 0.186
+      }
+    }
+  },
+  "three_class": {
+    "simple_v1": {
+      "n": 4503,
+      "weighted_accuracy": 0.9157,
+      "weighted_macro_f1": 0.886,
+      "weighted_recall": {
+        "Map": 0.834,
+        "Infographic": 0.821,
+        "Other": 0.961
+      }
+    },
+    "text_simple_v1": {
+      "n": 4503,
+      "weighted_accuracy": 0.8403,
+      "weighted_macro_f1": 0.6743,
+      "weighted_recall": {
+        "Map": 0.257,
+        "Infographic": 0.763,
+        "Other": 0.927
+      }
+    },
+    "production_style": {
+      "n": 4503,
+      "weighted_accuracy": 0.8902,
+      "weighted_macro_f1": 0.8579,
+      "weighted_recall": {
+        "Map": 0.874,
+        "Infographic": 0.859,
+        "Other": 0.904
+      }
+    },
+    "production_style_corrected": {
+      "n": 4503,
+      "weighted_accuracy": 0.8925,
+      "weighted_macro_f1": 0.8553,
+      "weighted_recall": {
+        "Map": 0.806,
+        "Infographic": 0.855,
+        "Other": 0.916
+      }
+    },
+    "visual": {
+      "n": 4503,
+      "weighted_accuracy": 0.7886,
+      "weighted_macro_f1": 0.7837,
+      "weighted_recall": {
+        "Map": 0.869,
+        "Infographic": 0.914,
+        "Other": 0.732
+      }
+    },
+    "visual_corrected": {
+      "n": 4503,
+      "weighted_accuracy": 0.8101,
+      "weighted_macro_f1": 0.805,
+      "weighted_recall": {
+        "Map": 0.863,
+        "Infographic": 0.917,
+        "Other": 0.763
+      }
+    },
+    "visual_retrained": {
+      "n": 4503,
+      "weighted_accuracy": 0.8697,
+      "weighted_macro_f1": 0.8491,
+      "weighted_recall": {
+        "Map": 0.96,
+        "Infographic": 0.887,
+        "Other": 0.854
+      }
+    },
+    "visual_retrained_corrected": {
+      "n": 4503,
+      "weighted_accuracy": 0.889,
+      "weighted_macro_f1": 0.8731,
+      "weighted_recall": {
+        "Map": 0.937,
+        "Infographic": 0.886,
+        "Other": 0.885
+      }
+    }
+  },
+  "paired_differences": {
+    "11class_simple_vs_production_corrected": {
+      "accuracy": {
+        "diff": 0.0126,
+        "ci95": [
+          -0.0024,
+          0.027
+        ]
+      },
+      "macro_f1": {
+        "diff": 0.0128,
+        "ci95": [
+          -0.016,
+          0.0375
+        ]
+      }
+    },
+    "11class_simple_vs_text_simple_v1": {
+      "accuracy": {
+        "diff": 0.0818,
+        "ci95": [
+          0.068,
+          0.0951
+        ]
+      },
+      "macro_f1": {
+        "diff": 0.0816,
+        "ci95": [
+          0.0562,
+          0.107
+        ]
+      }
+    },
+    "3class_simple_vs_text_simple_v1": {
+      "accuracy": {
+        "diff": 0.0755,
+        "ci95": [
+          0.0649,
+          0.0869
+        ]
+      },
+      "macro_f1": {
+        "diff": 0.2116,
+        "ci95": [
+          0.1834,
+          0.2418
+        ]
+      }
+    },
+    "3class_text_simple_v1_vs_visual_retrained_corrected": {
+      "accuracy": {
+        "diff": -0.0487,
+        "ci95": [
+          -0.0614,
+          -0.0354
+        ]
+      },
+      "macro_f1": {
+        "diff": -0.1988,
+        "ci95": [
+          -0.2293,
+          -0.1694
+        ]
+      }
+    },
+    "3class_simple_vs_visual_corrected": {
+      "accuracy": {
+        "diff": 0.1056,
+        "ci95": [
+          0.0925,
+          0.1198
+        ]
+      },
+      "macro_f1": {
+        "diff": 0.081,
+        "ci95": [
+          0.0636,
+          0.1007
+        ]
+      }
+    },
+    "3class_simple_vs_visual_retrained_corrected": {
+      "accuracy": {
+        "diff": 0.0268,
+        "ci95": [
+          0.0167,
+          0.037
+        ]
+      },
+      "macro_f1": {
+        "diff": 0.0129,
+        "ci95": [
+          -0.0026,
+          0.0278
+        ]
+      }
+    },
+    "3class_visual_retrained_corrected_vs_visual_corrected": {
+      "accuracy": {
+        "diff": 0.0789,
+        "ci95": [
+          0.0663,
+          0.0909
+        ]
+      },
+      "macro_f1": {
+        "diff": 0.0681,
+        "ci95": [
+          0.0534,
+          0.0837
+        ]
+      }
+    },
+    "3class_production_corrected_vs_visual_corrected": {
+      "accuracy": {
+        "diff": 0.0824,
+        "ci95": [
+          0.0684,
+          0.0951
+        ]
+      },
+      "macro_f1": {
+        "diff": 0.0503,
+        "ci95": [
+          0.0308,
+          0.0702
+        ]
+      }
+    },
+    "3class_simple_vs_production_corrected": {
+      "accuracy": {
+        "diff": 0.0232,
+        "ci95": [
+          0.0133,
+          0.0332
+        ]
+      },
+      "macro_f1": {
+        "diff": 0.0307,
+        "ci95": [
+          0.0099,
+          0.0501
+        ]
+      }
+    }
+  }
+}

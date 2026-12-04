@@ -1,0 +1,3769 @@
+{
+  "scope": "editor-revised no-file corpus, top non-News sources, within-source comparisons",
+  "sources": [
+    "USIP",
+    "SPARC",
+    "ACLED",
+    "ODI Global",
+    "IFRC",
+    "WFP",
+    "IOM",
+    "UNHCR",
+    "FEWS NET",
+    "ODI - HPN"
+  ],
+  "source_nn_counts": {
+    "USIP": 208,
+    "SPARC": 63,
+    "ACLED": 32,
+    "ODI Global": 20,
+    "IFRC": 17,
+    "WFP": 16,
+    "IOM": 13,
+    "UNHCR": 7,
+    "FEWS NET": 7,
+    "ODI - HPN": 7
+  },
+  "corpus_rows": 12291,
+  "corpus_non_news": 554,
+  "significant_within_source": [],
+  "all_tests": [
+    {
+      "source": "USIP",
+      "feature": "headings",
+      "nn_hits": 145,
+      "nn_n": 208,
+      "news_hits": 1,
+      "news_n": 7,
+      "nn_rate": 0.697,
+      "news_rate": 0.143,
+      "q": 0.12605042016806722
+    },
+    {
+      "source": "USIP",
+      "feature": "bullets",
+      "nn_hits": 29,
+      "nn_n": 208,
+      "news_hits": 0,
+      "news_n": 7,
+      "nn_rate": 0.139,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "numbered_list",
+      "nn_hits": 0,
+      "nn_n": 208,
+      "news_hits": 0,
+      "news_n": 7,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "markdown_links",
+      "nn_hits": 208,
+      "nn_n": 208,
+      "news_hits": 7,
+      "news_n": 7,
+      "nn_rate": 1.0,
+      "news_rate": 1.0,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "bold",
+      "nn_hits": 66,
+      "nn_n": 208,
+      "news_hits": 1,
+      "news_n": 7,
+      "nn_rate": 0.317,
+      "news_rate": 0.143,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "figure_or_table_ref",
+      "nn_hits": 0,
+      "nn_n": 208,
+      "news_hits": 0,
+      "news_n": 7,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "key_messages",
+      "nn_hits": 0,
+      "nn_n": 208,
+      "news_hits": 0,
+      "news_n": 7,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "this_report",
+      "nn_hits": 20,
+      "nn_n": 208,
+      "news_hits": 0,
+      "news_n": 7,
+      "nn_rate": 0.096,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "read_more",
+      "nn_hits": 0,
+      "nn_n": 208,
+      "news_hits": 0,
+      "news_n": 7,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "quote_said",
+      "nn_hits": 16,
+      "nn_n": 208,
+      "news_hits": 0,
+      "news_n": 7,
+      "nn_rate": 0.077,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "media_contact",
+      "nn_hits": 0,
+      "nn_n": 208,
+      "news_hits": 0,
+      "news_n": 7,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "for_more_information",
+      "nn_hits": 0,
+      "nn_n": 208,
+      "news_hits": 0,
+      "news_n": 7,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "as_of_date",
+      "nn_hits": 0,
+      "nn_n": 208,
+      "news_hits": 0,
+      "news_n": 7,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "dateline",
+      "nn_hits": 0,
+      "nn_n": 208,
+      "news_hits": 0,
+      "news_n": 7,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "end_marker",
+      "nn_hits": 0,
+      "nn_n": 208,
+      "news_hits": 0,
+      "news_n": 7,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "body_over_500_words",
+      "nn_hits": 0,
+      "nn_n": 208,
+      "news_hits": 1,
+      "news_n": 7,
+      "nn_rate": 0.0,
+      "news_rate": 0.143,
+      "q": 0.42016806722689076
+    },
+    {
+      "source": "USIP",
+      "feature": "body_under_150_words",
+      "nn_hits": 176,
+      "nn_n": 208,
+      "news_hits": 5,
+      "news_n": 7,
+      "nn_rate": 0.846,
+      "news_rate": 0.714,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "title_series_or_update",
+      "nn_hits": 0,
+      "nn_n": 208,
+      "news_hits": 0,
+      "news_n": 7,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "title_colon",
+      "nn_hits": 59,
+      "nn_n": 208,
+      "news_hits": 5,
+      "news_n": 7,
+      "nn_rate": 0.284,
+      "news_rate": 0.714,
+      "q": 0.37973088584879466
+    },
+    {
+      "source": "USIP",
+      "feature": "title_question",
+      "nn_hits": 26,
+      "nn_n": 208,
+      "news_hits": 0,
+      "news_n": 7,
+      "nn_rate": 0.125,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "title_year",
+      "nn_hits": 9,
+      "nn_n": 208,
+      "news_hits": 0,
+      "news_n": 7,
+      "nn_rate": 0.043,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "title_analysis_word",
+      "nn_hits": 11,
+      "nn_n": 208,
+      "news_hits": 0,
+      "news_n": 7,
+      "nn_rate": 0.053,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "title_news_verb",
+      "nn_hits": 4,
+      "nn_n": 208,
+      "news_hits": 0,
+      "news_n": 7,
+      "nn_rate": 0.019,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "title_over_15_words",
+      "nn_hits": 7,
+      "nn_n": 208,
+      "news_hits": 0,
+      "news_n": 7,
+      "nn_rate": 0.034,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "non_english",
+      "nn_hits": 24,
+      "nn_n": 208,
+      "news_hits": 2,
+      "news_n": 7,
+      "nn_rate": 0.115,
+      "news_rate": 0.286,
+      "q": 1.0
+    },
+    {
+      "source": "SPARC",
+      "feature": "headings",
+      "nn_hits": 27,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.429,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "bullets",
+      "nn_hits": 51,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.81,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "numbered_list",
+      "nn_hits": 5,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.079,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "markdown_links",
+      "nn_hits": 60,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.952,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "bold",
+      "nn_hits": 36,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.571,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "figure_or_table_ref",
+      "nn_hits": 0,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "key_messages",
+      "nn_hits": 7,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.111,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "this_report",
+      "nn_hits": 18,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.286,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "read_more",
+      "nn_hits": 6,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.095,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "quote_said",
+      "nn_hits": 2,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.032,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "media_contact",
+      "nn_hits": 0,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "for_more_information",
+      "nn_hits": 0,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "as_of_date",
+      "nn_hits": 0,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "dateline",
+      "nn_hits": 0,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "end_marker",
+      "nn_hits": 0,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "body_over_500_words",
+      "nn_hits": 19,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.302,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "body_under_150_words",
+      "nn_hits": 0,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "title_series_or_update",
+      "nn_hits": 1,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.016,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "title_colon",
+      "nn_hits": 40,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.635,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "title_question",
+      "nn_hits": 2,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.032,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "title_year",
+      "nn_hits": 7,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.111,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "title_analysis_word",
+      "nn_hits": 8,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.127,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "title_news_verb",
+      "nn_hits": 0,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "title_over_15_words",
+      "nn_hits": 18,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.286,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "SPARC",
+      "feature": "non_english",
+      "nn_hits": 4,
+      "nn_n": 63,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.063,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "ACLED",
+      "feature": "headings",
+      "nn_hits": 20,
+      "nn_n": 32,
+      "news_hits": 0,
+      "news_n": 3,
+      "nn_rate": 0.625,
+      "news_rate": 0.0,
+      "q": 0.5890911082074007
+    },
+    {
+      "source": "ACLED",
+      "feature": "bullets",
+      "nn_hits": 10,
+      "nn_n": 32,
+      "news_hits": 1,
+      "news_n": 3,
+      "nn_rate": 0.312,
+      "news_rate": 0.333,
+      "q": 1.0
+    },
+    {
+      "source": "ACLED",
+      "feature": "numbered_list",
+      "nn_hits": 18,
+      "nn_n": 32,
+      "news_hits": 1,
+      "news_n": 3,
+      "nn_rate": 0.562,
+      "news_rate": 0.333,
+      "q": 1.0
+    },
+    {
+      "source": "ACLED",
+      "feature": "markdown_links",
+      "nn_hits": 31,
+      "nn_n": 32,
+      "news_hits": 3,
+      "news_n": 3,
+      "nn_rate": 0.969,
+      "news_rate": 1.0,
+      "q": 1.0
+    },
+    {
+      "source": "ACLED",
+      "feature": "bold",
+      "nn_hits": 25,
+      "nn_n": 32,
+      "news_hits": 1,
+      "news_n": 3,
+      "nn_rate": 0.781,
+      "news_rate": 0.333,
+      "q": 0.9866102889358701
+    },
+    {
+      "source": "ACLED",
+      "feature": "figure_or_table_ref",
+      "nn_hits": 0,
+      "nn_n": 32,
+      "news_hits": 0,
+      "news_n": 3,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ACLED",
+      "feature": "key_messages",
+      "nn_hits": 0,
+      "nn_n": 32,
+      "news_hits": 0,
+      "news_n": 3,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ACLED",
+      "feature": "this_report",
+      "nn_hits": 1,
+      "nn_n": 32,
+      "news_hits": 0,
+      "news_n": 3,
+      "nn_rate": 0.031,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ACLED",
+      "feature": "read_more",
+      "nn_hits": 1,
+      "nn_n": 32,
+      "news_hits": 0,
+      "news_n": 3,
+      "nn_rate": 0.031,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ACLED",
+      "feature": "quote_said",
+      "nn_hits": 6,
+      "nn_n": 32,
+      "news_hits": 0,
+      "news_n": 3,
+      "nn_rate": 0.188,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ACLED",
+      "feature": "media_contact",
+      "nn_hits": 0,
+      "nn_n": 32,
+      "news_hits": 0,
+      "news_n": 3,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ACLED",
+      "feature": "for_more_information",
+      "nn_hits": 2,
+      "nn_n": 32,
+      "news_hits": 1,
+      "news_n": 3,
+      "nn_rate": 0.062,
+      "news_rate": 0.333,
+      "q": 1.0
+    },
+    {
+      "source": "ACLED",
+      "feature": "as_of_date",
+      "nn_hits": 3,
+      "nn_n": 32,
+      "news_hits": 0,
+      "news_n": 3,
+      "nn_rate": 0.094,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ACLED",
+      "feature": "dateline",
+      "nn_hits": 0,
+      "nn_n": 32,
+      "news_hits": 0,
+      "news_n": 3,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ACLED",
+      "feature": "end_marker",
+      "nn_hits": 0,
+      "nn_n": 32,
+      "news_hits": 0,
+      "news_n": 3,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ACLED",
+      "feature": "body_over_500_words",
+      "nn_hits": 23,
+      "nn_n": 32,
+      "news_hits": 0,
+      "news_n": 3,
+      "nn_rate": 0.719,
+      "news_rate": 0.0,
+      "q": 0.42016806722689076
+    },
+    {
+      "source": "ACLED",
+      "feature": "body_under_150_words",
+      "nn_hits": 0,
+      "nn_n": 32,
+      "news_hits": 0,
+      "news_n": 3,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ACLED",
+      "feature": "title_series_or_update",
+      "nn_hits": 13,
+      "nn_n": 32,
+      "news_hits": 1,
+      "news_n": 3,
+      "nn_rate": 0.406,
+      "news_rate": 0.333,
+      "q": 1.0
+    },
+    {
+      "source": "ACLED",
+      "feature": "title_colon",
+      "nn_hits": 21,
+      "nn_n": 32,
+      "news_hits": 2,
+      "news_n": 3,
+      "nn_rate": 0.656,
+      "news_rate": 0.667,
+      "q": 1.0
+    },
+    {
+      "source": "ACLED",
+      "feature": "title_question",
+      "nn_hits": 0,
+      "nn_n": 32,
+      "news_hits": 0,
+      "news_n": 3,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ACLED",
+      "feature": "title_year",
+      "nn_hits": 30,
+      "nn_n": 32,
+      "news_hits": 3,
+      "news_n": 3,
+      "nn_rate": 0.938,
+      "news_rate": 1.0,
+      "q": 1.0
+    },
+    {
+      "source": "ACLED",
+      "feature": "title_analysis_word",
+      "nn_hits": 0,
+      "nn_n": 32,
+      "news_hits": 0,
+      "news_n": 3,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ACLED",
+      "feature": "title_news_verb",
+      "nn_hits": 0,
+      "nn_n": 32,
+      "news_hits": 0,
+      "news_n": 3,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ACLED",
+      "feature": "title_over_15_words",
+      "nn_hits": 0,
+      "nn_n": 32,
+      "news_hits": 2,
+      "news_n": 3,
+      "nn_rate": 0.0,
+      "news_rate": 0.667,
+      "q": 0.12605042016806722
+    },
+    {
+      "source": "ACLED",
+      "feature": "non_english",
+      "nn_hits": 3,
+      "nn_n": 32,
+      "news_hits": 0,
+      "news_n": 3,
+      "nn_rate": 0.094,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI Global",
+      "feature": "headings",
+      "nn_hits": 9,
+      "nn_n": 20,
+      "news_hits": 4,
+      "news_n": 13,
+      "nn_rate": 0.45,
+      "news_rate": 0.308,
+      "q": 1.0
+    },
+    {
+      "source": "ODI Global",
+      "feature": "bullets",
+      "nn_hits": 10,
+      "nn_n": 20,
+      "news_hits": 1,
+      "news_n": 13,
+      "nn_rate": 0.5,
+      "news_rate": 0.077,
+      "q": 0.36828347351791885
+    },
+    {
+      "source": "ODI Global",
+      "feature": "numbered_list",
+      "nn_hits": 1,
+      "nn_n": 20,
+      "news_hits": 0,
+      "news_n": 13,
+      "nn_rate": 0.05,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI Global",
+      "feature": "markdown_links",
+      "nn_hits": 20,
+      "nn_n": 20,
+      "news_hits": 13,
+      "news_n": 13,
+      "nn_rate": 1.0,
+      "news_rate": 1.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI Global",
+      "feature": "bold",
+      "nn_hits": 18,
+      "nn_n": 20,
+      "news_hits": 13,
+      "news_n": 13,
+      "nn_rate": 0.9,
+      "news_rate": 1.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI Global",
+      "feature": "figure_or_table_ref",
+      "nn_hits": 0,
+      "nn_n": 20,
+      "news_hits": 0,
+      "news_n": 13,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI Global",
+      "feature": "key_messages",
+      "nn_hits": 7,
+      "nn_n": 20,
+      "news_hits": 0,
+      "news_n": 13,
+      "nn_rate": 0.35,
+      "news_rate": 0.0,
+      "q": 0.37973088584879466
+    },
+    {
+      "source": "ODI Global",
+      "feature": "this_report",
+      "nn_hits": 5,
+      "nn_n": 20,
+      "news_hits": 0,
+      "news_n": 13,
+      "nn_rate": 0.25,
+      "news_rate": 0.0,
+      "q": 0.9703698710002009
+    },
+    {
+      "source": "ODI Global",
+      "feature": "read_more",
+      "nn_hits": 0,
+      "nn_n": 20,
+      "news_hits": 0,
+      "news_n": 13,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI Global",
+      "feature": "quote_said",
+      "nn_hits": 0,
+      "nn_n": 20,
+      "news_hits": 1,
+      "news_n": 13,
+      "nn_rate": 0.0,
+      "news_rate": 0.077,
+      "q": 1.0
+    },
+    {
+      "source": "ODI Global",
+      "feature": "media_contact",
+      "nn_hits": 0,
+      "nn_n": 20,
+      "news_hits": 0,
+      "news_n": 13,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI Global",
+      "feature": "for_more_information",
+      "nn_hits": 0,
+      "nn_n": 20,
+      "news_hits": 0,
+      "news_n": 13,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI Global",
+      "feature": "as_of_date",
+      "nn_hits": 0,
+      "nn_n": 20,
+      "news_hits": 1,
+      "news_n": 13,
+      "nn_rate": 0.0,
+      "news_rate": 0.077,
+      "q": 1.0
+    },
+    {
+      "source": "ODI Global",
+      "feature": "dateline",
+      "nn_hits": 0,
+      "nn_n": 20,
+      "news_hits": 0,
+      "news_n": 13,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI Global",
+      "feature": "end_marker",
+      "nn_hits": 0,
+      "nn_n": 20,
+      "news_hits": 0,
+      "news_n": 13,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI Global",
+      "feature": "body_over_500_words",
+      "nn_hits": 2,
+      "nn_n": 20,
+      "news_hits": 1,
+      "news_n": 13,
+      "nn_rate": 0.1,
+      "news_rate": 0.077,
+      "q": 1.0
+    },
+    {
+      "source": "ODI Global",
+      "feature": "body_under_150_words",
+      "nn_hits": 0,
+      "nn_n": 20,
+      "news_hits": 1,
+      "news_n": 13,
+      "nn_rate": 0.0,
+      "news_rate": 0.077,
+      "q": 1.0
+    },
+    {
+      "source": "ODI Global",
+      "feature": "title_series_or_update",
+      "nn_hits": 0,
+      "nn_n": 20,
+      "news_hits": 0,
+      "news_n": 13,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI Global",
+      "feature": "title_colon",
+      "nn_hits": 15,
+      "nn_n": 20,
+      "news_hits": 6,
+      "news_n": 13,
+      "nn_rate": 0.75,
+      "news_rate": 0.462,
+      "q": 0.9866102889358701
+    },
+    {
+      "source": "ODI Global",
+      "feature": "title_question",
+      "nn_hits": 2,
+      "nn_n": 20,
+      "news_hits": 3,
+      "news_n": 13,
+      "nn_rate": 0.1,
+      "news_rate": 0.231,
+      "q": 1.0
+    },
+    {
+      "source": "ODI Global",
+      "feature": "title_year",
+      "nn_hits": 0,
+      "nn_n": 20,
+      "news_hits": 1,
+      "news_n": 13,
+      "nn_rate": 0.0,
+      "news_rate": 0.077,
+      "q": 1.0
+    },
+    {
+      "source": "ODI Global",
+      "feature": "title_analysis_word",
+      "nn_hits": 10,
+      "nn_n": 20,
+      "news_hits": 0,
+      "news_n": 13,
+      "nn_rate": 0.5,
+      "news_rate": 0.0,
+      "q": 0.10768137436658017
+    },
+    {
+      "source": "ODI Global",
+      "feature": "title_news_verb",
+      "nn_hits": 0,
+      "nn_n": 20,
+      "news_hits": 0,
+      "news_n": 13,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI Global",
+      "feature": "title_over_15_words",
+      "nn_hits": 6,
+      "nn_n": 20,
+      "news_hits": 0,
+      "news_n": 13,
+      "nn_rate": 0.3,
+      "news_rate": 0.0,
+      "q": 0.5693813575586973
+    },
+    {
+      "source": "ODI Global",
+      "feature": "non_english",
+      "nn_hits": 0,
+      "nn_n": 20,
+      "news_hits": 0,
+      "news_n": 13,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "headings",
+      "nn_hits": 10,
+      "nn_n": 17,
+      "news_hits": 140,
+      "news_n": 488,
+      "nn_rate": 0.588,
+      "news_rate": 0.287,
+      "q": 0.2555964499498181
+    },
+    {
+      "source": "IFRC",
+      "feature": "bullets",
+      "nn_hits": 3,
+      "nn_n": 17,
+      "news_hits": 83,
+      "news_n": 488,
+      "nn_rate": 0.176,
+      "news_rate": 0.17,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "numbered_list",
+      "nn_hits": 0,
+      "nn_n": 17,
+      "news_hits": 2,
+      "news_n": 488,
+      "nn_rate": 0.0,
+      "news_rate": 0.004,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "markdown_links",
+      "nn_hits": 9,
+      "nn_n": 17,
+      "news_hits": 363,
+      "news_n": 488,
+      "nn_rate": 0.529,
+      "news_rate": 0.744,
+      "q": 0.6984602702087028
+    },
+    {
+      "source": "IFRC",
+      "feature": "bold",
+      "nn_hits": 16,
+      "nn_n": 17,
+      "news_hits": 462,
+      "news_n": 488,
+      "nn_rate": 0.941,
+      "news_rate": 0.947,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "figure_or_table_ref",
+      "nn_hits": 0,
+      "nn_n": 17,
+      "news_hits": 0,
+      "news_n": 488,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "key_messages",
+      "nn_hits": 0,
+      "nn_n": 17,
+      "news_hits": 2,
+      "news_n": 488,
+      "nn_rate": 0.0,
+      "news_rate": 0.004,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "this_report",
+      "nn_hits": 0,
+      "nn_n": 17,
+      "news_hits": 0,
+      "news_n": 488,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "read_more",
+      "nn_hits": 0,
+      "nn_n": 17,
+      "news_hits": 1,
+      "news_n": 488,
+      "nn_rate": 0.0,
+      "news_rate": 0.002,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "quote_said",
+      "nn_hits": 1,
+      "nn_n": 17,
+      "news_hits": 102,
+      "news_n": 488,
+      "nn_rate": 0.059,
+      "news_rate": 0.209,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "media_contact",
+      "nn_hits": 0,
+      "nn_n": 17,
+      "news_hits": 0,
+      "news_n": 488,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "for_more_information",
+      "nn_hits": 1,
+      "nn_n": 17,
+      "news_hits": 57,
+      "news_n": 488,
+      "nn_rate": 0.059,
+      "news_rate": 0.117,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "as_of_date",
+      "nn_hits": 1,
+      "nn_n": 17,
+      "news_hits": 14,
+      "news_n": 488,
+      "nn_rate": 0.059,
+      "news_rate": 0.029,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "dateline",
+      "nn_hits": 0,
+      "nn_n": 17,
+      "news_hits": 20,
+      "news_n": 488,
+      "nn_rate": 0.0,
+      "news_rate": 0.041,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "end_marker",
+      "nn_hits": 0,
+      "nn_n": 17,
+      "news_hits": 0,
+      "news_n": 488,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "body_over_500_words",
+      "nn_hits": 11,
+      "nn_n": 17,
+      "news_hits": 344,
+      "news_n": 488,
+      "nn_rate": 0.647,
+      "news_rate": 0.705,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "body_under_150_words",
+      "nn_hits": 0,
+      "nn_n": 17,
+      "news_hits": 4,
+      "news_n": 488,
+      "nn_rate": 0.0,
+      "news_rate": 0.008,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "title_series_or_update",
+      "nn_hits": 0,
+      "nn_n": 17,
+      "news_hits": 5,
+      "news_n": 488,
+      "nn_rate": 0.0,
+      "news_rate": 0.01,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "title_colon",
+      "nn_hits": 12,
+      "nn_n": 17,
+      "news_hits": 270,
+      "news_n": 488,
+      "nn_rate": 0.706,
+      "news_rate": 0.553,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "title_question",
+      "nn_hits": 0,
+      "nn_n": 17,
+      "news_hits": 3,
+      "news_n": 488,
+      "nn_rate": 0.0,
+      "news_rate": 0.006,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "title_year",
+      "nn_hits": 4,
+      "nn_n": 17,
+      "news_hits": 42,
+      "news_n": 488,
+      "nn_rate": 0.235,
+      "news_rate": 0.086,
+      "q": 0.5693813575586973
+    },
+    {
+      "source": "IFRC",
+      "feature": "title_analysis_word",
+      "nn_hits": 2,
+      "nn_n": 17,
+      "news_hits": 0,
+      "news_n": 488,
+      "nn_rate": 0.118,
+      "news_rate": 0.0,
+      "q": 0.07124521976007125
+    },
+    {
+      "source": "IFRC",
+      "feature": "title_news_verb",
+      "nn_hits": 0,
+      "nn_n": 17,
+      "news_hits": 34,
+      "news_n": 488,
+      "nn_rate": 0.0,
+      "news_rate": 0.07,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "title_over_15_words",
+      "nn_hits": 8,
+      "nn_n": 17,
+      "news_hits": 273,
+      "news_n": 488,
+      "nn_rate": 0.471,
+      "news_rate": 0.559,
+      "q": 1.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "non_english",
+      "nn_hits": 6,
+      "nn_n": 17,
+      "news_hits": 262,
+      "news_n": 488,
+      "nn_rate": 0.353,
+      "news_rate": 0.537,
+      "q": 0.9866102889358701
+    },
+    {
+      "source": "WFP",
+      "feature": "headings",
+      "nn_hits": 3,
+      "nn_n": 16,
+      "news_hits": 152,
+      "news_n": 471,
+      "nn_rate": 0.188,
+      "news_rate": 0.323,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "bullets",
+      "nn_hits": 5,
+      "nn_n": 16,
+      "news_hits": 73,
+      "news_n": 471,
+      "nn_rate": 0.312,
+      "news_rate": 0.155,
+      "q": 0.9866102889358701
+    },
+    {
+      "source": "WFP",
+      "feature": "numbered_list",
+      "nn_hits": 0,
+      "nn_n": 16,
+      "news_hits": 4,
+      "news_n": 471,
+      "nn_rate": 0.0,
+      "news_rate": 0.008,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "markdown_links",
+      "nn_hits": 9,
+      "nn_n": 16,
+      "news_hits": 221,
+      "news_n": 471,
+      "nn_rate": 0.562,
+      "news_rate": 0.469,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "bold",
+      "nn_hits": 12,
+      "nn_n": 16,
+      "news_hits": 322,
+      "news_n": 471,
+      "nn_rate": 0.75,
+      "news_rate": 0.684,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "figure_or_table_ref",
+      "nn_hits": 0,
+      "nn_n": 16,
+      "news_hits": 0,
+      "news_n": 471,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "key_messages",
+      "nn_hits": 0,
+      "nn_n": 16,
+      "news_hits": 1,
+      "news_n": 471,
+      "nn_rate": 0.0,
+      "news_rate": 0.002,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "this_report",
+      "nn_hits": 0,
+      "nn_n": 16,
+      "news_hits": 0,
+      "news_n": 471,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "read_more",
+      "nn_hits": 0,
+      "nn_n": 16,
+      "news_hits": 4,
+      "news_n": 471,
+      "nn_rate": 0.0,
+      "news_rate": 0.008,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "quote_said",
+      "nn_hits": 6,
+      "nn_n": 16,
+      "news_hits": 260,
+      "news_n": 471,
+      "nn_rate": 0.375,
+      "news_rate": 0.552,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "media_contact",
+      "nn_hits": 0,
+      "nn_n": 16,
+      "news_hits": 3,
+      "news_n": 471,
+      "nn_rate": 0.0,
+      "news_rate": 0.006,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "for_more_information",
+      "nn_hits": 4,
+      "nn_n": 16,
+      "news_hits": 108,
+      "news_n": 471,
+      "nn_rate": 0.25,
+      "news_rate": 0.229,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "as_of_date",
+      "nn_hits": 1,
+      "nn_n": 16,
+      "news_hits": 13,
+      "news_n": 471,
+      "nn_rate": 0.062,
+      "news_rate": 0.028,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "dateline",
+      "nn_hits": 0,
+      "nn_n": 16,
+      "news_hits": 0,
+      "news_n": 471,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "end_marker",
+      "nn_hits": 0,
+      "nn_n": 16,
+      "news_hits": 1,
+      "news_n": 471,
+      "nn_rate": 0.0,
+      "news_rate": 0.002,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "body_over_500_words",
+      "nn_hits": 8,
+      "nn_n": 16,
+      "news_hits": 302,
+      "news_n": 471,
+      "nn_rate": 0.5,
+      "news_rate": 0.641,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "body_under_150_words",
+      "nn_hits": 0,
+      "nn_n": 16,
+      "news_hits": 4,
+      "news_n": 471,
+      "nn_rate": 0.0,
+      "news_rate": 0.008,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "title_series_or_update",
+      "nn_hits": 0,
+      "nn_n": 16,
+      "news_hits": 0,
+      "news_n": 471,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "title_colon",
+      "nn_hits": 2,
+      "nn_n": 16,
+      "news_hits": 59,
+      "news_n": 471,
+      "nn_rate": 0.125,
+      "news_rate": 0.125,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "title_question",
+      "nn_hits": 0,
+      "nn_n": 16,
+      "news_hits": 5,
+      "news_n": 471,
+      "nn_rate": 0.0,
+      "news_rate": 0.011,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "title_year",
+      "nn_hits": 3,
+      "nn_n": 16,
+      "news_hits": 10,
+      "news_n": 471,
+      "nn_rate": 0.188,
+      "news_rate": 0.021,
+      "q": 0.1517429594417466
+    },
+    {
+      "source": "WFP",
+      "feature": "title_analysis_word",
+      "nn_hits": 0,
+      "nn_n": 16,
+      "news_hits": 2,
+      "news_n": 471,
+      "nn_rate": 0.0,
+      "news_rate": 0.004,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "title_news_verb",
+      "nn_hits": 2,
+      "nn_n": 16,
+      "news_hits": 48,
+      "news_n": 471,
+      "nn_rate": 0.125,
+      "news_rate": 0.102,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "title_over_15_words",
+      "nn_hits": 10,
+      "nn_n": 16,
+      "news_hits": 236,
+      "news_n": 471,
+      "nn_rate": 0.625,
+      "news_rate": 0.501,
+      "q": 1.0
+    },
+    {
+      "source": "WFP",
+      "feature": "non_english",
+      "nn_hits": 5,
+      "nn_n": 16,
+      "news_hits": 134,
+      "news_n": 471,
+      "nn_rate": 0.312,
+      "news_rate": 0.285,
+      "q": 1.0
+    },
+    {
+      "source": "IOM",
+      "feature": "headings",
+      "nn_hits": 1,
+      "nn_n": 13,
+      "news_hits": 16,
+      "news_n": 707,
+      "nn_rate": 0.077,
+      "news_rate": 0.023,
+      "q": 1.0
+    },
+    {
+      "source": "IOM",
+      "feature": "bullets",
+      "nn_hits": 2,
+      "nn_n": 13,
+      "news_hits": 18,
+      "news_n": 707,
+      "nn_rate": 0.154,
+      "news_rate": 0.025,
+      "q": 0.5012293979986012
+    },
+    {
+      "source": "IOM",
+      "feature": "numbered_list",
+      "nn_hits": 0,
+      "nn_n": 13,
+      "news_hits": 1,
+      "news_n": 707,
+      "nn_rate": 0.0,
+      "news_rate": 0.001,
+      "q": 1.0
+    },
+    {
+      "source": "IOM",
+      "feature": "markdown_links",
+      "nn_hits": 11,
+      "nn_n": 13,
+      "news_hits": 656,
+      "news_n": 707,
+      "nn_rate": 0.846,
+      "news_rate": 0.928,
+      "q": 1.0
+    },
+    {
+      "source": "IOM",
+      "feature": "bold",
+      "nn_hits": 12,
+      "nn_n": 13,
+      "news_hits": 686,
+      "news_n": 707,
+      "nn_rate": 0.923,
+      "news_rate": 0.97,
+      "q": 1.0
+    },
+    {
+      "source": "IOM",
+      "feature": "figure_or_table_ref",
+      "nn_hits": 0,
+      "nn_n": 13,
+      "news_hits": 0,
+      "news_n": 707,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "IOM",
+      "feature": "key_messages",
+      "nn_hits": 0,
+      "nn_n": 13,
+      "news_hits": 0,
+      "news_n": 707,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "IOM",
+      "feature": "this_report",
+      "nn_hits": 2,
+      "nn_n": 13,
+      "news_hits": 3,
+      "news_n": 707,
+      "nn_rate": 0.154,
+      "news_rate": 0.004,
+      "q": 0.11688292963355784
+    },
+    {
+      "source": "IOM",
+      "feature": "read_more",
+      "nn_hits": 0,
+      "nn_n": 13,
+      "news_hits": 1,
+      "news_n": 707,
+      "nn_rate": 0.0,
+      "news_rate": 0.001,
+      "q": 1.0
+    },
+    {
+      "source": "IOM",
+      "feature": "quote_said",
+      "nn_hits": 1,
+      "nn_n": 13,
+      "news_hits": 240,
+      "news_n": 707,
+      "nn_rate": 0.077,
+      "news_rate": 0.339,
+      "q": 0.5890911082074007
+    },
+    {
+      "source": "IOM",
+      "feature": "media_contact",
+      "nn_hits": 0,
+      "nn_n": 13,
+      "news_hits": 3,
+      "news_n": 707,
+      "nn_rate": 0.0,
+      "news_rate": 0.004,
+      "q": 1.0
+    },
+    {
+      "source": "IOM",
+      "feature": "for_more_information",
+      "nn_hits": 1,
+      "nn_n": 13,
+      "news_hits": 247,
+      "news_n": 707,
+      "nn_rate": 0.077,
+      "news_rate": 0.349,
+      "q": 0.49168159551168755
+    },
+    {
+      "source": "IOM",
+      "feature": "as_of_date",
+      "nn_hits": 0,
+      "nn_n": 13,
+      "news_hits": 31,
+      "news_n": 707,
+      "nn_rate": 0.0,
+      "news_rate": 0.044,
+      "q": 1.0
+    },
+    {
+      "source": "IOM",
+      "feature": "dateline",
+      "nn_hits": 0,
+      "nn_n": 13,
+      "news_hits": 104,
+      "news_n": 707,
+      "nn_rate": 0.0,
+      "news_rate": 0.147,
+      "q": 1.0
+    },
+    {
+      "source": "IOM",
+      "feature": "end_marker",
+      "nn_hits": 0,
+      "nn_n": 13,
+      "news_hits": 0,
+      "news_n": 707,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "IOM",
+      "feature": "body_over_500_words",
+      "nn_hits": 9,
+      "nn_n": 13,
+      "news_hits": 420,
+      "news_n": 707,
+      "nn_rate": 0.692,
+      "news_rate": 0.594,
+      "q": 1.0
+    },
+    {
+      "source": "IOM",
+      "feature": "body_under_150_words",
+      "nn_hits": 0,
+      "nn_n": 13,
+      "news_hits": 2,
+      "news_n": 707,
+      "nn_rate": 0.0,
+      "news_rate": 0.003,
+      "q": 1.0
+    },
+    {
+      "source": "IOM",
+      "feature": "title_series_or_update",
+      "nn_hits": 2,
+      "nn_n": 13,
+      "news_hits": 0,
+      "news_n": 707,
+      "nn_rate": 0.154,
+      "news_rate": 0.0,
+      "q": 0.0602688919796013
+    },
+    {
+      "source": "IOM",
+      "feature": "title_colon",
+      "nn_hits": 4,
+      "nn_n": 13,
+      "news_hits": 75,
+      "news_n": 707,
+      "nn_rate": 0.308,
+      "news_rate": 0.106,
+      "q": 0.4936723452196945
+    },
+    {
+      "source": "IOM",
+      "feature": "title_question",
+      "nn_hits": 0,
+      "nn_n": 13,
+      "news_hits": 0,
+      "news_n": 707,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "IOM",
+      "feature": "title_year",
+      "nn_hits": 2,
+      "nn_n": 13,
+      "news_hits": 41,
+      "news_n": 707,
+      "nn_rate": 0.154,
+      "news_rate": 0.058,
+      "q": 1.0
+    },
+    {
+      "source": "IOM",
+      "feature": "title_analysis_word",
+      "nn_hits": 0,
+      "nn_n": 13,
+      "news_hits": 3,
+      "news_n": 707,
+      "nn_rate": 0.0,
+      "news_rate": 0.004,
+      "q": 1.0
+    },
+    {
+      "source": "IOM",
+      "feature": "title_news_verb",
+      "nn_hits": 0,
+      "nn_n": 13,
+      "news_hits": 57,
+      "news_n": 707,
+      "nn_rate": 0.0,
+      "news_rate": 0.081,
+      "q": 1.0
+    },
+    {
+      "source": "IOM",
+      "feature": "title_over_15_words",
+      "nn_hits": 6,
+      "nn_n": 13,
+      "news_hits": 340,
+      "news_n": 707,
+      "nn_rate": 0.462,
+      "news_rate": 0.481,
+      "q": 1.0
+    },
+    {
+      "source": "IOM",
+      "feature": "non_english",
+      "nn_hits": 8,
+      "nn_n": 13,
+      "news_hits": 431,
+      "news_n": 707,
+      "nn_rate": 0.615,
+      "news_rate": 0.61,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "headings",
+      "nn_hits": 4,
+      "nn_n": 7,
+      "news_hits": 247,
+      "news_n": 404,
+      "nn_rate": 0.571,
+      "news_rate": 0.611,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "bullets",
+      "nn_hits": 3,
+      "nn_n": 7,
+      "news_hits": 245,
+      "news_n": 404,
+      "nn_rate": 0.429,
+      "news_rate": 0.606,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "numbered_list",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 404,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "markdown_links",
+      "nn_hits": 1,
+      "nn_n": 7,
+      "news_hits": 202,
+      "news_n": 404,
+      "nn_rate": 0.143,
+      "news_rate": 0.5,
+      "q": 0.9384121628087517
+    },
+    {
+      "source": "UNHCR",
+      "feature": "bold",
+      "nn_hits": 5,
+      "nn_n": 7,
+      "news_hits": 280,
+      "news_n": 404,
+      "nn_rate": 0.714,
+      "news_rate": 0.693,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "figure_or_table_ref",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 404,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "key_messages",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 404,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "this_report",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 404,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "read_more",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 404,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "quote_said",
+      "nn_hits": 1,
+      "nn_n": 7,
+      "news_hits": 83,
+      "news_n": 404,
+      "nn_rate": 0.143,
+      "news_rate": 0.205,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "media_contact",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 14,
+      "news_n": 404,
+      "nn_rate": 0.0,
+      "news_rate": 0.035,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "for_more_information",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 61,
+      "news_n": 404,
+      "nn_rate": 0.0,
+      "news_rate": 0.151,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "as_of_date",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 18,
+      "news_n": 404,
+      "nn_rate": 0.0,
+      "news_rate": 0.045,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "dateline",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 5,
+      "news_n": 404,
+      "nn_rate": 0.0,
+      "news_rate": 0.012,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "end_marker",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 404,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "body_over_500_words",
+      "nn_hits": 3,
+      "nn_n": 7,
+      "news_hits": 334,
+      "news_n": 404,
+      "nn_rate": 0.429,
+      "news_rate": 0.827,
+      "q": 0.36828347351791885
+    },
+    {
+      "source": "UNHCR",
+      "feature": "body_under_150_words",
+      "nn_hits": 2,
+      "nn_n": 7,
+      "news_hits": 5,
+      "news_n": 404,
+      "nn_rate": 0.286,
+      "news_rate": 0.012,
+      "q": 0.12605042016806722
+    },
+    {
+      "source": "UNHCR",
+      "feature": "title_series_or_update",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 404,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "title_colon",
+      "nn_hits": 3,
+      "nn_n": 7,
+      "news_hits": 99,
+      "news_n": 404,
+      "nn_rate": 0.429,
+      "news_rate": 0.245,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "title_question",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 404,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "title_year",
+      "nn_hits": 3,
+      "nn_n": 7,
+      "news_hits": 11,
+      "news_n": 404,
+      "nn_rate": 0.429,
+      "news_rate": 0.027,
+      "q": 0.07124521976007125
+    },
+    {
+      "source": "UNHCR",
+      "feature": "title_analysis_word",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 1,
+      "news_n": 404,
+      "nn_rate": 0.0,
+      "news_rate": 0.002,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "title_news_verb",
+      "nn_hits": 1,
+      "nn_n": 7,
+      "news_hits": 28,
+      "news_n": 404,
+      "nn_rate": 0.143,
+      "news_rate": 0.069,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "title_over_15_words",
+      "nn_hits": 2,
+      "nn_n": 7,
+      "news_hits": 224,
+      "news_n": 404,
+      "nn_rate": 0.286,
+      "news_rate": 0.554,
+      "q": 1.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "non_english",
+      "nn_hits": 5,
+      "nn_n": 7,
+      "news_hits": 295,
+      "news_n": 404,
+      "nn_rate": 0.714,
+      "news_rate": 0.73,
+      "q": 1.0
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "headings",
+      "nn_hits": 6,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.857,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "bullets",
+      "nn_hits": 6,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.857,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "numbered_list",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "markdown_links",
+      "nn_hits": 5,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.714,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "bold",
+      "nn_hits": 7,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 1.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "figure_or_table_ref",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "key_messages",
+      "nn_hits": 3,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.429,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "this_report",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "read_more",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "quote_said",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "media_contact",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "for_more_information",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "as_of_date",
+      "nn_hits": 2,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.286,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "dateline",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "end_marker",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "body_over_500_words",
+      "nn_hits": 4,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.571,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "body_under_150_words",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "title_series_or_update",
+      "nn_hits": 2,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.286,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "title_colon",
+      "nn_hits": 7,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 1.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "title_question",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "title_year",
+      "nn_hits": 7,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 1.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "title_analysis_word",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "title_news_verb",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "title_over_15_words",
+      "nn_hits": 7,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 1.0,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "FEWS NET",
+      "feature": "non_english",
+      "nn_hits": 4,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 0,
+      "nn_rate": 0.571,
+      "news_rate": NaN,
+      "q": NaN
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "headings",
+      "nn_hits": 3,
+      "nn_n": 7,
+      "news_hits": 9,
+      "news_n": 36,
+      "nn_rate": 0.429,
+      "news_rate": 0.25,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "bullets",
+      "nn_hits": 1,
+      "nn_n": 7,
+      "news_hits": 5,
+      "news_n": 36,
+      "nn_rate": 0.143,
+      "news_rate": 0.139,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "numbered_list",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 36,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "markdown_links",
+      "nn_hits": 7,
+      "nn_n": 7,
+      "news_hits": 36,
+      "news_n": 36,
+      "nn_rate": 1.0,
+      "news_rate": 1.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "bold",
+      "nn_hits": 3,
+      "nn_n": 7,
+      "news_hits": 20,
+      "news_n": 36,
+      "nn_rate": 0.429,
+      "news_rate": 0.556,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "figure_or_table_ref",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 1,
+      "news_n": 36,
+      "nn_rate": 0.0,
+      "news_rate": 0.028,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "key_messages",
+      "nn_hits": 1,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 36,
+      "nn_rate": 0.143,
+      "news_rate": 0.0,
+      "q": 0.9866102889358701
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "this_report",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 36,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "read_more",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 36,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "quote_said",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 36,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "media_contact",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 36,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "for_more_information",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 36,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "as_of_date",
+      "nn_hits": 2,
+      "nn_n": 7,
+      "news_hits": 1,
+      "news_n": 36,
+      "nn_rate": 0.286,
+      "news_rate": 0.028,
+      "q": 0.5826844737791986
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "dateline",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 36,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "end_marker",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 36,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "body_over_500_words",
+      "nn_hits": 2,
+      "nn_n": 7,
+      "news_hits": 8,
+      "news_n": 36,
+      "nn_rate": 0.286,
+      "news_rate": 0.222,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "body_under_150_words",
+      "nn_hits": 2,
+      "nn_n": 7,
+      "news_hits": 10,
+      "news_n": 36,
+      "nn_rate": 0.286,
+      "news_rate": 0.278,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "title_series_or_update",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 36,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "title_colon",
+      "nn_hits": 4,
+      "nn_n": 7,
+      "news_hits": 27,
+      "news_n": 36,
+      "nn_rate": 0.571,
+      "news_rate": 0.75,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "title_question",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 3,
+      "news_n": 36,
+      "nn_rate": 0.0,
+      "news_rate": 0.083,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "title_year",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 1,
+      "news_n": 36,
+      "nn_rate": 0.0,
+      "news_rate": 0.028,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "title_analysis_word",
+      "nn_hits": 1,
+      "nn_n": 7,
+      "news_hits": 3,
+      "news_n": 36,
+      "nn_rate": 0.143,
+      "news_rate": 0.083,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "title_news_verb",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 36,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "title_over_15_words",
+      "nn_hits": 1,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 36,
+      "nn_rate": 0.143,
+      "news_rate": 0.0,
+      "q": 0.9866102889358701
+    },
+    {
+      "source": "ODI - HPN",
+      "feature": "non_english",
+      "nn_hits": 0,
+      "nn_n": 7,
+      "news_hits": 0,
+      "news_n": 36,
+      "nn_rate": 0.0,
+      "news_rate": 0.0,
+      "q": 1.0
+    }
+  ],
+  "pooled_direction": [
+    {
+      "feature": "markdown_links",
+      "pooled_nn_rate": 0.926,
+      "pooled_news_rate": 0.705,
+      "direction": "non-News",
+      "sources_testable": 8,
+      "sources_same_direction": 1
+    },
+    {
+      "feature": "headings",
+      "pooled_nn_rate": 0.585,
+      "pooled_news_rate": 0.267,
+      "direction": "non-News",
+      "sources_testable": 8,
+      "sources_same_direction": 6
+    },
+    {
+      "feature": "bold",
+      "pooled_nn_rate": 0.513,
+      "pooled_news_rate": 0.838,
+      "direction": "News",
+      "sources_testable": 8,
+      "sources_same_direction": 4
+    },
+    {
+      "feature": "body_under_150_words",
+      "pooled_nn_rate": 0.462,
+      "pooled_news_rate": 0.015,
+      "direction": "non-News",
+      "sources_testable": 8,
+      "sources_same_direction": 3
+    },
+    {
+      "feature": "title_colon",
+      "pooled_nn_rate": 0.428,
+      "pooled_news_rate": 0.255,
+      "direction": "non-News",
+      "sources_testable": 8,
+      "sources_same_direction": 4
+    },
+    {
+      "feature": "bullets",
+      "pooled_nn_rate": 0.308,
+      "pooled_news_rate": 0.2,
+      "direction": "non-News",
+      "sources_testable": 8,
+      "sources_same_direction": 6
+    },
+    {
+      "feature": "body_over_500_words",
+      "pooled_nn_rate": 0.208,
+      "pooled_news_rate": 0.662,
+      "direction": "News",
+      "sources_testable": 8,
+      "sources_same_direction": 4
+    },
+    {
+      "feature": "title_year",
+      "pooled_nn_rate": 0.167,
+      "pooled_news_rate": 0.051,
+      "direction": "non-News",
+      "sources_testable": 8,
+      "sources_same_direction": 5
+    },
+    {
+      "feature": "title_over_15_words",
+      "pooled_nn_rate": 0.167,
+      "pooled_news_rate": 0.505,
+      "direction": "News",
+      "sources_testable": 8,
+      "sources_same_direction": 4
+    },
+    {
+      "feature": "non_english",
+      "pooled_nn_rate": 0.151,
+      "pooled_news_rate": 0.528,
+      "direction": "News",
+      "sources_testable": 8,
+      "sources_same_direction": 3
+    },
+    {
+      "feature": "this_report",
+      "pooled_nn_rate": 0.118,
+      "pooled_news_rate": 0.001,
+      "direction": "non-News",
+      "sources_testable": 8,
+      "sources_same_direction": 4
+    },
+    {
+      "feature": "quote_said",
+      "pooled_nn_rate": 0.085,
+      "pooled_news_rate": 0.322,
+      "direction": "News",
+      "sources_testable": 8,
+      "sources_same_direction": 5
+    },
+    {
+      "feature": "title_analysis_word",
+      "pooled_nn_rate": 0.082,
+      "pooled_news_rate": 0.004,
+      "direction": "non-News",
+      "sources_testable": 8,
+      "sources_same_direction": 4
+    },
+    {
+      "feature": "title_question",
+      "pooled_nn_rate": 0.077,
+      "pooled_news_rate": 0.007,
+      "direction": "non-News",
+      "sources_testable": 8,
+      "sources_same_direction": 1
+    },
+    {
+      "feature": "numbered_list",
+      "pooled_nn_rate": 0.062,
+      "pooled_news_rate": 0.004,
+      "direction": "non-News",
+      "sources_testable": 8,
+      "sources_same_direction": 2
+    },
+    {
+      "feature": "key_messages",
+      "pooled_nn_rate": 0.046,
+      "pooled_news_rate": 0.001,
+      "direction": "non-News",
+      "sources_testable": 8,
+      "sources_same_direction": 2
+    },
+    {
+      "feature": "title_series_or_update",
+      "pooled_nn_rate": 0.046,
+      "pooled_news_rate": 0.003,
+      "direction": "non-News",
+      "sources_testable": 8,
+      "sources_same_direction": 2
+    },
+    {
+      "feature": "as_of_date",
+      "pooled_nn_rate": 0.023,
+      "pooled_news_rate": 0.037,
+      "direction": "News",
+      "sources_testable": 8,
+      "sources_same_direction": 3
+    },
+    {
+      "feature": "for_more_information",
+      "pooled_nn_rate": 0.021,
+      "pooled_news_rate": 0.223,
+      "direction": "News",
+      "sources_testable": 8,
+      "sources_same_direction": 4
+    },
+    {
+      "feature": "read_more",
+      "pooled_nn_rate": 0.018,
+      "pooled_news_rate": 0.003,
+      "direction": "non-News",
+      "sources_testable": 8,
+      "sources_same_direction": 1
+    },
+    {
+      "feature": "title_news_verb",
+      "pooled_nn_rate": 0.018,
+      "pooled_news_rate": 0.078,
+      "direction": "News",
+      "sources_testable": 8,
+      "sources_same_direction": 2
+    },
+    {
+      "feature": "figure_or_table_ref",
+      "pooled_nn_rate": 0.0,
+      "pooled_news_rate": 0.0,
+      "direction": "News",
+      "sources_testable": 8,
+      "sources_same_direction": 1
+    },
+    {
+      "feature": "end_marker",
+      "pooled_nn_rate": 0.0,
+      "pooled_news_rate": 0.0,
+      "direction": "News",
+      "sources_testable": 8,
+      "sources_same_direction": 1
+    },
+    {
+      "feature": "dateline",
+      "pooled_nn_rate": 0.0,
+      "pooled_news_rate": 0.061,
+      "direction": "News",
+      "sources_testable": 8,
+      "sources_same_direction": 3
+    },
+    {
+      "feature": "media_contact",
+      "pooled_nn_rate": 0.0,
+      "pooled_news_rate": 0.009,
+      "direction": "News",
+      "sources_testable": 8,
+      "sources_same_direction": 3
+    }
+  ],
+  "distinctive_title_words": {
+    "USIP": [
+      {
+        "word": "peace",
+        "nn_titles": 46,
+        "news_titles": 0
+      },
+      {
+        "word": "myanmar",
+        "nn_titles": 42,
+        "news_titles": 0
+      }
+    ],
+    "SPARC": [],
+    "ACLED": [
+      {
+        "word": "regional",
+        "nn_titles": 14,
+        "news_titles": 0
+      },
+      {
+        "word": "acled",
+        "nn_titles": 13,
+        "news_titles": 0
+      }
+    ],
+    "ODI Global": [
+      {
+        "word": "assessment",
+        "nn_titles": 6,
+        "news_titles": 0
+      },
+      {
+        "word": "rapid",
+        "nn_titles": 6,
+        "news_titles": 0
+      },
+      {
+        "word": "security",
+        "nn_titles": 6,
+        "news_titles": 0
+      },
+      {
+        "word": "food",
+        "nn_titles": 4,
+        "news_titles": 0
+      },
+      {
+        "word": "nutrition",
+        "nn_titles": 4,
+        "news_titles": 0
+      }
+    ],
+    "IFRC": [],
+    "WFP": [],
+    "IOM": [],
+    "UNHCR": [
+      {
+        "word": "centrafricaine",
+        "nn_titles": 2,
+        "news_titles": 3
+      },
+      {
+        "word": "publique",
+        "nn_titles": 2,
+        "news_titles": 4
+      },
+      {
+        "word": "rapatriement",
+        "nn_titles": 2,
+        "news_titles": 2
+      },
+      {
+        "word": "semaine",
+        "nn_titles": 2,
+        "news_titles": 2
+      },
+      {
+        "word": "situation",
+        "nn_titles": 2,
+        "news_titles": 5
+      },
+      {
+        "word": "volontaire",
+        "nn_titles": 2,
+        "news_titles": 1
+      }
+    ],
+    "FEWS NET": [],
+    "ODI - HPN": [
+      {
+        "word": "development",
+        "nn_titles": 2,
+        "news_titles": 0
+      }
+    ]
+  },
+  "api_consistency": {
+    "testable_pairs": 63,
+    "same_direction_as_corpus": 43,
+    "share_same_direction": 0.683
+  },
+  "api_consistency_rows": [
+    {
+      "source": "USIP",
+      "feature": "headings",
+      "nn_n": 298,
+      "news_n": 4,
+      "nn_rate": 0.621,
+      "news_rate": 0.0
+    },
+    {
+      "source": "USIP",
+      "feature": "bullets",
+      "nn_n": 298,
+      "news_n": 4,
+      "nn_rate": 0.138,
+      "news_rate": 0.25
+    },
+    {
+      "source": "USIP",
+      "feature": "numbered_list",
+      "nn_n": 298,
+      "news_n": 4,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "USIP",
+      "feature": "markdown_links",
+      "nn_n": 298,
+      "news_n": 4,
+      "nn_rate": 0.97,
+      "news_rate": 0.5
+    },
+    {
+      "source": "USIP",
+      "feature": "bold",
+      "nn_n": 298,
+      "news_n": 4,
+      "nn_rate": 0.446,
+      "news_rate": 0.75
+    },
+    {
+      "source": "USIP",
+      "feature": "figure_or_table_ref",
+      "nn_n": 298,
+      "news_n": 4,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "USIP",
+      "feature": "key_messages",
+      "nn_n": 298,
+      "news_n": 4,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "USIP",
+      "feature": "this_report",
+      "nn_n": 298,
+      "news_n": 4,
+      "nn_rate": 0.091,
+      "news_rate": 0.0
+    },
+    {
+      "source": "USIP",
+      "feature": "read_more",
+      "nn_n": 298,
+      "news_n": 4,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "USIP",
+      "feature": "quote_said",
+      "nn_n": 298,
+      "news_n": 4,
+      "nn_rate": 0.097,
+      "news_rate": 0.0
+    },
+    {
+      "source": "USIP",
+      "feature": "media_contact",
+      "nn_n": 298,
+      "news_n": 4,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "USIP",
+      "feature": "for_more_information",
+      "nn_n": 298,
+      "news_n": 4,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "USIP",
+      "feature": "as_of_date",
+      "nn_n": 298,
+      "news_n": 4,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "USIP",
+      "feature": "dateline",
+      "nn_n": 298,
+      "news_n": 4,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "USIP",
+      "feature": "end_marker",
+      "nn_n": 298,
+      "news_n": 4,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "USIP",
+      "feature": "body_over_500_words",
+      "nn_n": 298,
+      "news_n": 4,
+      "nn_rate": 0.077,
+      "news_rate": 1.0
+    },
+    {
+      "source": "USIP",
+      "feature": "body_under_150_words",
+      "nn_n": 298,
+      "news_n": 4,
+      "nn_rate": 0.755,
+      "news_rate": 0.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "headings",
+      "nn_n": 15,
+      "news_n": 59,
+      "nn_rate": 0.067,
+      "news_rate": 0.034
+    },
+    {
+      "source": "IFRC",
+      "feature": "bullets",
+      "nn_n": 15,
+      "news_n": 59,
+      "nn_rate": 0.333,
+      "news_rate": 0.085
+    },
+    {
+      "source": "IFRC",
+      "feature": "numbered_list",
+      "nn_n": 15,
+      "news_n": 59,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "markdown_links",
+      "nn_n": 15,
+      "news_n": 59,
+      "nn_rate": 0.267,
+      "news_rate": 0.424
+    },
+    {
+      "source": "IFRC",
+      "feature": "bold",
+      "nn_n": 15,
+      "news_n": 59,
+      "nn_rate": 0.4,
+      "news_rate": 0.559
+    },
+    {
+      "source": "IFRC",
+      "feature": "figure_or_table_ref",
+      "nn_n": 15,
+      "news_n": 59,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "key_messages",
+      "nn_n": 15,
+      "news_n": 59,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "this_report",
+      "nn_n": 15,
+      "news_n": 59,
+      "nn_rate": 0.067,
+      "news_rate": 0.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "read_more",
+      "nn_n": 15,
+      "news_n": 59,
+      "nn_rate": 0.0,
+      "news_rate": 0.034
+    },
+    {
+      "source": "IFRC",
+      "feature": "quote_said",
+      "nn_n": 15,
+      "news_n": 59,
+      "nn_rate": 0.2,
+      "news_rate": 0.559
+    },
+    {
+      "source": "IFRC",
+      "feature": "media_contact",
+      "nn_n": 15,
+      "news_n": 59,
+      "nn_rate": 0.067,
+      "news_rate": 0.102
+    },
+    {
+      "source": "IFRC",
+      "feature": "for_more_information",
+      "nn_n": 15,
+      "news_n": 59,
+      "nn_rate": 0.067,
+      "news_rate": 0.356
+    },
+    {
+      "source": "IFRC",
+      "feature": "as_of_date",
+      "nn_n": 15,
+      "news_n": 59,
+      "nn_rate": 0.0,
+      "news_rate": 0.017
+    },
+    {
+      "source": "IFRC",
+      "feature": "dateline",
+      "nn_n": 15,
+      "news_n": 59,
+      "nn_rate": 0.0,
+      "news_rate": 0.119
+    },
+    {
+      "source": "IFRC",
+      "feature": "end_marker",
+      "nn_n": 15,
+      "news_n": 59,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "IFRC",
+      "feature": "body_over_500_words",
+      "nn_n": 15,
+      "news_n": 59,
+      "nn_rate": 0.333,
+      "news_rate": 0.475
+    },
+    {
+      "source": "IFRC",
+      "feature": "body_under_150_words",
+      "nn_n": 15,
+      "news_n": 59,
+      "nn_rate": 0.067,
+      "news_rate": 0.0
+    },
+    {
+      "source": "WFP",
+      "feature": "headings",
+      "nn_n": 31,
+      "news_n": 150,
+      "nn_rate": 0.065,
+      "news_rate": 0.253
+    },
+    {
+      "source": "WFP",
+      "feature": "bullets",
+      "nn_n": 31,
+      "news_n": 150,
+      "nn_rate": 0.194,
+      "news_rate": 0.04
+    },
+    {
+      "source": "WFP",
+      "feature": "numbered_list",
+      "nn_n": 31,
+      "news_n": 150,
+      "nn_rate": 0.0,
+      "news_rate": 0.013
+    },
+    {
+      "source": "WFP",
+      "feature": "markdown_links",
+      "nn_n": 31,
+      "news_n": 150,
+      "nn_rate": 0.419,
+      "news_rate": 0.327
+    },
+    {
+      "source": "WFP",
+      "feature": "bold",
+      "nn_n": 31,
+      "news_n": 150,
+      "nn_rate": 0.71,
+      "news_rate": 0.64
+    },
+    {
+      "source": "WFP",
+      "feature": "figure_or_table_ref",
+      "nn_n": 31,
+      "news_n": 150,
+      "nn_rate": 0.0,
+      "news_rate": 0.007
+    },
+    {
+      "source": "WFP",
+      "feature": "key_messages",
+      "nn_n": 31,
+      "news_n": 150,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "WFP",
+      "feature": "this_report",
+      "nn_n": 31,
+      "news_n": 150,
+      "nn_rate": 0.129,
+      "news_rate": 0.0
+    },
+    {
+      "source": "WFP",
+      "feature": "read_more",
+      "nn_n": 31,
+      "news_n": 150,
+      "nn_rate": 0.0,
+      "news_rate": 0.007
+    },
+    {
+      "source": "WFP",
+      "feature": "quote_said",
+      "nn_n": 31,
+      "news_n": 150,
+      "nn_rate": 0.097,
+      "news_rate": 0.54
+    },
+    {
+      "source": "WFP",
+      "feature": "media_contact",
+      "nn_n": 31,
+      "news_n": 150,
+      "nn_rate": 0.0,
+      "news_rate": 0.007
+    },
+    {
+      "source": "WFP",
+      "feature": "for_more_information",
+      "nn_n": 31,
+      "news_n": 150,
+      "nn_rate": 0.032,
+      "news_rate": 0.36
+    },
+    {
+      "source": "WFP",
+      "feature": "as_of_date",
+      "nn_n": 31,
+      "news_n": 150,
+      "nn_rate": 0.065,
+      "news_rate": 0.027
+    },
+    {
+      "source": "WFP",
+      "feature": "dateline",
+      "nn_n": 31,
+      "news_n": 150,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "WFP",
+      "feature": "end_marker",
+      "nn_n": 31,
+      "news_n": 150,
+      "nn_rate": 0.0,
+      "news_rate": 0.013
+    },
+    {
+      "source": "WFP",
+      "feature": "body_over_500_words",
+      "nn_n": 31,
+      "news_n": 150,
+      "nn_rate": 0.355,
+      "news_rate": 0.533
+    },
+    {
+      "source": "WFP",
+      "feature": "body_under_150_words",
+      "nn_n": 31,
+      "news_n": 150,
+      "nn_rate": 0.129,
+      "news_rate": 0.0
+    },
+    {
+      "source": "IOM",
+      "feature": "headings",
+      "nn_n": 33,
+      "news_n": 140,
+      "nn_rate": 0.121,
+      "news_rate": 0.014
+    },
+    {
+      "source": "IOM",
+      "feature": "bullets",
+      "nn_n": 33,
+      "news_n": 140,
+      "nn_rate": 0.121,
+      "news_rate": 0.114
+    },
+    {
+      "source": "IOM",
+      "feature": "numbered_list",
+      "nn_n": 33,
+      "news_n": 140,
+      "nn_rate": 0.0,
+      "news_rate": 0.007
+    },
+    {
+      "source": "IOM",
+      "feature": "markdown_links",
+      "nn_n": 33,
+      "news_n": 140,
+      "nn_rate": 0.545,
+      "news_rate": 0.421
+    },
+    {
+      "source": "IOM",
+      "feature": "bold",
+      "nn_n": 33,
+      "news_n": 140,
+      "nn_rate": 0.485,
+      "news_rate": 0.536
+    },
+    {
+      "source": "IOM",
+      "feature": "figure_or_table_ref",
+      "nn_n": 33,
+      "news_n": 140,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "IOM",
+      "feature": "key_messages",
+      "nn_n": 33,
+      "news_n": 140,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "IOM",
+      "feature": "this_report",
+      "nn_n": 33,
+      "news_n": 140,
+      "nn_rate": 0.061,
+      "news_rate": 0.0
+    },
+    {
+      "source": "IOM",
+      "feature": "read_more",
+      "nn_n": 33,
+      "news_n": 140,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "IOM",
+      "feature": "quote_said",
+      "nn_n": 33,
+      "news_n": 140,
+      "nn_rate": 0.152,
+      "news_rate": 0.529
+    },
+    {
+      "source": "IOM",
+      "feature": "media_contact",
+      "nn_n": 33,
+      "news_n": 140,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "IOM",
+      "feature": "for_more_information",
+      "nn_n": 33,
+      "news_n": 140,
+      "nn_rate": 0.091,
+      "news_rate": 0.414
+    },
+    {
+      "source": "IOM",
+      "feature": "as_of_date",
+      "nn_n": 33,
+      "news_n": 140,
+      "nn_rate": 0.121,
+      "news_rate": 0.057
+    },
+    {
+      "source": "IOM",
+      "feature": "dateline",
+      "nn_n": 33,
+      "news_n": 140,
+      "nn_rate": 0.0,
+      "news_rate": 0.107
+    },
+    {
+      "source": "IOM",
+      "feature": "end_marker",
+      "nn_n": 33,
+      "news_n": 140,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "IOM",
+      "feature": "body_over_500_words",
+      "nn_n": 33,
+      "news_n": 140,
+      "nn_rate": 0.212,
+      "news_rate": 0.607
+    },
+    {
+      "source": "IOM",
+      "feature": "body_under_150_words",
+      "nn_n": 33,
+      "news_n": 140,
+      "nn_rate": 0.212,
+      "news_rate": 0.007
+    },
+    {
+      "source": "UNHCR",
+      "feature": "headings",
+      "nn_n": 30,
+      "news_n": 136,
+      "nn_rate": 0.0,
+      "news_rate": 0.059
+    },
+    {
+      "source": "UNHCR",
+      "feature": "bullets",
+      "nn_n": 30,
+      "news_n": 136,
+      "nn_rate": 0.2,
+      "news_rate": 0.265
+    },
+    {
+      "source": "UNHCR",
+      "feature": "numbered_list",
+      "nn_n": 30,
+      "news_n": 136,
+      "nn_rate": 0.033,
+      "news_rate": 0.007
+    },
+    {
+      "source": "UNHCR",
+      "feature": "markdown_links",
+      "nn_n": 30,
+      "news_n": 136,
+      "nn_rate": 0.133,
+      "news_rate": 0.375
+    },
+    {
+      "source": "UNHCR",
+      "feature": "bold",
+      "nn_n": 30,
+      "news_n": 136,
+      "nn_rate": 0.767,
+      "news_rate": 0.5
+    },
+    {
+      "source": "UNHCR",
+      "feature": "figure_or_table_ref",
+      "nn_n": 30,
+      "news_n": 136,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "key_messages",
+      "nn_n": 30,
+      "news_n": 136,
+      "nn_rate": 0.033,
+      "news_rate": 0.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "this_report",
+      "nn_n": 30,
+      "news_n": 136,
+      "nn_rate": 0.0,
+      "news_rate": 0.0
+    },
+    {
+      "source": "UNHCR",
+      "feature": "read_more",
+      "nn_n": 30,
+      "news_n": 136,
+      "nn_rate": 0.0,
+      "news_rate": 0.007
+    },
+    {
+      "source": "UNHCR",
+      "feature": "quote_said",
+      "nn_n": 30,
+      "news_n": 136,
+      "nn_rate": 0.067,
+      "news_rate": 0.5
+    },
+    {
+      "source": "UNHCR",
+      "feature": "media_contact",
+      "nn_n": 30,
+      "news_n": 136,
+      "nn_rate": 0.0,
+      "news_rate": 0.044
+    },
+    {
+      "source": "UNHCR",
+      "feature": "for_more_information",
+      "nn_n": 30,
+      "news_n": 136,
+      "nn_rate": 0.0,
+      "news_rate": 0.235
+    },
+    {
+      "source": "UNHCR",
+      "feature": "as_of_date",
+      "nn_n": 30,
+      "news_n": 136,
+      "nn_rate": 0.067,
+      "news_rate": 0.059
+    },
+    {
+      "source": "UNHCR",
+      "feature": "dateline",
+      "nn_n": 30,
+      "news_n": 136,
+      "nn_rate": 0.0,
+      "news_rate": 0.007
+    },
+    {
+      "source": "UNHCR",
+      "feature": "end_marker",
+      "nn_n": 30,
+      "news_n": 136,
+      "nn_rate": 0.0,
+      "news_rate": 0.029
+    },
+    {
+      "source": "UNHCR",
+      "feature": "body_over_500_words",
+      "nn_n": 30,
+      "news_n": 136,
+      "nn_rate": 0.533,
+      "news_rate": 0.676
+    },
+    {
+      "source": "UNHCR",
+      "feature": "body_under_150_words",
+      "nn_n": 30,
+      "news_n": 136,
+      "nn_rate": 0.067,
+      "news_rate": 0.0
+    }
+  ],
+  "note": "Exploratory. Multiple comparisons are corrected with Benjamini-Hochberg (q < 0.05) across all within-source tests."
+}

@@ -1,0 +1,22 @@
+{
+  "population": "catalog reports with a file (has_file == 1)",
+  "window": [
+    "2025-11-01",
+    "2026-11-01"
+  ],
+  "window_note": "12 full calendar months, end exclusive",
+  "n_reports": 24109,
+  "shares": {
+    "News and Press Release": 0.08876,
+    "Situation Report": 0.29047,
+    "Map": 0.06587,
+    "Infographic": 0.26094,
+    "Analysis": 0.11415,
+    "Other": 0.0696,
+    "Assessment": 0.05239,
+    "Manual and Guideline": 0.03156,
+    "Appeal": 0.01029,
+    "UN Document": 0.0034,
+    "Evaluation and Lessons Learned": 0.01257
+  }
+}

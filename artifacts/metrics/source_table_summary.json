@@ -1,0 +1,17 @@
+{
+  "train": {
+    "rows": 52341,
+    "unseen_share": 0.0117,
+    "median_log_count": 6.541
+  },
+  "val": {
+    "rows": 1918,
+    "unseen_share": 0.0005,
+    "median_log_count": 8.873
+  },
+  "test": {
+    "rows": 2828,
+    "unseen_share": 0.0004,
+    "median_log_count": 8.848
+  }
+}

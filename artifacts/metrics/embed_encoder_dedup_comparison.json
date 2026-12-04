@@ -1,0 +1,351 @@
+{
+  "settings": {
+    "source": "data/nofile/table.csv",
+    "lookback_days": 4,
+    "min_body_chars": 200,
+    "min_length_ratio": 0.85,
+    "jaccard_threshold": 0.92,
+    "tfidf_threshold": 0.7,
+    "embed_threshold": 0.92,
+    "text": "normalized body only (production default; title not included)",
+    "encoders": {
+      "potion": "minishlab/potion-multilingual-128M",
+      "blink": "minishlab/blink-multilingual-64M-int8"
+    },
+    "note": "Pairs are same-source within \u00b14 days from the no-file body corpus. Hard/soft labels are lexical proxies for production gates, not editor-labelled duplicates."
+  },
+  "counts": {
+    "reports": 21460,
+    "pairs": 43562,
+    "hard_jaccard": 16,
+    "soft_tfidf_candidates": 771,
+    "neither": 42775
+  },
+  "all_pairs": {
+    "potion": {
+      "name": "potion",
+      "n": 43562,
+      "mean": 0.5353,
+      "median": 0.5332,
+      "p05": 0.3173,
+      "p95": 0.763,
+      "min": -0.0741,
+      "max": 1.0,
+      "share_ge_0_92": 0.0079
+    },
+    "potion_int8": {
+      "name": "potion_int8",
+      "n": 43562,
+      "mean": 0.5393,
+      "median": 0.5372,
+      "p05": 0.3229,
+      "p95": 0.7647,
+      "min": -0.0533,
+      "max": 1.0,
+      "share_ge_0_92": 0.0079
+    },
+    "blink": {
+      "name": "blink",
+      "n": 43562,
+      "mean": 0.2895,
+      "median": 0.2663,
+      "p05": 0.0529,
+      "p95": 0.6084,
+      "min": -0.1749,
+      "max": 1.0,
+      "share_ge_0_92": 0.0073
+    },
+    "potion_vs_blink": {
+      "n": 43562,
+      "a_positive": 343,
+      "b_positive": 316,
+      "agree": 0.9946053900188238,
+      "both_pos": 212,
+      "a_only": 131,
+      "b_only": 104
+    },
+    "potion_vs_potion_int8": {
+      "n": 43562,
+      "a_positive": 343,
+      "b_positive": 345,
+      "agree": 0.9998163537027684,
+      "both_pos": 340,
+      "a_only": 3,
+      "b_only": 5
+    },
+    "blink_threshold_matching_potion": {
+      "match_agreement": {
+        "threshold": 0.869,
+        "agree": 0.9948,
+        "tpr": 0.8571,
+        "fpr": 0.0041,
+        "youden": 0.853,
+        "tp": 294,
+        "fp": 179,
+        "fn": 49,
+        "tn": 43040
+      },
+      "match_youden": {
+        "threshold": 0.762,
+        "agree": 0.9852,
+        "tpr": 1.0,
+        "fpr": 0.0149,
+        "youden": 0.9851
+      },
+      "reference_threshold": 0.92
+    },
+    "pearson_potion_blink": 0.8169,
+    "pearson_potion_potion_int8": 0.9994,
+    "median_abs_diff_potion_blink": 0.2519,
+    "median_abs_diff_potion_potion_int8": 0.0039
+  },
+  "hard_jaccard_pairs": {
+    "potion": {
+      "name": "potion",
+      "n": 16,
+      "mean": 0.9995,
+      "median": 1.0,
+      "p05": 0.9969,
+      "p95": 1.0,
+      "min": 0.9941,
+      "max": 1.0,
+      "share_ge_0_92": 1.0
+    },
+    "potion_int8": {
+      "name": "potion_int8",
+      "n": 16,
+      "mean": 0.9995,
+      "median": 1.0,
+      "p05": 0.997,
+      "p95": 1.0,
+      "min": 0.9942,
+      "max": 1.0,
+      "share_ge_0_92": 1.0
+    },
+    "blink": {
+      "name": "blink",
+      "n": 16,
+      "mean": 0.9995,
+      "median": 1.0,
+      "p05": 0.9967,
+      "p95": 1.0,
+      "min": 0.9958,
+      "max": 1.0,
+      "share_ge_0_92": 1.0
+    },
+    "potion_vs_blink": {
+      "n": 16,
+      "a_positive": 16,
+      "b_positive": 16,
+      "agree": 1.0,
+      "both_pos": 16,
+      "a_only": 0,
+      "b_only": 0
+    },
+    "potion_vs_potion_int8": {
+      "n": 16,
+      "a_positive": 16,
+      "b_positive": 16,
+      "agree": 1.0,
+      "both_pos": 16,
+      "a_only": 0,
+      "b_only": 0
+    },
+    "blink_threshold_matching_potion": {
+      "match_agreement": {
+        "threshold": 0.7,
+        "agree": 1.0,
+        "tpr": 1.0,
+        "fpr": 0.0,
+        "youden": 1.0,
+        "tp": 16,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0
+      },
+      "match_youden": {
+        "threshold": 0.7,
+        "agree": 1.0,
+        "tpr": 1.0,
+        "fpr": 0.0,
+        "youden": 1.0
+      },
+      "reference_threshold": 0.92
+    },
+    "pearson_potion_blink": 0.4423,
+    "pearson_potion_potion_int8": 1.0,
+    "median_abs_diff_potion_blink": 0.0,
+    "median_abs_diff_potion_potion_int8": 0.0
+  },
+  "soft_tfidf_candidates": {
+    "potion": {
+      "name": "potion",
+      "n": 771,
+      "mean": 0.766,
+      "median": 0.7579,
+      "p05": 0.5123,
+      "p95": 0.955,
+      "min": 0.3309,
+      "max": 0.9995,
+      "share_ge_0_92": 0.2374
+    },
+    "potion_int8": {
+      "name": "potion_int8",
+      "n": 771,
+      "mean": 0.7693,
+      "median": 0.7604,
+      "p05": 0.5213,
+      "p95": 0.9552,
+      "min": 0.3407,
+      "max": 0.9995,
+      "share_ge_0_92": 0.2425
+    },
+    "blink": {
+      "name": "blink",
+      "n": 771,
+      "mean": 0.6422,
+      "median": 0.592,
+      "p05": 0.2342,
+      "p95": 0.9599,
+      "min": 0.073,
+      "max": 0.9854,
+      "share_ge_0_92": 0.3489
+    },
+    "potion_vs_blink": {
+      "n": 771,
+      "a_positive": 183,
+      "b_positive": 269,
+      "agree": 0.85473411154345,
+      "both_pos": 170,
+      "a_only": 13,
+      "b_only": 99
+    },
+    "potion_vs_potion_int8": {
+      "n": 771,
+      "a_positive": 183,
+      "b_positive": 187,
+      "agree": 0.9948119325551232,
+      "both_pos": 183,
+      "a_only": 0,
+      "b_only": 4
+    },
+    "blink_threshold_matching_potion": {
+      "match_agreement": {
+        "threshold": 0.933,
+        "agree": 0.8677,
+        "tpr": 0.8415,
+        "fpr": 0.1241,
+        "youden": 0.7174,
+        "tp": 154,
+        "fp": 73,
+        "fn": 29,
+        "tn": 515
+      },
+      "match_youden": {
+        "threshold": 0.832,
+        "agree": 0.8547,
+        "tpr": 1.0,
+        "fpr": 0.1905,
+        "youden": 0.8095
+      },
+      "reference_threshold": 0.92
+    },
+    "pearson_potion_blink": 0.9372,
+    "pearson_potion_potion_int8": 0.9999,
+    "median_abs_diff_potion_blink": 0.1283,
+    "median_abs_diff_potion_potion_int8": 0.0026
+  },
+  "neither_gate": {
+    "potion": {
+      "name": "potion",
+      "n": 42775,
+      "mean": 0.531,
+      "median": 0.5306,
+      "p05": 0.3162,
+      "p95": 0.749,
+      "min": -0.0741,
+      "max": 0.9801,
+      "share_ge_0_92": 0.0034
+    },
+    "potion_int8": {
+      "name": "potion_int8",
+      "n": 42775,
+      "mean": 0.535,
+      "median": 0.5348,
+      "p05": 0.3215,
+      "p95": 0.7507,
+      "min": -0.0533,
+      "max": 0.9798,
+      "share_ge_0_92": 0.0033
+    },
+    "blink": {
+      "name": "blink",
+      "n": 42775,
+      "mean": 0.2829,
+      "median": 0.2635,
+      "p05": 0.0521,
+      "p95": 0.583,
+      "min": -0.1749,
+      "max": 0.9615,
+      "share_ge_0_92": 0.0007
+    },
+    "potion_vs_blink": {
+      "n": 42775,
+      "a_positive": 144,
+      "b_positive": 31,
+      "agree": 0.9971244886031561,
+      "both_pos": 26,
+      "a_only": 118,
+      "b_only": 5
+    },
+    "potion_vs_potion_int8": {
+      "n": 42775,
+      "a_positive": 144,
+      "b_positive": 142,
+      "agree": 0.9999064874342489,
+      "both_pos": 141,
+      "a_only": 3,
+      "b_only": 1
+    },
+    "blink_threshold_matching_potion": {
+      "match_agreement": {
+        "threshold": 0.869,
+        "agree": 0.9973,
+        "tpr": 0.6736,
+        "fpr": 0.0016,
+        "youden": 0.672,
+        "tp": 97,
+        "fp": 70,
+        "fn": 47,
+        "tn": 42561
+      },
+      "match_youden": {
+        "threshold": 0.762,
+        "agree": 0.9878,
+        "tpr": 1.0,
+        "fpr": 0.0122,
+        "youden": 0.9878
+      },
+      "reference_threshold": 0.92
+    },
+    "pearson_potion_blink": 0.8018,
+    "pearson_potion_potion_int8": 0.9993,
+    "median_abs_diff_potion_blink": 0.2531,
+    "median_abs_diff_potion_potion_int8": 0.0039
+  },
+  "soft_confirmation": {
+    "soft_candidates": 771,
+    "potion_confirms": 183,
+    "blink_confirms": 269,
+    "both_confirm": 170,
+    "potion_only": 13,
+    "blink_only": 99,
+    "agreement_on_soft_candidates": 0.8547
+  },
+  "hard_confirmation": {
+    "hard_pairs": 16,
+    "potion_ge_0_92": 16,
+    "blink_ge_0_92": 16,
+    "potion_int8_ge_0_92": 16
+  }
+}

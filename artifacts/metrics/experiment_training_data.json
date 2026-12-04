@@ -1,0 +1,203 @@
+{
+  "protocol": "val decides (mean log loss, seeds 0-2); test reported once after the decision",
+  "classified_train_per_format": {
+    "News and Press Release": 436,
+    "Situation Report": 1910,
+    "Map": 409,
+    "Infographic": 3358,
+    "Analysis": 522,
+    "Other": 579,
+    "Assessment": 573,
+    "Manual and Guideline": 207,
+    "Appeal": 65,
+    "UN Document": 9,
+    "Evaluation and Lessons Learned": 109
+  },
+  "train_rows_per_arm": {
+    "classified_only": 8177,
+    "pool_only": 31683,
+    "both_v1": 32196,
+    "both_size_matched": 8177
+  },
+  "val": {
+    "classified_only": {
+      "logloss": 1.1748,
+      "accuracy": 0.7215,
+      "macro_f1": 0.5685,
+      "per_seed": [
+        {
+          "logloss": 1.1775,
+          "accuracy": 0.7209,
+          "macro_f1": 0.5685
+        },
+        {
+          "logloss": 1.1636,
+          "accuracy": 0.724,
+          "macro_f1": 0.5698
+        },
+        {
+          "logloss": 1.1834,
+          "accuracy": 0.7195,
+          "macro_f1": 0.5672
+        }
+      ]
+    },
+    "pool_only": {
+      "logloss": 1.0151,
+      "accuracy": 0.6557,
+      "macro_f1": 0.5802,
+      "per_seed": [
+        {
+          "logloss": 1.0307,
+          "accuracy": 0.6546,
+          "macro_f1": 0.5864
+        },
+        {
+          "logloss": 0.9985,
+          "accuracy": 0.6528,
+          "macro_f1": 0.5728
+        },
+        {
+          "logloss": 1.0161,
+          "accuracy": 0.6596,
+          "macro_f1": 0.5814
+        }
+      ]
+    },
+    "both_v1": {
+      "logloss": 0.7682,
+      "accuracy": 0.7233,
+      "macro_f1": 0.6397,
+      "per_seed": [
+        {
+          "logloss": 0.7657,
+          "accuracy": 0.7335,
+          "macro_f1": 0.6578
+        },
+        {
+          "logloss": 0.7793,
+          "accuracy": 0.7115,
+          "macro_f1": 0.6261
+        },
+        {
+          "logloss": 0.7595,
+          "accuracy": 0.7248,
+          "macro_f1": 0.6352
+        }
+      ]
+    },
+    "both_size_matched": {
+      "logloss": 1.2736,
+      "accuracy": 0.6752,
+      "macro_f1": 0.4963,
+      "per_seed": [
+        {
+          "logloss": 1.3398,
+          "accuracy": 0.67,
+          "macro_f1": 0.4391
+        },
+        {
+          "logloss": 1.2445,
+          "accuracy": 0.6816,
+          "macro_f1": 0.5689
+        },
+        {
+          "logloss": 1.2365,
+          "accuracy": 0.6741,
+          "macro_f1": 0.481
+        }
+      ]
+    }
+  },
+  "chosen_on_val": "both_v1",
+  "test": {
+    "classified_only": {
+      "logloss": 1.4667,
+      "accuracy": 0.6725,
+      "macro_f1": 0.5582,
+      "per_seed": [
+        {
+          "logloss": 1.4732,
+          "accuracy": 0.6723,
+          "macro_f1": 0.5588
+        },
+        {
+          "logloss": 1.4591,
+          "accuracy": 0.67,
+          "macro_f1": 0.5569
+        },
+        {
+          "logloss": 1.4679,
+          "accuracy": 0.6751,
+          "macro_f1": 0.5588
+        }
+      ]
+    },
+    "pool_only": {
+      "logloss": 0.9865,
+      "accuracy": 0.6659,
+      "macro_f1": 0.5344,
+      "per_seed": [
+        {
+          "logloss": 1.0167,
+          "accuracy": 0.6581,
+          "macro_f1": 0.5292
+        },
+        {
+          "logloss": 0.9618,
+          "accuracy": 0.6713,
+          "macro_f1": 0.5376
+        },
+        {
+          "logloss": 0.981,
+          "accuracy": 0.6683,
+          "macro_f1": 0.5364
+        }
+      ]
+    },
+    "both_v1": {
+      "logloss": 0.7963,
+      "accuracy": 0.724,
+      "macro_f1": 0.6247,
+      "per_seed": [
+        {
+          "logloss": 0.7916,
+          "accuracy": 0.7344,
+          "macro_f1": 0.6397
+        },
+        {
+          "logloss": 0.7911,
+          "accuracy": 0.7215,
+          "macro_f1": 0.6145
+        },
+        {
+          "logloss": 0.8061,
+          "accuracy": 0.7162,
+          "macro_f1": 0.6198
+        }
+      ]
+    },
+    "both_size_matched": {
+      "logloss": 1.303,
+      "accuracy": 0.6718,
+      "macro_f1": 0.5187,
+      "per_seed": [
+        {
+          "logloss": 1.3193,
+          "accuracy": 0.6684,
+          "macro_f1": 0.5003
+        },
+        {
+          "logloss": 1.3046,
+          "accuracy": 0.6772,
+          "macro_f1": 0.5293
+        },
+        {
+          "logloss": 1.285,
+          "accuracy": 0.6697,
+          "macro_f1": 0.5264
+        }
+      ]
+    }
+  }
+}

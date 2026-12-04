@@ -1,0 +1,66 @@
+{
+  "split": "val",
+  "n": 1855,
+  "changed": 47,
+  "aspect_helps": {
+    "n": 20,
+    "landscape": 8,
+    "portrait": 12
+  },
+  "aspect_hurts": {
+    "n": 19,
+    "landscape": 4,
+    "portrait": 15
+  },
+  "both_wrong": {
+    "n": 8,
+    "landscape": 2,
+    "portrait": 6
+  },
+  "both_right_when_changed": 0,
+  "net_agreements_gained_by_aspect": 1,
+  "full_agreement_with_editor": 0.752,
+  "no_aspect_agreement_with_editor": 0.7515,
+  "top_moves": [
+    {
+      "without_aspect": "Situation Report",
+      "with_aspect": "Infographic",
+      "n": 14
+    },
+    {
+      "without_aspect": "Infographic",
+      "with_aspect": "Situation Report",
+      "n": 10
+    },
+    {
+      "without_aspect": "Assessment",
+      "with_aspect": "Infographic",
+      "n": 4
+    },
+    {
+      "without_aspect": "Assessment",
+      "with_aspect": "Situation Report",
+      "n": 3
+    },
+    {
+      "without_aspect": "Analysis",
+      "with_aspect": "Other",
+      "n": 3
+    },
+    {
+      "without_aspect": "Analysis",
+      "with_aspect": "Infographic",
+      "n": 3
+    },
+    {
+      "without_aspect": "Assessment",
+      "with_aspect": "Analysis",
+      "n": 3
+    },
+    {
+      "without_aspect": "Other",
+      "with_aspect": "Analysis",
+      "n": 2
+    }
+  ]
+}
